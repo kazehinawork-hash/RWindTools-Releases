@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.13",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.13/RWind-Tools-Installer-V26.12.13.zip",
-    "notes":  "- Toi uu toc do cai dat nen ngay khi dong Revit (Wait-Process)\n- Dung thu muc tam on dinh trong LocalAppData va tu xoa sach sau khi cai"
+    "version":  "V26.12.14",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.14/RWind-Tools-Installer-V26.12.14.zip",
+    "notes":  "- Ban test V26.12.14 (kiem tra tu dong cai dat nhanh ngay khi dong Revit)"
 }
