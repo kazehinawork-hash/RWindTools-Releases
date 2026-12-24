@@ -1,401 +1,467 @@
 {
-    "updatedAt":  "2026-12-24T04:36:35Z",
+    "updatedAt":  "2026-12-24T04:43:35Z",
     "files":  [
                   {
                       "name":  "RW_Chiller Double Support_PU_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "F7FA6AA370CE62D30F0FFA5D7B815C994330F25BE00EB347D6E46E0D191A6DE9",
                       "size":  1761280,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Double%20Support_PU_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Double%20Support_PU_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Double Support_PU_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "3A6215C56E402C1FEAA0F0E5C0102E83315B74519D9CE72B84F13F3FF12E76B5",
                       "size":  1757184,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Double%20Support_PU_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Double%20Support_PU_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Double Support_UBolt_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "1B39660471D775586FADD6ACC392EA177B23DE9DE225ED82109B8D9754C88938",
                       "size":  1544192,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Double%20Support_UBolt_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Double%20Support_UBolt_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Double Support_UBolt_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "05C05D23D89BC044345680384D09F1039D5111CDE4D65F9A45155DBAA8401236",
                       "size":  1536000,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Double%20Support_UBolt_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Double%20Support_UBolt_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Single Support_PU_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "8BB03C5326B90C10CB770B7C496E0806440073EB139A86844B4760E16E17E648",
                       "size":  1765376,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Single%20Support_PU_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Single%20Support_PU_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Single Support_PU_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "0356C9C27617A14D1E6731C0DEE91ACC79AA0A8A2BDE04BFD6655A9BED7E4735",
                       "size":  1753088,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Single%20Support_PU_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Single%20Support_PU_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Single Support_UBolt_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "B310E606181C00EAA67E374B8240265F28043C7629319C7320655AD5BABC5DFD",
                       "size":  1560576,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Single%20Support_UBolt_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Single%20Support_UBolt_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Single Support_UBolt_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "91D16E5020DED5672E7BF63FDE67C73F60250D7E424BA98994D4302F67A2C501",
                       "size":  1536000,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Single%20Support_UBolt_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Single%20Support_UBolt_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Stacked Support_PU_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "DA0710BF655EC402D07BF71ED169B3CD65C664E7316CA9690A3FF0737E0BC428",
                       "size":  1761280,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Stacked%20Support_PU_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Stacked%20Support_PU_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Stacked Support_PU_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "4DA46E3BB08879727FD6FD2183190109C1EE92F5F9CC2B5A58E8DE4EEE48FDFA",
                       "size":  1761280,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Stacked%20Support_PU_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Stacked%20Support_PU_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Stacked Support_UBolt_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "92C2D014D46ED161E1DF7F23D261F8DBFEA776B8E3CE8D097C63B6B959A7017C",
                       "size":  1560576,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Stacked%20Support_UBolt_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Stacked%20Support_UBolt_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Chiller Stacked Support_UBolt_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "AEC8B4EE43AB5306047553E3D09AE981943BD72B1A8A12D1C8E83EA50290FDF9",
                       "size":  1556480,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Chiller%20Stacked%20Support_UBolt_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Chiller%20Stacked%20Support_UBolt_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_DA_SUP_TacKe Hanger (ROD)_Duct_R19.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "63B7579885BC33C65AD41202A4E055980D4E01EFF437E477EC0887E272DC8E11",
                       "size":  1589248,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_DA_SUP_TacKe%20Hanger%20(ROD)_Duct_R19.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_DA_SUP_TacKe%20Hanger%20(ROD)_Duct_R19.rfa"
                   },
                   {
                       "name":  "RW_DA_SUP_V Steel_Thread Rod_Duct_R19.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "0A684ACF39BC91ABB98268DCA1120D4E81B8A9156157FCF9E2EACD5B04584CDF",
                       "size":  1204224,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_DA_SUP_V%20Steel_Thread%20Rod_Duct_R19.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_DA_SUP_V%20Steel_Thread%20Rod_Duct_R19.rfa"
                   },
                   {
                       "name":  "RW_DA_SUP_V Steel_Thread Rod_ELC_R19.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "68E8504C864347ADD0A6B5D7D4749DE38A66C593C0964DD289485A3FB0546A61",
                       "size":  1204224,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_DA_SUP_V%20Steel_Thread%20Rod_ELC_R19.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_DA_SUP_V%20Steel_Thread%20Rod_ELC_R19.rfa"
                   },
                   {
                       "name":  "RW_DA_U Hanger_Duct_R19.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "6034B005CBFA0DFEAAD85C9A4082BDF8BE4506968CC186245EF59E3282F43266",
                       "size":  626688,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_DA_U%20Hanger_Duct_R19.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_DA_U%20Hanger_Duct_R19.rfa"
                   },
                   {
                       "name":  "RW_DA_U Hanger_ELC_R19.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "E830FC7F43DFB4A6A53DFA21186531BC99BD30D0769AF3F4234B36A6E7FCAF00",
                       "size":  626688,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_DA_U%20Hanger_ELC_R19.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_DA_U%20Hanger_ELC_R19.rfa"
                   },
                   {
                       "name":  "RW_Duct Double Support_U_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "06AB177ADB9DED23160B2804CA6E9AB2B36A24321108648D6C599E7A5235708F",
                       "size":  1581056,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Duct%20Double%20Support_U_Duct_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Double%20Support_U_Duct_R24.rfa"
                   },
                   {
                       "name":  "RW_Duct Double Support_V_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "0FFD60E57AF12E25AAEC03F2B9773A91CBAF601425E3734CEB723F092A040D93",
                       "size":  1212416,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Duct%20Double%20Support_V_Duct_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Double%20Support_V_Duct_R24.rfa"
                   },
                   {
                       "name":  "RW_Duct Single Support_U_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "95CD98B49FE5148D12A435386C369FEB40F1B4A819F2B1BFA75117E5B5DB5F90",
                       "size":  1581056,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Duct%20Single%20Support_U_Duct_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Single%20Support_U_Duct_R24.rfa"
                   },
                   {
                       "name":  "RW_Duct Single Support_V_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "AA86C24DB7C118713BD20348C22BC754F9BC3D53D6142F8EE92A4C76175C49E3",
                       "size":  1212416,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Duct%20Single%20Support_V_Duct_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Single%20Support_V_Duct_R24.rfa"
                   },
                   {
                       "name":  "RW_Duct Stacked Support_U_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "F47FF629C27FCE3F15CFCAABD09CE9F921B991E0CDB81DE9FE46A6B68B709F3D",
                       "size":  1220608,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Duct%20Stacked%20Support_U_Duct_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Stacked%20Support_U_Duct_R24.rfa"
                   },
                   {
                       "name":  "RW_Duct Stacked Support_V_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "192EDC59739D4862CD6EB7200EEDE02EA80859D836E3FCB96D09DB8E5345E75A",
                       "size":  1576960,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Duct%20Stacked%20Support_V_Duct_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Stacked%20Support_V_Duct_R24.rfa"
                   },
                   {
                       "name":  "RW_ElecCabinet_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
                       "sha256":  "E5FED9AA228E0DD12F4370EAFCAAD119D6DF4DB3E5DA9F8B37E65725BB3EE0A9",
                       "size":  917504,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_ElecCabinet_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_ElecCabinet_R24.rfa"
                   },
                   {
                       "name":  "RW_PA_SUP_TacKe Hanger (ROD)_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "5B37B44E25DBC46A9ACEB313B452B2D59084AAD0D122D3BA9BB99FF5B4CF4049",
                       "size":  2342912,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_PA_SUP_TacKe%20Hanger%20(ROD)_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_PA_SUP_TacKe%20Hanger%20(ROD)_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_PA_SUP_Trung Gian_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "9B033201D9D1433EB9554FDE9FAD150B509E9F701B7C2137A9D371338A9EABB1",
                       "size":  1028096,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_PA_SUP_Trung%20Gian_U_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_PA_SUP_Trung%20Gian_U_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_PA_SUP_Trung Gian_V_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "5E905E1B1F28D2B436BB6A1D5796349F0C247FAD7C6B38D11481D903098C4E38",
                       "size":  1024000,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_PA_SUP_Trung%20Gian_V_Pipe_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_PA_SUP_Trung%20Gian_V_Pipe_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_Bo_ChanDe_Cot_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "B5A368B09D2FE367392355395C1C9D3C091D8DEA333CD6EF6F3596D41E91C50F",
                       "size":  458752,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_Bo_ChanDe_Cot_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_Bo_ChanDe_Cot_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_Bo_Goc_San_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "B87039E9F4292FC4EA78937D56FE3875A6823879B45B87DF13A798E98A738619",
                       "size":  454656,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_Bo_Goc_San_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_Bo_Goc_San_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_Bo_Goc_Tran_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "8EA41CD63C692FE6A5C89F2DA200881052FA58EB8B571CAE6A68DC86400D77A6",
                       "size":  454656,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_Bo_Goc_Tran_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_Bo_Goc_Tran_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_Bo_GocNgoai_San_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "43CDEC4BEEE45F8D14947B17EB338A557B4CD7733C99E7FAB3201C28DCE58051",
                       "size":  450560,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_Bo_GocNgoai_San_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_Bo_GocNgoai_San_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_Bo_GocNgoai_Tran_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "BB697CCA0262FF13EA4DEA6FB155F3D3307CBABA16C6B66C0C0D82824822C9A3",
                       "size":  458752,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_Bo_GocNgoai_Tran_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_Bo_GocNgoai_Tran_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_C_GocTrong_Dung_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "00C98FAC4A8F6F1D4D6C398A29E7819D254FFB34FD5DF13C24692923D22C617C",
                       "size":  466944,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_C_GocTrong_Dung_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_C_GocTrong_Dung_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_C_Tran_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "DD233B49977D52E70B49547AC7B2D0D4B452EBEFB689A3D9EDCA1A22D7C7469A",
                       "size":  503808,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_C_Tran_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_C_Tran_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_H_NoiTam_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "2FFFEBB1F8D8C62944DE47173849BF11A7AAE342697A2BC0A26DF083F6FE048C",
                       "size":  753664,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_H_NoiTam_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_H_NoiTam_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_KetThuc_Phai_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "96DA4FF2AFD2BDCF900EEBD6A3B7E7F9226EDFFA4DEBB4FDE6CDDBB203AC5166",
                       "size":  425984,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_KetThuc_Phai_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_KetThuc_Phai_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_KetThuc_Trai_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "305C816C8B64724ECE5F56F853C0A8454BA463CA3C57C5CAE3ECAE12A2CF6A3D",
                       "size":  425984,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_KetThuc_Trai_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_KetThuc_Trai_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_MatTrang_San_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "4B30037593A9DB303AC97CF6FE7552F6F36EF68F51E7E28428041E374F76938E",
                       "size":  503808,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_MatTrang_San_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_MatTrang_San_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_Tru_BoGoc_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "6159A7946074460289F88D490663CF45AC17E55AD0A0B8BC9C7D1D1E7F073500",
                       "size":  458752,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_Tru_BoGoc_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_Tru_BoGoc_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_U_San_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "09AB4330A8AD76BA7E620FAF70DF785874AD10FECFD028AE6CA8646D7F9670F4",
                       "size":  753664,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_U_San_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_U_San_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_UC_San_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "3ADBA3D93F7CCF6D367D3B53213FA5B6EA5FEA5BFBD351849969CB36F543CDF8",
                       "size":  499712,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_UC_San_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_UC_San_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_V38x38_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "2B010A89DA49BD1EB7709C685F4978641409160BAB3400034092E803BA59D220",
                       "size":  471040,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_V38x38_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_V38x38_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Acc_V44_GocTrong_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "C4A52A668A2091A0FD13A91949B422F5490CC38F14D614A1C5D30186404FA0FF",
                       "size":  450560,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Acc_V44_GocTrong_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Acc_V44_GocTrong_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Ceiling_Hanger_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "155B2DC7D60B7A61C7564EEF2F049CD4FF06165EE50879E86BF42EB06CD17CF7",
                       "size":  753664,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Ceiling_Hanger_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Ceiling_Hanger_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Ceiling_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "A2FEDB5E8A9D32084F7F072F5C76F498CD9FAD480140A12DE7E504F7D6FE8D2F",
                       "size":  499712,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Ceiling_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Ceiling_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Ceiling_TBar_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "0D25125317D667EBA872ED7E94519FC3DA5EE6F90C37246F04FEA56A9756E7AA",
                       "size":  483328,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Ceiling_TBar_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Ceiling_TBar_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Door_Double_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "748226797AA94F028B4321583646E0C7828AA45D4634E84DDF970EB96EBA6635",
                       "size":  1806336,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Door_Double_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Door_Double_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Door_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "34EAA72B35A138B8D37C6D8F09AFDC6915035AE8B253782B5BC459B8B2C88922",
                       "size":  1757184,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Door_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Door_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_MEP_Frame_Rect_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "C1521EA5B99807AD4E87C7CDB63A50671815FAD01BC41F728F542072F0F4E9AD",
                       "size":  581632,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_MEP_Frame_Rect_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_MEP_Frame_Rect_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_MEP_Frame_Round_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "9627C0CFA83608972DB79DB04458B54E6073C26F0DAA98E5CF413F3119779CCB",
                       "size":  458752,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_MEP_Frame_Round_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_MEP_Frame_Round_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_MEP_Frame_U_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "77E3CE149DEE79BEA6DA218C1C12673B0EA8335C717C487262AF841661D85F3A",
                       "size":  413696,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_MEP_Frame_U_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_MEP_Frame_U_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Tag_R24.rfa",
+                      "category":  "10_Annotations_Tags",
                       "sha256":  "CA559D4A96C4D483051C991F1A57B5068EC0252BAE730964168178F70E410522",
                       "size":  344064,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Tag_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Panel_Tag_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Wall_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "0D6E928EEC4FC8770E306BC4084F7D0EFDB7E4336045086FD5C7D9ED21EC18F3",
                       "size":  507904,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Wall_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Wall_R24.rfa"
                   },
                   {
                       "name":  "RW_Panel_Window_R24.rfa",
+                      "category":  "02_Panel_Architecture",
                       "sha256":  "26B543914B4E216A4F04682096C8CCBD9C5E36EB70E70CC3BB1EC8700448E20B",
                       "size":  778240,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Panel_Window_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Window_R24.rfa"
                   },
                   {
                       "name":  "RW_Sleeve_Duct_Rect_R24.rfa",
+                      "category":  "03_Sleeve_Opening",
                       "sha256":  "650F742BA314DA109FDE8B048A709A44CFA6159F9C6F077F7DD42066584C5651",
                       "size":  753664,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Sleeve_Duct_Rect_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/03_Sleeve_Opening/RW_Sleeve_Duct_Rect_R24.rfa"
                   },
                   {
                       "name":  "RW_Sleeve_Duct_Round_R24.rfa",
+                      "category":  "03_Sleeve_Opening",
                       "sha256":  "EFD2F87C5B18F729B2895235BD594B99DB32937BA32AC1FA47A0BE3980D3F4AA",
                       "size":  454656,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Sleeve_Duct_Round_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/03_Sleeve_Opening/RW_Sleeve_Duct_Round_R24.rfa"
                   },
                   {
                       "name":  "RW_Sleeve_Pipe_Rect_R24.rfa",
+                      "category":  "03_Sleeve_Opening",
                       "sha256":  "12D2D66D6BB8481A7DFB383B601E147D791FF1C8DF70ED8DFFFDD0BBD992F091",
                       "size":  454656,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Sleeve_Pipe_Rect_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/03_Sleeve_Opening/RW_Sleeve_Pipe_Rect_R24.rfa"
                   },
                   {
                       "name":  "RW_Sleeve_Pipe_Round_R24.rfa",
+                      "category":  "03_Sleeve_Opening",
                       "sha256":  "E19FBB8DECC4A5157E8DEEEEBF3CFEBD12DA8B455EEA0CCBE38E80BF196F851B",
                       "size":  454656,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Sleeve_Pipe_Round_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/03_Sleeve_Opening/RW_Sleeve_Pipe_Round_R24.rfa"
                   },
                   {
                       "name":  "RW_Sleeve_Tray_Rect_R24.rfa",
+                      "category":  "03_Sleeve_Opening",
                       "sha256":  "E694B2876DAF84A30EE5F9B09D7EBD5B364657720A26DFC4AE4378EE58C5FD82",
                       "size":  753664,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Sleeve_Tray_Rect_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/03_Sleeve_Opening/RW_Sleeve_Tray_Rect_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Double Support_U_ELC_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "C8C3C13A632A794723727AA6F4A4529CDD7C17C205FAD26610A20C572FF41EA8",
                       "size":  1404928,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Tray%20Double%20Support_U_ELC_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Double%20Support_U_ELC_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Double Support_V_ELC_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "092830E3764C2D57FEF951BEA929636530BA86E0C46B488FE1B5DE320A650D58",
                       "size":  1400832,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Tray%20Double%20Support_V_ELC_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Double%20Support_V_ELC_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Single Support_U_ELC_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "FCD17B1A578FBA386B5AB3DA6C4B099CA2902060E9CD667B9CFDFA88E238BCBE",
                       "size":  1404928,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Tray%20Single%20Support_U_ELC_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Single%20Support_U_ELC_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Single Support_V_ELC_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "F6699666E50CD7A62E49589FF63FC506AF8102E5F3C1182DB3796A1406A7B32A",
                       "size":  1400832,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Tray%20Single%20Support_V_ELC_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Single%20Support_V_ELC_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Stacked Support_U_ELC_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "21D7E504C877AFFE633B45A297CC18C40BD412E5FCBAA9BAE3D0F530A3496583",
                       "size":  1409024,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Tray%20Stacked%20Support_U_ELC_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Stacked%20Support_U_ELC_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Stacked Support_V_ELC_R24.rfa",
+                      "category":  "01_Hanger_Support",
                       "sha256":  "FD2FA7ABBA9E506086E7DAE4EDF829316758FEEEE1C030D76D46F16CC4F9C4BD",
                       "size":  1404928,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_Tray%20Stacked%20Support_V_ELC_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Stacked%20Support_V_ELC_R24.rfa"
                   },
                   {
                       "name":  "RW_WaterChiller_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
                       "sha256":  "63DC610C78EA0AC4EC169211F0460F2ECE80776C86DA84A8EE25794F398B457E",
                       "size":  2363392,
-                      "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/families-latest/RW_WaterChiller_R24.rfa"
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_WaterChiller_R24.rfa"
                   }
               ]
 }
