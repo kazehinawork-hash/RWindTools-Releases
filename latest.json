@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.14",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.14/RWind-Tools-Installer-V26.12.14.zip",
-    "notes":  "- Ban test V26.12.14 (kiem tra tu dong cai dat nhanh ngay khi dong Revit)"
+    "version":  "V26.12.15",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.15/RWind-Tools-Installer-V26.12.15.zip",
+    "notes":  "- Tai Family tu dong theo nhu cau tu GitHub (cache dung chung %LOCALAPPDATA%\\RWindTools\\Family)\n- Giam dung luong bo cai \u0026 cap nhat tu 82 MB xuong ~15 MB\n- Tu phat hien khi Family thay doi ruot (SHA-256) va chi tai lai dung file do"
 }
