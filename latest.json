@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.12",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.12/RWind-Tools-Installer-V26.12.12.zip",
-    "notes":  "- Chay cap nhat an duoi nen (khong hien cua so PowerShell)\n- Sua mau chu sang ro o khung noi dung thay doi\n- Tu xoa sach file tam ngay sau khi cai xong"
+    "version":  "V26.12.13",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.13/RWind-Tools-Installer-V26.12.13.zip",
+    "notes":  "- Toi uu toc do cai dat nen ngay khi dong Revit (Wait-Process)\n- Dung thu muc tam on dinh trong LocalAppData va tu xoa sach sau khi cai"
 }
