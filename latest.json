@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.17",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.17/RWind-Tools-Installer-V26.12.17.zip",
-    "notes":  "- Moi: [update] add one-click Restart Revit Now button with automatic relaunch after install"
+    "version":  "V26.12.18",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.18/RWind-Tools-Installer-V26.12.18.zip",
+    "notes":  "- Moi: [update] add one-click Restart Revit Now button with automatic relaunch after install\n- Moi: [publish] auto-extract core release notes from commits and track last published commit\n- Moi: [family] organize GitHub families by category folders and support recursive local Family scan\n- Moi: [family] load families on-demand from GitHub with shared LocalAppData cache and slim ZIP installer"
 }
