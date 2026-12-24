@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-24T06:57:12Z",
+    "updatedAt":  "2026-12-24T07:05:22Z",
     "files":  [
                   {
                       "name":  "RW_Chiller Double Support_PU_U_Pipe_R24.rfa",
@@ -161,6 +161,20 @@
                       "sha256":  "192EDC59739D4862CD6EB7200EEDE02EA80859D836E3FCB96D09DB8E5345E75A",
                       "size":  1576960,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Stacked%20Support_V_Duct_R24.rfa"
+                  },
+                  {
+                      "name":  "RW_Duct_HEPA_Box_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "sha256":  "76A6171E5796142E944D112F35016920F7F32B0111A2EC354D393F2FFF71D2EE",
+                      "size":  458752,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_HEPA_Box_R24.rfa"
+                  },
+                  {
+                      "name":  "RW_Duct_VCD_Rect_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "sha256":  "B1ABBA7697B59D1C957B05A9FE1862742141648E0F4887EA04BDA3026BD89E64",
+                      "size":  462848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_VCD_Rect_R24.rfa"
                   },
                   {
                       "name":  "RW_ElecCabinet_R24.rfa",
@@ -380,6 +394,27 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/02_Panel_Architecture/RW_Panel_Window_R24.rfa"
                   },
                   {
+                      "name":  "RW_Pipe_ButterflyValve_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "sha256":  "E15123FBC335154C0E162DB0C217E4A3DB8992FEBE6E7421BC21F282BC5DC163",
+                      "size":  462848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_R24.rfa"
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "sha256":  "7511C9D7D986706D2F4A977A822849A4BEBF19EEDF12DBFCA4FBA82DED76E08E",
+                      "size":  471040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_R24.rfa"
+                  },
+                  {
+                      "name":  "RW_Siphon.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "sha256":  "39F6B6073D5FCD5655AFD062A02BD790DA535C53ED67B73EC4B595236ED693E5",
+                      "size":  454656,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Siphon.rfa"
+                  },
+                  {
                       "name":  "RW_Sleeve_Duct_Rect_R24.rfa",
                       "category":  "03_Sleeve_Opening",
                       "sha256":  "650F742BA314DA109FDE8B048A709A44CFA6159F9C6F077F7DD42066584C5651",
@@ -413,6 +448,13 @@
                       "sha256":  "E694B2876DAF84A30EE5F9B09D7EBD5B364657720A26DFC4AE4378EE58C5FD82",
                       "size":  753664,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/03_Sleeve_Opening/RW_Sleeve_Tray_Rect_R24.rfa"
+                  },
+                  {
+                      "name":  "RW_Sprinkler_Pendent_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "sha256":  "1373F9E6FB8F06CFBF8AC4C2BBE0BA7680830D70E821A7153EC5A6FA77EEB45E",
+                      "size":  454656,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Sprinkler_Pendent_R24.rfa"
                   },
                   {
                       "name":  "RW_Tray Double Support_U_ELC_R24.rfa",
