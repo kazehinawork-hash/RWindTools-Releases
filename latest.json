@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.18",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.18/RWind-Tools-Installer-V26.12.18.zip",
-    "notes":  "- Moi: [update] add one-click Restart Revit Now button with automatic relaunch after install\n- Moi: [publish] auto-extract core release notes from commits and track last published commit\n- Moi: [family] organize GitHub families by category folders and support recursive local Family scan\n- Moi: [family] load families on-demand from GitHub with shared LocalAppData cache and slim ZIP installer"
+    "version":  "V26.12.19",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.19/RWind-Tools-Installer-V26.12.19.zip",
+    "notes":  "- Moi: [online-family] add Online Family browser with real RFA thumbnails, version \u0026 category filters (#125)\n- Sua loi: [mep] pick the base fitting family when several variants match\n- Sua loi: [drainage] restore wye angle on sloped pipes for combined Tee+Y families\n- Sua loi: [drainage] place wye on all branch directions, sloped pipes and risers\n- Sua loi: [publish] preserve local Category folder when syncing families to GitHub\n- Cap nhat 167 file Family moi"
 }
