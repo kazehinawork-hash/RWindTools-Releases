@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.15",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.15/RWind-Tools-Installer-V26.12.15.zip",
-    "notes":  "- Tai Family tu dong theo nhu cau tu GitHub (cache dung chung %LOCALAPPDATA%\\RWindTools\\Family)\n- Giam dung luong bo cai \u0026 cap nhat tu 82 MB xuong ~15 MB\n- Tu phat hien khi Family thay doi ruot (SHA-256) va chi tai lai dung file do"
+    "version":  "V26.12.16",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.16/RWind-Tools-Installer-V26.12.16.zip",
+    "notes":  "- Moi: [publish] auto-extract core release notes from commits and track last published commit\n- Moi: [family] organize GitHub families by category folders and support recursive local Family scan\n- Moi: [family] load families on-demand from GitHub with shared LocalAppData cache and slim ZIP installer\n- Sua loi: [update] wake updater instantly via Wait-Process and use LocalAppData temp dir"
 }
