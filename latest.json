@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.19",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.19/RWind-Tools-Installer-V26.12.19.zip",
-    "notes":  "- Moi: [online-family] add Online Family browser with real RFA thumbnails, version \u0026 category filters (#125)\n- Sua loi: [mep] pick the base fitting family when several variants match\n- Sua loi: [drainage] restore wye angle on sloped pipes for combined Tee+Y families\n- Sua loi: [drainage] place wye on all branch directions, sloped pipes and risers\n- Sua loi: [publish] preserve local Category folder when syncing families to GitHub\n- Cap nhat 167 file Family moi"
+    "version":  "V26.12.20",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.20/RWind-Tools-Installer-V26.12.20.zip",
+    "notes":  "- Sua loi: [publish] bß╗Å qua th╞░ mß╗Ñc Family\\_Docs khi ph├ít h├ánh v├á qu├⌐t family\n- Moi: [online-family] giao diß╗çn theo theme/ng├┤n ngß╗» chung v├á ß║únh 3D render sß║╡n\n- Cap nhat 85 file Family moi"
 }
