@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.22",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.22/RWind-Tools-Installer-V26.12.22.zip",
-    "notes":  "- Sua loi: [online-family] báo nguồn danh sách, bỏ family chú thích khi render, sửa bản chép Family\n- Sua loi: [family] giữ đủ danh sách khi GitHub lỗi"
+    "version":  "V26.12.23",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.23/RWind-Tools-Installer-V26.12.23.zip",
+    "notes":  "- Moi: [ui] add Cosmos theme with 7 hi-res NASA/Hubble planets and dynamic per-planet palettes\n- Cap nhat 32 file Family moi"
 }
