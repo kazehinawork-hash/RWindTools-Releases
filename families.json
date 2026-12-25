@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-25T08:42:23Z",
+    "updatedAt":  "2026-12-25T12:48:59Z",
     "files":  [
                   {
                       "name":  "RW_Anno_Callout Head.rfa",
@@ -132,91 +132,31 @@
                       "thumbnailSha256":  "54B166DCD4B3611F31324C34C3C36127681BC49014A5A9D1F8A81239C2AAD745"
                   },
                   {
-                      "name":  "RW_CableTray_Channel Horizontal 4-Way Cross(std).rfa",
+                      "name":  "RW_CableTray_Connector 45 Degree.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "4A2376890A6FDC94E75B914187887B160BDEFB12533A7F536F7A510B49F746BD",
-                      "size":  569344,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Horizontal%204-Way%20Cross(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Horizontal%204-Way%20Cross(std).png",
-                      "thumbnailSha256":  "29CC431A13A2230B41729A88A783795220493067805BFD433F5DCD7CF24EAE47"
+                      "sha256":  "6B0F21695CE25144A7D29652BD8593E6F1BDE221EA814DFEC137C18942FF8223",
+                      "size":  520192,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Connector%2045%20Degree.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
-                      "name":  "RW_CableTray_Channel Horizontal Bend(std).rfa",
+                      "name":  "RW_CableTray_Connector Vertical Hinge.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "169DF476EAC50DB1F6EF5DB745102C672DBD3121D7677F1A111EA4B9F8510FF8",
-                      "size":  548864,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Horizontal%20Bend(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Horizontal%20Bend(std).png",
-                      "thumbnailSha256":  "97CD954A25ADF9477BE6E9992F7FC5BE6887F0709BBB9EC8E09DD5DFB4C9062C"
-                  },
-                  {
-                      "name":  "RW_CableTray_Channel Horizontal Bend.rfa",
-                      "category":  "13_Cable_Tray_Fittings",
-                      "revitVersion":  "2024",
-                      "sha256":  "A345103D477E0A3E357E7FCA177D3E7FF1F1323A9B420DECB9EE4F339D305BFA",
-                      "size":  892928,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Horizontal%20Bend.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Horizontal%20Bend.png",
-                      "thumbnailSha256":  "6DA5A1C1D324663C81546C151CC042DAA77C4974E2130597B9BB5D969F3935B8"
-                  },
-                  {
-                      "name":  "RW_CableTray_Channel Horizontal Tee(std).rfa",
-                      "category":  "13_Cable_Tray_Fittings",
-                      "revitVersion":  "2024",
-                      "sha256":  "F1D9BDD252792AA9E076EA292F402E6D3158019A085A8D344C612C33CCB10259",
-                      "size":  942080,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Horizontal%20Tee(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Horizontal%20Tee(std).png",
-                      "thumbnailSha256":  "CAFE5497F990C7B105CB5BCBBEEF3695E80C2D7714147628E337C6ED7C32D416"
-                  },
-                  {
-                      "name":  "RW_CableTray_Channel Reducer(std).rfa",
-                      "category":  "13_Cable_Tray_Fittings",
-                      "revitVersion":  "2024",
-                      "sha256":  "8A916E125B2F0408AB898A3B8D4F6E8B57ED4D9686DEA52340F6D97D6B1FB876",
-                      "size":  569344,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Reducer(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Reducer(std).png",
-                      "thumbnailSha256":  "A1D8471FF83D51DAF1DA621926F0CC4B33D99602AAA647DFC18370448CFAECD7"
-                  },
-                  {
-                      "name":  "RW_CableTray_Channel Vertical Inside Bend(on wall).rfa",
-                      "category":  "13_Cable_Tray_Fittings",
-                      "revitVersion":  "2024",
-                      "sha256":  "76EEA83CB6AA1089BB38C51C901AD03277FB738DEC8B4A4D2D6180706130339C",
-                      "size":  933888,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Vertical%20Inside%20Bend(on%20wall).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Vertical%20Inside%20Bend(on%20wall).png",
-                      "thumbnailSha256":  "C676927DA228E01AFA73191679402D23F3D1F712E4E92096E50F6AE51F3727F6"
-                  },
-                  {
-                      "name":  "RW_CableTray_Channel Vertical Inside Bend(std).rfa",
-                      "category":  "13_Cable_Tray_Fittings",
-                      "revitVersion":  "2024",
-                      "sha256":  "9405068CCB42422875179DECD899DA2A301CD306C5A7FC6FB717EE574152AAD3",
-                      "size":  892928,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Vertical%20Inside%20Bend(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Vertical%20Inside%20Bend(std).png",
-                      "thumbnailSha256":  "410F2FCEB8C4C71797ADE7B1E93CDEC7DDDC82B9D319725C1DF2BE7B4625B372"
-                  },
-                  {
-                      "name":  "RW_CableTray_Channel Vertical Outside Bend(std).rfa",
-                      "category":  "13_Cable_Tray_Fittings",
-                      "revitVersion":  "2024",
-                      "sha256":  "41A2EB633A2D51AF3DE34F3378F48802A05CAA88312EEDD6E1F7FC76A8D11600",
-                      "size":  892928,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Channel%20Vertical%20Outside%20Bend(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Channel%20Vertical%20Outside%20Bend(std).png",
-                      "thumbnailSha256":  "EDEDBE405EC8E3D764684D8D8199E1830BF6EDEBA76D9695822C3579F1B08EC1"
+                      "sha256":  "9FEF7B90779FF072781D4DD53623AFC8AACE262546F23A599D396D266E39D62D",
+                      "size":  528384,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Connector%20Vertical%20Hinge.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_CableTray_Ladder Horizontal Bend.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "79378E475F2E971BFA79D730E8811C8F386940A52D1BEDE819411E9CF0AD38CE",
-                      "size":  974848,
+                      "sha256":  "92A5D2159C6DA3856987F9694D86BF6172E8B1B4507683CA9C9E1230A210D531",
+                      "size":  704512,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Horizontal%20Bend.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Horizontal%20Bend.png",
                       "thumbnailSha256":  "602403BD75B2222C35C3086B71A5DBD8B75E4FC805EAC29FEFDCC58234442D22"
@@ -225,8 +165,8 @@
                       "name":  "RW_CableTray_Ladder Horizontal Cross.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "478DA6C60F5627116744F0DF8B7B06FAA5CDBB35CB6706E8A153DD9E0A53CFD1",
-                      "size":  950272,
+                      "sha256":  "EA85E0B07E0739C095F602F5F120683D0883DA563E647DC085C24F4C51421BB3",
+                      "size":  761856,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Horizontal%20Cross.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Horizontal%20Cross.png",
                       "thumbnailSha256":  "3E6D5C2527C242330674274DEA5F98DBB714FA0FA108433D8E06F15BE394DCDE"
@@ -235,8 +175,8 @@
                       "name":  "RW_CableTray_Ladder Horizontal Tee.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "B50BEEF288B391F2338484B852B13A25E0098501A1F9AE80C4614DD0F275C918",
-                      "size":  892928,
+                      "sha256":  "3284F3661C64AEA4504EA9BB376D7F7BFA06FA0A036822C0B27B583C3DC9F00E",
+                      "size":  720896,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Horizontal%20Tee.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Horizontal%20Tee.png",
                       "thumbnailSha256":  "4876839A7EEB01F35C39257FFC60F51FBE5F6B3699B7669FF0B269AAE20FA66C"
@@ -245,8 +185,8 @@
                       "name":  "RW_CableTray_Ladder Reducer.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "75114DF1DB1D139DCB1BD9BACC98E2EEA82F50E46DE84875B803564124C7411A",
-                      "size":  1146880,
+                      "sha256":  "469DA8F9DF10FAC45EB67F509D8FEB4986B39CCD463CD38AA2A2507DC1688B8E",
+                      "size":  671744,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Reducer.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Reducer.png",
                       "thumbnailSha256":  "803C3B19C4E723ABA8199C5EBC4800F12736064774B1B304872B5C1F4DCA09F5"
@@ -255,8 +195,8 @@
                       "name":  "RW_CableTray_Ladder Union.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "E98224A0EB9573500B7EA23502905CFDEE12F1F8625347C5CEFD596086F18E9B",
-                      "size":  512000,
+                      "sha256":  "F99E257A22F85EB1E41A735C2668C95C798C23E9587D70BF3AF20EEF08E38FCD",
+                      "size":  524288,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Union.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Union.png",
                       "thumbnailSha256":  "A40F8609F1B335A1B114F02066F452BA67DE1CDDC023B58CFF701030B85E77FA"
@@ -265,8 +205,8 @@
                       "name":  "RW_CableTray_Ladder Vertical Inside Bend.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "A3385AA0B203BC45FE77FEDDBE58BBAE5BA6632E1A581030D800C2F50C10F6C7",
-                      "size":  577536,
+                      "sha256":  "7986FE5721446F434EEFF1C25E2E4F9D6E5F8AD60ADBF9612FDC64FC983930DE",
+                      "size":  667648,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Vertical%20Inside%20Bend.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Vertical%20Inside%20Bend.png",
                       "thumbnailSha256":  "EA3722B11867952F654D4A5DF01BC45891079E3C86B015C7698C27B0F5F6AB0B"
@@ -275,21 +215,151 @@
                       "name":  "RW_CableTray_Ladder Vertical Outside Bend.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "6A0A5BE03F80727B803F27A655CC78B5971635A1FEF2A381E1B9A8827B89C0CA",
-                      "size":  577536,
+                      "sha256":  "4ED863A8440B5CD5843BAD40EEC7296B884492934E99F6C2C1147F223623459A",
+                      "size":  667648,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Ladder%20Vertical%20Outside%20Bend.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Ladder%20Vertical%20Outside%20Bend.png",
                       "thumbnailSha256":  "13E33823E492E8F7EA566799414DF81FA92A9EB859538E35419EDD9E63BDD6E2"
                   },
                   {
-                      "name":  "RW_CableTray_Reducer(std).rfa",
+                      "name":  "RW_CableTray_Trunking Cover Horizontal Bend.rfa",
                       "category":  "13_Cable_Tray_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "C47A0B9722836AEE16ABC56FC1776FE3CF8EACC765D7B2C05B2DB2D677DC7C9B",
-                      "size":  548864,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Reducer(std).rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_CableTray_Reducer(std).png",
-                      "thumbnailSha256":  "B84A4928417C47A101D0379EBDB151DFAA8683C27114EAB9CE015A347C737AF6"
+                      "sha256":  "EF12F9771C02C66D3635F2267ED51184A7AD601158A930DE680229594BA1E21D",
+                      "size":  479232,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Horizontal%20Bend.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Cover Horizontal Cross.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "2465192BADC370B23A7D29449D69241637C37517511DC5AE9983857267E619FC",
+                      "size":  479232,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Horizontal%20Cross.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Cover Horizontal Tee.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B999D00EC3FA1CA871C8E22C2E8FFAAC3AF6FFDB3B7F303C0B3575525D3070B7",
+                      "size":  475136,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Horizontal%20Tee.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Cover Reducer.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "5C2774D663193B430BC92ECF94ACA630CA52069E985D87F62B96D93B3C04D7F0",
+                      "size":  462848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Reducer.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Cover Straight.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "CD8C9BCE0D406BC5080F52BB93B9FD2371C5B44382CD9FDB6D96F01B6BE3E7B0",
+                      "size":  458752,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Straight.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Cover Vertical Inside Bend.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "753A77408CB0511EF6091BA1F1F2A9B98244FB7BDB3FCA8B0F1219AF9B3D8CD7",
+                      "size":  471040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Vertical%20Inside%20Bend.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Cover Vertical Outside Bend.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "D0573DDA7807A3695E3511D9693048736142A12121A3D8E685473911B12A7C8E",
+                      "size":  471040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Cover%20Vertical%20Outside%20Bend.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Horizontal Bend.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "C8EDEAA21E178E8616B4C8BF6738C73C9D74203E652393D9D8430D0C4F433819",
+                      "size":  565248,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Horizontal%20Bend.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Horizontal Cross.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "75FE9450F41ADC1999175B52DDA209D9424EBBA866EA941E0A030F186AFEBCB9",
+                      "size":  606208,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Horizontal%20Cross.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Horizontal Tee.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "8F3EA1D220CADE36EE818E8A57869357F861581972EF372B849151C8B4F779B0",
+                      "size":  573440,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Horizontal%20Tee.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Reducer.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "F5FB76292F889FA7B2857C361C22CC6D2F0149714E7E73E176ACB0A8B4DCA42D",
+                      "size":  536576,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Reducer.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Union.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B08C050C234C9A7C33E197F604E39A8E2133D724DEA71E1F53B33E2CDB724C32",
+                      "size":  524288,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Union.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Vertical Inside Bend.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "57DB32DAC789E0C398679A67E365E8D16FFB50D3972AE1C597EE333DA9DA8CE6",
+                      "size":  540672,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Vertical%20Inside%20Bend.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_CableTray_Trunking Vertical Outside Bend.rfa",
+                      "category":  "13_Cable_Tray_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "FB8888820C58AA0E1CEFD69EFEF6DDEB20D557D171A3CA3F094FE075336F7CC9",
+                      "size":  540672,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_CableTray_Trunking%20Vertical%20Outside%20Bend.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_Chiller Double Support_PU_U_Pipe_R24.rfa",
