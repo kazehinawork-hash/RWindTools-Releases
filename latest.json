@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.21",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.21/RWind-Tools-Installer-V26.12.21.zip",
-    "notes":  "- Sua loi: [ui] cuộn con lăn thống nhất cho mọi cửa sổ\n- Sua loi: [online-family] kiểm tra SHA-256, báo đúng khi Load thất bại, chặn family trùng tên\n- Sua loi: [family] tool nhận tham số family tên RW_ và tên cũ\n- Sua loi: [family] Hanger chỉ tải family cần dùng, sửa phân nhóm và chữ ghi chú phát hành\n- Cap nhat 243 file Family moi"
+    "version":  "V26.12.22",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.22/RWind-Tools-Installer-V26.12.22.zip",
+    "notes":  "- Sua loi: [online-family] báo nguồn danh sách, bỏ family chú thích khi render, sửa bản chép Family\n- Sua loi: [family] giữ đủ danh sách khi GitHub lỗi"
 }
