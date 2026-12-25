@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.24",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.24/RWind-Tools-Installer-V26.12.24.zip",
-    "notes":  "- Sua loi: chặn license cho Online Family và sửa cửa sổ bị cắt khi có cột trang trí"
+    "version":  "V26.12.27",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.27/RWind-Tools-Installer-V26.12.27.zip",
+    "notes":  "- Sua loi: [publish] truyền ghi chú phát hành qua file để không vỡ lệnh gh\n- Sua loi: [ui] nút \"Kiểm tra cập nhật\" không còn bị cắt chữ\n- Toi uu: [ui] gỡ theme Dark và Light, giữ 5 theme trong danh sách"
 }
