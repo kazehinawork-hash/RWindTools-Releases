@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-25T16:15:18Z",
+    "updatedAt":  "2026-12-27T11:58:05Z",
     "files":  [
                   {
                       "name":  "RW_Anno_Callout Head.rfa",
@@ -22,6 +22,16 @@
                       "thumbnailSha256":  "D1C31CA4AF30D843F0BAD76D25658B6F893C64DF8507CE1AD54CBF7E9B165F88"
                   },
                   {
+                      "name":  "RW_Anno_Door Tag.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "B5362FECBDD314FC3FFAA7765377740819B437B22625B3CEB88D5870726034BA",
+                      "size":  372736,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_Door%20Tag.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_Door%20Tag.png",
+                      "thumbnailSha256":  "BDD9B422C9C11380F8E36FF12096C3E334051D315B674B862E65A390126AE766"
+                  },
+                  {
                       "name":  "RW_Anno_Elevation Mark Body Square.rfa",
                       "category":  "10_Annotations_Tags",
                       "revitVersion":  "2024",
@@ -42,6 +52,26 @@
                       "thumbnailSha256":  "66A3FE6BEAE84F564B898A7183DDC7F56F13044A7D992B1B537078D5D481D75C"
                   },
                   {
+                      "name":  "RW_Anno_Grid Head Circle.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "4B77DB8D5A63CF02B302FB2692D4319B3F1540107C5DF1BFB3ED290CDCE4861C",
+                      "size":  372736,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_Grid%20Head%20Circle.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_Grid%20Head%20Circle.png",
+                      "thumbnailSha256":  "5A210005F373D862FD237B1DDB049247A777FE9FCB1275C9B827607AEC4D0982"
+                  },
+                  {
+                      "name":  "RW_Anno_Keynote Tag.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "5A51DC8511CD588C24E18B5B53351D2C651973A3D6F6C708AA1D326B5DC07A66",
+                      "size":  376832,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_Keynote%20Tag.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_Keynote%20Tag.png",
+                      "thumbnailSha256":  "9C35EF2C9CB3713807D6E2CD9D4C70B3CEC05468C838D87394F95FCF4BEABEE5"
+                  },
+                  {
                       "name":  "RW_Anno_Level Head Circle.rfa",
                       "category":  "10_Annotations_Tags",
                       "revitVersion":  "2024",
@@ -60,6 +90,26 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_Mechanical%20Equipment%20Tag.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_Mechanical%20Equipment%20Tag.png",
                       "thumbnailSha256":  "B6B9BF6949B848E03238041E19554FA6731EA8405F1EC1507AEA47595BA83ECF"
+                  },
+                  {
+                      "name":  "RW_Anno_North Arrow.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "4C474CA37E38048F2FC9297068D0950B540D54A0547C91B9E9132DF1CEF456B0",
+                      "size":  372736,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_North%20Arrow.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_North%20Arrow.png",
+                      "thumbnailSha256":  "479500C456508A38EA3B0402679F9F2BAB6659E2C7AEBE5C47077D23D11B827B"
+                  },
+                  {
+                      "name":  "RW_Anno_Room Tag.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "C15EF2F48D9E0EE6FE1AF5B43C9EB17E03322ABF272A45607AE582EB28CF0740",
+                      "size":  376832,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_Room%20Tag.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_Room%20Tag.png",
+                      "thumbnailSha256":  "277770579EA919BBCF2E1E3615E3ECFED68923D75AD8FB554CF03689D0954B2F"
                   },
                   {
                       "name":  "RW_Anno_Section Head Filled.rfa",
@@ -130,6 +180,16 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_View%20Title.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_View%20Title.png",
                       "thumbnailSha256":  "54B166DCD4B3611F31324C34C3C36127681BC49014A5A9D1F8A81239C2AAD745"
+                  },
+                  {
+                      "name":  "RW_Anno_Window Tag.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "E297835683F329AE356E00FF8C0C438C363A64F45D8E73D9958144C2C15828A9",
+                      "size":  372736,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_Anno_Window%20Tag.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Anno_Window%20Tag.png",
+                      "thumbnailSha256":  "678C2183C4BFBC942E0819E28734A73E9E00FFE676516415EF755CE64DB3891A"
                   },
                   {
                       "name":  "RW_CableTray_Connector 45 Degree.rfa",
@@ -722,6 +782,46 @@
                       "thumbnailSha256":  "6C1568412584EA1CD7233D87BE80C4498DB41C9C2FC3CA4454A4500117EE2187"
                   },
                   {
+                      "name":  "RW_Duct_Diffuser_Round_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "A63F7923E1CD4A008AAB9740BEB56E8039B4EFF7B0AEB9011B0B8CFD8308EB6D",
+                      "size":  892928,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_Diffuser_Round_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_Diffuser_Round_R24.png",
+                      "thumbnailSha256":  "9CB02B429113C819C61160595DF7CCCF1AC509D6473D2DB7606AECFB5A057B36"
+                  },
+                  {
+                      "name":  "RW_Duct_Diffuser_Square_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "6595D64E95AC0098FFA0E3DE4A72EE335A0C669A9016B23374F503794814838E",
+                      "size":  622592,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_Diffuser_Square_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_Diffuser_Square_R24.png",
+                      "thumbnailSha256":  "25C508D6EEEC21D4825143CBCA180342561E2EA8718343843A244C46220C1B35"
+                  },
+                  {
+                      "name":  "RW_Duct_FireDamper_Rect_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "BB5CA1382CA8C13443625346F807F166005D7CD8542C40D6D9F6FA8880A08DFD",
+                      "size":  933888,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_FireDamper_Rect_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_FireDamper_Rect_R24.png",
+                      "thumbnailSha256":  "87B0935A93F05FEC443B88EBB2ACC8DD24E76B62D84ECA3A8867D926BC1A6683"
+                  },
+                  {
+                      "name":  "RW_Duct_Grille_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "61C8DE0E81A0393504D899705E2296FE12FCFCB7CFE1B5D44A988331E2D80773",
+                      "size":  598016,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_Grille_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_Grille_R24.png",
+                      "thumbnailSha256":  "9F18E4D7D3EF0F87DA7E0628523BA6D2CC28062864C74ED9087EC24BE733E1D5"
+                  },
+                  {
                       "name":  "RW_Duct_HEPA_Box_R24.rfa",
                       "category":  "06_Duct_Accessories",
                       "revitVersion":  "2024",
@@ -730,6 +830,16 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_HEPA_Box_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_HEPA_Box_R24.png",
                       "thumbnailSha256":  "191C96ECD627D8023B8D2C10EDC523266BC10F43862DC09A3EB1232E09AAC456"
+                  },
+                  {
+                      "name":  "RW_Duct_Louver_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "E26BCF1C492B345E513237B6479276523AD04CD92EE0049A9D201405202647A4",
+                      "size":  1064960,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_Louver_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_Louver_R24.png",
+                      "thumbnailSha256":  "95620E64946200B93B5476CAA18A911E81C0D91058695D1E9C36181B5B8FBB8E"
                   },
                   {
                       "name":  "RW_Duct_REC_Cap End (C flanged).rfa",
@@ -1092,6 +1202,106 @@
                       "thumbnailSha256":  "1B9DB596CD8ECB7E8C6253E625D479ED6E0BB5FC14BBA36DBC70FA6A27964D05"
                   },
                   {
+                      "name":  "RW_Duct_VCD_Round_R24.rfa",
+                      "category":  "06_Duct_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "D7F5C3616DA2D99869455222D24D9EAD42137E24618D3D7C8D0870C93ECF4F3B",
+                      "size":  835584,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/06_Duct_Accessories/RW_Duct_VCD_Round_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_VCD_Round_R24.png",
+                      "thumbnailSha256":  "04C492A49035F9FCF5EF7D2916A7E216110C35C924BF8E0F3C482005273A1CCE"
+                  },
+                  {
+                      "name":  "RW_Elec_Downlight_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "A83F23EC4D34361840479AC0C50C70B99A5FD686958EFCD29E91D9BF3BB1ABCA",
+                      "size":  598016,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Downlight_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Downlight_R24.png",
+                      "thumbnailSha256":  "937016780C49405A1D674C2F8CA7A0250BBA8CF1A889EF168AF5FD2346F864E8"
+                  },
+                  {
+                      "name":  "RW_Elec_EmergencyLight_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "77633CDB8E0F5048E35ABA0EA35C257751823F4F86DF4C4AE29EB237298B880A",
+                      "size":  958464,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_EmergencyLight_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Elec_ExitSign_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "36EF147ACA582FE2F4E071B1329BBBC854983C15864E2DBB871A18D63E51B9E1",
+                      "size":  962560,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_ExitSign_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Elec_Generator_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "E4CF263A542BB5B85FBA32B9A363C69C0FCF8EDF23906EB76EC645BE81AE1435",
+                      "size":  1011712,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Generator_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Elec_LedPanel_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "100373347D3CE465B00E4F59F94E81F8B0E09972C90F79F6ADBAE3DB831121AD",
+                      "size":  786432,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_LedPanel_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_LedPanel_R24.png",
+                      "thumbnailSha256":  "6B061AE967AA0E556F62D391651B33A3591B5E337019F9197B4B9725688F4F48"
+                  },
+                  {
+                      "name":  "RW_Elec_MSB_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "0A79860CFE34DC90034146BD271DE04493FAE3452EF7DCAEA2755BB6B5202667",
+                      "size":  983040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_MSB_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Elec_Socket_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "056DF7395234E303E99C88E61A0D1EA9EFE55A104CAD6952D0913980BDC077F9",
+                      "size":  1032192,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Socket_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Socket_R24.png",
+                      "thumbnailSha256":  "0910E43D03BC7CCDDCA6FF785626E94509E4C65F521D454A47B591E6A6616E49"
+                  },
+                  {
+                      "name":  "RW_Elec_Switch_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "4773C134B3F7D2CB552BF3A901948BF1DE33652FE6E5276B578CEDD189C49588",
+                      "size":  1146880,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Switch_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Switch_R24.png",
+                      "thumbnailSha256":  "07A56B6E6569EA572A1388C6F3EFD62203273EE6C32ABCC46B84E1A5474A2998"
+                  },
+                  {
+                      "name":  "RW_Elec_Transformer_R24.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "AC49CED0665C9B507F762806F408EC89997D91026BF63C189404A5EFF43B8C48",
+                      "size":  1224704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Transformer_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
                       "name":  "RW_ElecCabinet_R24.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
@@ -1100,6 +1310,636 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_ElecCabinet_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_ElecCabinet_R24.png",
                       "thumbnailSha256":  "99E81D05F742B4BEC617F130021280F3CBEE0CDED676A9E20F87C61AC5A1CFA3"
+                  },
+                  {
+                      "name":  "RW_ELV_Camera_Bullet_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "21DCC68C6121F27CB6940C893291925A09B35BE201542F30C2435380233E0496",
+                      "size":  557056,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_ELV_Camera_Bullet_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_ELV_Camera_Dome_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "4B62921809BFFEA049BE4F196B68CB2C862AD8BB8319D78B247E7DF8C12DD148",
+                      "size":  958464,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_ELV_Camera_Dome_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_ELV_CardReader_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "91ADFC9A6801DCED2BC0770FEC888C00FA1A91B7DEE786EF50BDB6A671DECE95",
+                      "size":  958464,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_ELV_CardReader_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_ELV_CeilingSpeaker_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "56343EB1ABF20A877C17B14904A70B35241B58262D9A11B2049B4AA18BBF4BB0",
+                      "size":  565248,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_ELV_CeilingSpeaker_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_ELV_DataOutlet_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "2F346D4AB342B886BDAFB66C684BE3AD09F19216B48941D35580085E349E9903",
+                      "size":  544768,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_ELV_DataOutlet_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_ELV_WifiAP_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "C00C16FB7D174AF53C253D83F7BCADF4975F88ADC9305130C7852CA3DA759986",
+                      "size":  548864,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_ELV_WifiAP_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_FA_BellStrobe_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "0EE6EDB5826DD5B13E63A571FBDD6A12B8045289D37FE5B1CBD628795C0C8ACF",
+                      "size":  679936,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_FA_BellStrobe_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_FA_CallPoint_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "D2473D54D960236AF6DEC0E8D53DA724AC93CB3B5CC151F136C1F4A5C0695487",
+                      "size":  692224,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_FA_CallPoint_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_FA_ControlPanel_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "2425D09EA5B1C4DD4C89B7BC2F4F65BE6B265F4611D06A7FAA249209390FD9A9",
+                      "size":  1470464,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_FA_ControlPanel_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_FA_HeatDetector_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "7EBC3EF3D62067A950678121D3BCD9431C1876BC5C79A8A024331B363B19C94D",
+                      "size":  1302528,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_FA_HeatDetector_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_FA_Module_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "50884232ABC19EA00E4CAABBC7CE51679CEF42ECAAE9B9CC71F9FFB4F9294729",
+                      "size":  950272,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_FA_Module_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_FA_SmokeDetector_R24.rfa",
+                      "category":  "15_Other",
+                      "revitVersion":  "2024",
+                      "sha256":  "387C534303E8A3060E6AF7872079804998707FA90309957F3E6FEEC6D2E85D25",
+                      "size":  712704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/15_Other/RW_FA_SmokeDetector_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_AlarmValve_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "6473BB237EB2000CA6C95B6FDA5FD2C7867D681CCA7F804F905EE89A2C8304C6",
+                      "size":  1978368,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_AlarmValve_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Fire_AlarmValve_R24.png",
+                      "thumbnailSha256":  "CDDC089CD60CEA1A236E072AEF73F73F070FFF046C3603C07824E63279FBE855"
+                  },
+                  {
+                      "name":  "RW_Fire_AngleValve_PRV_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "573C80782D2623F1E7A1D0397ABEF127A08A080754C3D72AAAAC705E0F9F974C",
+                      "size":  741376,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_AngleValve_PRV_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_AngleValve_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "8D56E766746E3E9748C86A5204ED026419FE889F248011EA534B2FF3AC3E8A08",
+                      "size":  753664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_AngleValve_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_ButterflyValve_KVS3211_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "1E76F4F749C8C152BC9B45AC963FFB20A5531860E1839A84A6633EB90C3EB6DC",
+                      "size":  2002944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_ButterflyValve_KVS3211_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_ButterflyValve_KVS3212_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "E13410F83A9A227325057362F68B4CD76BD9D23683EFFECAEF982D0B95CFF66E",
+                      "size":  1974272,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_ButterflyValve_KVS3212_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_CheckValve_KVS1151_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "5D3E27DF22D02BCB6626B340FC15472D10DE7BC1604723E76CE942A131DBD8AE",
+                      "size":  2207744,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_CheckValve_KVS1151_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_Extinguisher_AutoBall_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "B67448988F19AFAB23450A18D92003A070B113C336D8789C62BCA6133E8C6C40",
+                      "size":  659456,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_Extinguisher_AutoBall_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_Extinguisher_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "B6ED8073010D91B22305FBE6BAFDFDD53028574F1C64D499A9B4F216355D8276",
+                      "size":  2392064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_Extinguisher_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_FlowSwitch_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "138DB137B36D26E995AF776B77AC2CE56CFBDF1A4674165395F12B388B315E3B",
+                      "size":  1490944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_FlowSwitch_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_FM200_Cylinder_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "1CB94AD6829464407D5130CCE5B783ED6CEBCBF469B01FA671048EE741BB61E7",
+                      "size":  1679360,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_FM200_Cylinder_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_GateValve_KVS4150_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "8F46C0633E728AE0BF1CA2D51D5126C829D51EFCD867CAE400E1660BC76604EA",
+                      "size":  2940928,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_GateValve_KVS4150_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_GateValve_KVS4151_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "3F74E7EBB93E47323714EAD83283853CBD6CF44F28E1760446625EB4F593DCCB",
+                      "size":  2895872,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_GateValve_KVS4151_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_GateValve_KVS4152_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "CD528DE44F5C2E5D21B1309A2D9DCD3CC1AC6C7BB2B88C8D078DCB1D10C5E19B",
+                      "size":  3170304,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_GateValve_KVS4152_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_GateValve_KVS4153_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "97975FF5BB3B25BBAA2C9BEA6C10C7CDA71DAF8C432BD83EE4B07B3CA6B41604",
+                      "size":  2899968,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_GateValve_KVS4153_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_GateValve_KVS4154_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "85F885F344A72A5A2AA8E6DFEB5529F277BDC24307B3A6EF32E95E2FBE4B8EBD",
+                      "size":  2895872,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_GateValve_KVS4154_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_GateValve_KVS4155_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "95D2F8F5658B36F89773132DD2C02E306C84EE0F55EAC7E8DD60079A247D42AD",
+                      "size":  2646016,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_GateValve_KVS4155_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_HoseCabinet_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "F562299046CB4BF84C6B9433C129A37040E4EF28413DF606860FCD0704CB602D",
+                      "size":  4501504,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_HoseCabinet_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Fire_HoseCabinet_R24.png",
+                      "thumbnailSha256":  "15913C079AEE0CB38DA786390E4649047125757D10F57F78948B6FD6FD7C4B21"
+                  },
+                  {
+                      "name":  "RW_Fire_HoseCoupling_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "980466E70F0FE172D88F72B65FACCFB64D7BB04C510FDD3ED9BA079AA3E19AB9",
+                      "size":  667648,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_HoseCoupling_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_HoseReel_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "2D3E6A3529337B0C1E0DEFCCD40121BD604ECB12591D19FAAFCE6E66979DFD6F",
+                      "size":  847872,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_HoseReel_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_HoseRoll_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "527B671A10C8BEF71A5AD66B462E1D76ACFF07AF38E88D03D424AAED4C952EE0",
+                      "size":  1409024,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_HoseRoll_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_HydrantTwoWay_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "30C5AA6DF43748B0C3C5300B4F46F39341403077EEBAC0DA4B8930659C135A61",
+                      "size":  835584,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_HydrantTwoWay_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_IndicatorPost_KVS7780_Vertical_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "1AAAEE34CE34FDAF24C9C09296124993371A68B667DE274C28B718980AD8D4AA",
+                      "size":  598016,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_IndicatorPost_KVS7780_Vertical_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_IndicatorPost_KVS7781_Wall_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "27E1A9E75AD989BDC1A93C656CDB8F4CCB672A962E96914C2438DDACB4D64D71",
+                      "size":  602112,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_IndicatorPost_KVS7781_Wall_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_JockeyPump_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "036A409E8311E3809E908EC460270910384FD26490C3F0552C8583FD89322065",
+                      "size":  827392,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_JockeyPump_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_Nozzle_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "C363D37E9539367662329A024230BE8FEE52CE0517EB877CE8576D8867F1F10A",
+                      "size":  1236992,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_Nozzle_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_Pump_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "703AD01C838837393A0E5F2A459321E99D9A87583FB22EE48C7895E1FFF6E43B",
+                      "size":  1642496,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_Pump_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_SiameseConnection_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "2F89E25BDF2E28171676F0260818B9D5BF4AF2009866244740DB5D78FF96D5F6",
+                      "size":  1974272,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_SiameseConnection_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Fire_YardHydrant_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "CC62E5B0A2D454D180D7D3C8E5316BBD60C5C41768618FE837E7E342D4732E37",
+                      "size":  2121728,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Fire_YardHydrant_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_AHU_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "D6CFBA48B702AA4DA3683AE1F55C05D16919802B220FC2BEA62A0576F2E8F57C",
+                      "size":  557056,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_AHU_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_AHU_R24.png",
+                      "thumbnailSha256":  "A9F917AE982B1EE8A98D794AF592021B781F03485EE0D6C0A1E9A2FF3439174B"
+                  },
+                  {
+                      "name":  "RW_Mech_CoolingTower_Round_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "7A5307EBE812CF6E5918929B871DC32C1D4E48EC7A1F696B58D67504F6DE3B5D",
+                      "size":  1261568,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_CoolingTower_Round_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_Split_Outdoor_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "0F616DAB320BE8FCC80A119E6BF7C80F93518F4F92DA8DD39694BC07E9137E63",
+                      "size":  1110016,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_Split_Outdoor_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_Split_Wall_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "10AFFFEBA094E4FC8ECD6077E52AA498BDEBF5BD8624A485930CF8ED4B25E210",
+                      "size":  692224,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_Split_Wall_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_VRV_Cassette_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "C0839179C5CE8A6426B5C4CEDE17008697631C832C6159C59E2D077AE6264890",
+                      "size":  2121728,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_VRV_Cassette_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_VRV_Ceiling_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "08EAB365D6B6DB43E4EC31422E4A3916947FF49D6584D186E6145B7B0A1B44A4",
+                      "size":  1032192,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_VRV_Ceiling_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_VRV_Duct_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "7196585A753FDB13922E0B9316637153854305C544CDF7F3E91295A20C134101",
+                      "size":  1196032,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_VRV_Duct_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_VRV_Outdoor_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "EB13D73D82303611E893CFDF1F1EE695730EEC9D1CBCFA1ABE68AB6793BAD937",
+                      "size":  1679360,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_VRV_Outdoor_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Daikin_VRV_Wall_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "14D47E4AF2038538F9135900774F11946D932643B4B859C8BC568EA29FE043F1",
+                      "size":  1019904,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Daikin_VRV_Wall_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_ERV_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "C830F0DB3C12559AA553FB277F4F6E923E921F8486DF947B432197E49FE406CF",
+                      "size":  1060864,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_ERV_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_ExpansionTank_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "367C6204DD514ABA8A32FA7177AEE583F296C75323994D462E49C538A13A57AA",
+                      "size":  933888,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_ExpansionTank_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Fan_Inline_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "0D4EABF5A7CE7B14F7FF4F091B3E1572487919F3E1F77085A322A06834DE9124",
+                      "size":  516096,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Fan_Inline_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Fan_Inline_R24.png",
+                      "thumbnailSha256":  "D2752F736222E15527D465D87F617ED0187989D0A49BB2B214B162EB47465838"
+                  },
+                  {
+                      "name":  "RW_Mech_FCU_Ducted_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "8B7A8F05C36AA3B46BC6DD39703DFE439A31F167D100A3DB35EE845CDD45CFAF",
+                      "size":  892928,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_FCU_Ducted_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_FCU_Ducted_R24.png",
+                      "thumbnailSha256":  "12C1E0006807A1E200C69951270E3D20D47106C6C0C7EC8691205F7DBADA3A2C"
+                  },
+                  {
+                      "name":  "RW_Mech_Kruger_CFK_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "6717C85E1BAD4C2A52DAA4BFAB287286E66BB70F2D944448389BE716D3989DAC",
+                      "size":  761856,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Kruger_CFK_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Kruger_CFK_R24.png",
+                      "thumbnailSha256":  "5715E4C4F32ADC8A14F16B777E8478E024498700C99A1D320F599BF712C83F7F"
+                  },
+                  {
+                      "name":  "RW_Mech_Kruger_KCE_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "56D8E13954D1E96505165A9CB020E1810B155BC31D440FE1B052C0EBC008EBC6",
+                      "size":  602112,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Kruger_KCE_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Kruger_KCE_R24.png",
+                      "thumbnailSha256":  "FE27B14801DA501CBA00CE517476FEBF508F121D1840A06A3CE8B5F9E8C524EE"
+                  },
+                  {
+                      "name":  "RW_Mech_Kruger_MXC_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "BEC68375330C2A840D775EEF813EB4E3FC1F5566DF16FE4702CBA21A06A3F9CE",
+                      "size":  1515520,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Kruger_MXC_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Kruger_MXC_R24.png",
+                      "thumbnailSha256":  "63CEDEE89CEC06B352F807EB292272502EDF7AC44813BF1F79313A3A5C8325FA"
+                  },
+                  {
+                      "name":  "RW_Mech_Kruger_RDA_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "3308ED130B79D4D8213C25723BD1F03127A96F64AA2BF9F2FE12A3A5011651FF",
+                      "size":  782336,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Kruger_RDA_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Kruger_RDA_R24.png",
+                      "thumbnailSha256":  "98CBB78BBEE0FC573589BD53B0EA4E09A257286D2DAAC95C342ED00F11475969"
+                  },
+                  {
+                      "name":  "RW_Mech_Kruger_RDC_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "D6BE1CD96F71AEAA8DD27215D44AF187F1733ABEC01CF87A8667758F9F30C44D",
+                      "size":  1327104,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Kruger_RDC_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Kruger_RDC_R24.png",
+                      "thumbnailSha256":  "F8532FBCBB418509F386E0637BF9A86A6993C1626DB3A0569945FA656DDDD64B"
+                  },
+                  {
+                      "name":  "RW_Mech_Kruger_TDA_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "896D2C845DCA0C586387FF114F8FE907E0AE49A05BAA78F4B93CB5A88ACE82C9",
+                      "size":  786432,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Kruger_TDA_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Kruger_TDA_R24.png",
+                      "thumbnailSha256":  "C52D1872BC64C5CBDC1ACCC4CCE85D5CCB2C934B5EF5149372E779B9E9A58417"
+                  },
+                  {
+                      "name":  "RW_Mech_Pump_Booster_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "A09B7044642138E78520D8D39FD284D2BD465654CBE99ADE6CBF0483E31B1D4D",
+                      "size":  983040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Pump_Booster_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_Pump_EndSuction_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "542D5A8A7451891C42DE05F8B6D60C44713111586DDE8CCB26202D09D06CBCF5",
+                      "size":  925696,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Pump_EndSuction_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Pump_EndSuction_R24.png",
+                      "thumbnailSha256":  "812615BD70C594D0992C09C6647F81C530A8B9CD038DAF2C4C45541FF1120990"
+                  },
+                  {
+                      "name":  "RW_Mech_WaterTank_Horizontal_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "1A3D784F02A9B809D3E83009DB17E4D99ACE662D4E9BBA56F251BF6536119EC8",
+                      "size":  712704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_WaterTank_Horizontal_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Mech_WaterTank_Vertical_R24.rfa",
+                      "category":  "04_Mechanical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "5A5C782464A60A2D8FBC566A095E32A29FE0859C01E16EA697DBE6043D255163",
+                      "size":  1204224,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_WaterTank_Vertical_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_PA_SUP_TacKe Hanger (ROD)_Pipe_R24.rfa",
@@ -1402,24 +2242,514 @@
                       "thumbnailSha256":  "BAA08618182B81E0A3ACE76D38219A4813DA18B6AAD08FBFEAB4EA0EF5742075"
                   },
                   {
-                      "name":  "RW_Pipe_ButterflyValve_R24.rfa",
+                      "name":  "RW_Pipe_AirReleaseValve_KVS870_R24.rfa",
                       "category":  "07_Pipe_Accessories",
                       "revitVersion":  "2024",
-                      "sha256":  "80A656C7C2CCF9CCDA7DB292ADB79484CD1D2B2394BE6C2D00B61C029FD27C05",
-                      "size":  1884160,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_R24.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_ButterflyValve_R24.png",
-                      "thumbnailSha256":  "4BCFDECCC5CC5BBA493591633C6F8E266027D364C7E2554238336129884AF97A"
+                      "sha256":  "4536CC64C444EF70EB04057B6E559FFF98426186A7075605EAB81BFD6BE35342",
+                      "size":  806912,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_AirReleaseValve_KVS870_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
-                      "name":  "RW_Pipe_GateValve_R24.rfa",
+                      "name":  "RW_Pipe_BalancingValve_KITZBS20_R24.rfa",
                       "category":  "07_Pipe_Accessories",
                       "revitVersion":  "2024",
-                      "sha256":  "75E9DF6A76C083EB23DD0579F4F396B827F434F4F545A2D0AF45FF69191408E4",
-                      "size":  2703360,
-                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_R24.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_GateValve_R24.png",
-                      "thumbnailSha256":  "7E9AB98456E9F545B0EAFE50F7460B7C0836B5C79773D2371F283675462966FC"
+                      "sha256":  "424D4832ECBB71132B3A4E2EAD5410499BA8D338D66550661A5338F1F9FAB86D",
+                      "size":  610304,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_BalancingValve_KITZBS20_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_BalancingValve_KITZPN16SIGDR_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "4770E375114E63135602E40ED5B15D9B02D0C3C949E4229893F8291CA00EB1D2",
+                      "size":  2158592,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_BalancingValve_KITZPN16SIGDR_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_BallValve_KITZ10FCTB_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "ADF008875A539BD41B117EFCA5DD1BC3559EEBA8061880E74E7B54FA628B374B",
+                      "size":  2314240,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_BallValve_KITZ10FCTB_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_BallValve_KITZT_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "F80DC6000BF0F9E5310DC1C8E5D59A22F0537E6575344F4F37A4E0E250C42339",
+                      "size":  6037504,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_BallValve_KITZT_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_BallValve_KVS303_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "25F04A6E43A20000AF5F4BECBDAB689C7300A02D9408C0F86E4E020C73645F41",
+                      "size":  1736704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_BallValve_KVS303_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_BallValve_KVS308_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "1E79E4654FCFC18E87BCF43586557B8189AB09B4E915B97534162278D4666B0D",
+                      "size":  5640192,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_BallValve_KVS308_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZ10DJE_Lever_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "CDAB2877D5A6AC82510C61ADBD478E13039C46F9541FB4FE7C736C034D4AFCA7",
+                      "size":  1347584,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZ10DJE_Lever_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZ10UB_Lever_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "366A2D86BB4D78C02CD2541527A1D7014BC98F9FA38F7A7B9B2733F5FE39F112",
+                      "size":  1495040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZ10UB_Lever_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZ10XJME_Lever_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "3B07C1660A6FE9F340752017883D03CCAF9CB8735A479772FD5CF1F40AAC0F7F",
+                      "size":  1642496,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZ10XJME_Lever_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZ300SGECE_Lever_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "3A52EE4D223CDBAC6926F26085F0071F62184C6ED87B84DFEFBFF770C23A3E0D",
+                      "size":  1327104,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZ300SGECE_Lever_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZG10DJE_Gear_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "78DC2F57FC43937BEE5426A6312659BF931299C802C8DEA32F3C2AD791AE5AB7",
+                      "size":  2146304,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZG10DJE_Gear_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZG10XJME_Gear_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "3D107D7B4C15498068CD66304DAA1C3781D3E63E00FB9DFB738E5EE177CBC32F",
+                      "size":  2330624,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZG10XJME_Gear_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KITZG300SGECE_Gear_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "4607456CC02FA248B486591DECFBEC556FB4C5FE55A760D6660F185EB714F17B",
+                      "size":  2129920,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KITZG300SGECE_Gear_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KVS300_Gear_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "31EF03E0D6A84939F440BAE5BFD020BD848C75F73F5C2194460EB8FE34D53084",
+                      "size":  2162688,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KVS300_Gear_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KVS300_Lever_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "884E573B323A8657DEF7BDE8E6B3192F0B64498BF452064895BB863BE141F53F",
+                      "size":  1503232,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KVS300_Lever_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KVS310_Gear_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "D1C7327AB7199F259A245C38A4EE53412B785693F1063206A54F67BCD2473DA2",
+                      "size":  2441216,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KVS310_Gear_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ButterflyValve_KVS310_Lever_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "CCABCB9E060469758AC3C3750F73DEFF5E3947D8DAA0F1D416CB1727EA99D490",
+                      "size":  1691648,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ButterflyValve_KVS310_Lever_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZ10BWZ_Wafer_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "56E777C0F0AB7C614398DB02677A4974817AD965305D4742381C3B82270BB3E2",
+                      "size":  1880064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZ10BWZ_Wafer_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZ10FCO_Swing_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "A30CCA4B55733F77F5F631232D23DDB0E4EE7762DA5DD3FBFEA997573CE3B0BC",
+                      "size":  2424832,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZ10FCO_Swing_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZ10FWZ_Wafer_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "CA630CF2B409B1123841380F00C234E7B32EA9B717768F04EA9AB2EB52383491",
+                      "size":  1880064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZ10FWZ_Wafer_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZ10SRBF_Swing_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "7A7B1568D418E5BD4481AA31FC96AA3BA00BDF5E1980FDE9FA26441D387354E5",
+                      "size":  2420736,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZ10SRBF_Swing_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZ125FCSR_Silent_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "C824A4DDDF3BF59B6FF1C65F431F46169C0E39F11FC04D82296A37D1EB2239EE",
+                      "size":  1433600,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZ125FCSR_Silent_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZ125FWNB_DualPlate_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "08B09E4581E0C5F992F73784AB467387AFCD8EF2AB971005907683BFBC697385",
+                      "size":  1503232,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZ125FWNB_DualPlate_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZRF_Lift_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "CCFED9BEECE020FA2C2F9566AC230D15D92B1590E4DBC1E73FEADF6432F217F4",
+                      "size":  1069056,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZRF_Lift_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KITZYR_Swing_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "8EB7541CBBA3EB5C31B2543BA11F1494EDEF61A38678DD90686B61D7F724AE2D",
+                      "size":  6148096,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KITZYR_Swing_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KVS100_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "497489A11E1483B36157211BE7B7A9413D0D81E1654EA1090E4DED0780A6C6BF",
+                      "size":  1503232,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KVS100_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KVS101_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "F8B25A9FA56D61EE4779B6FE3BE5FDCEDA1D57591E4291A88F866103775AD6E2",
+                      "size":  2752512,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KVS101_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KVS103_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "55907923213FA045DD3ADE14FE1DB6E0C5E1EF1815E74B38D9C8988245687E1A",
+                      "size":  2240512,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KVS103_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_CheckValve_KVS105_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "20DA175DDE3D44EED4452C6D0B864E184E3C4B3ACC1060D4E9584313325E5EB7",
+                      "size":  2019328,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_CheckValve_KVS105_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_ControlValve_KITZPN16SIGPIC_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "59603644D7601B8FB5C2C6ABD270D3733879E6EC3AF7F88915A917CF7EE00A53",
+                      "size":  2506752,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_ControlValve_KITZPN16SIGPIC_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_FlexJoint_KVS500F_Single_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "8EA625E84D490CDEA5D971AC5FE3E1A39F25A5C35B3D1BA62A7A797C53B8FD79",
+                      "size":  1687552,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_FlexJoint_KVS500F_Single_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_FlexJoint_KVS500G_Double_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "9C11F3D6137E95D5E8DA1EEE0047ACB59770BC417078E5C1B317A9DACA10B806",
+                      "size":  1736704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_FlexJoint_KVS500G_Double_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_FlexJoint_KVS501T_Union_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "8BCD9C4387507F5B428202A3A8B66CBA3B450BA2E8A69A80BBB7DC58B783AFEA",
+                      "size":  1122304,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_FlexJoint_KVS501T_Union_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_FootValve_KVS600F_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "DF925134D1E31037F361AFA11BA87D8CC5C3566A3861F44319A146F9AB0FD381",
+                      "size":  2445312,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_FootValve_KVS600F_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_FootValve_KVS600T_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "3E2846B8D0166D83FDF4DCDDF882244B759502712E80055B42FB04A87C417412",
+                      "size":  1646592,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_FootValve_KVS600T_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KITZ10FCHI_Indicator_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "725352C4A734C0318395F340DE436BD36DB41D7AA96C7304E89BF42E2C8147C4",
+                      "size":  3416064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KITZ10FCHI_Indicator_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KITZ10FCL_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "322EBE9448B398E6C6FB3120487DFF8767554AF522BE908D0BCA58EDEEA4399B",
+                      "size":  3493888,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KITZ10FCL_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KITZ10SMBF_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "6AE53B1CDE1C5D845F994E253DA9A4BEF512C4828F866DF6F731C7BD1C67D3A6",
+                      "size":  1744896,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KITZ10SMBF_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KITZ125H_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "600152DEA7A0A57BC964A483CE6ECED9AB08DDE2C48B2C863A543C4E0EAD0F58",
+                      "size":  1736704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KITZ125H_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KVS400A_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "1286BC90B871AFEFD63B9581759248601EA9B79FA3D2B1133E2637C1FDFCB3A3",
+                      "size":  3117056,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KVS400A_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KVS400B_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "E217DD564C3A6FEBF0BE9E38CE25D460358657C263B928426622D9036A497D59",
+                      "size":  3227648,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KVS400B_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KVS401_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "05334B5D90BD61DF0E8D68D500A25767D6AD007EF0F1BC8FC39297A541E30639",
+                      "size":  1302528,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KVS401_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KVS403_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "8684583AD97F361367717052BFD078A23D332E343E66636F66E845662F7D6095",
+                      "size":  1736704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KVS403_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GateValve_KVS412_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "0CEEFE421A0E4477ACE32CCA866D85E0F22C22B44BB186D890BBDEE445285773",
+                      "size":  3117056,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GateValve_KVS412_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GlobeValve_KITZ10FCJ_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "59520CFB7361B4B6874AFA01F79A995BAF24AC097F709D0CD7B85F4CC9F5947D",
+                      "size":  2220032,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GlobeValve_KITZ10FCJ_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GlobeValve_KITZ10SPBF_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "9753B2428D63BA6A673B7D573289FEEE3E62F51FA63E821DD1B49C2EEAB46E31",
+                      "size":  1458176,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GlobeValve_KITZ10SPBF_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_GlobeValve_KITZA_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "A113477B87D329FE121A0D307606450415C2EED40F38B6C216333C7E51B18678",
+                      "size":  3784704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_GlobeValve_KITZA_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_PressureGauge_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "F63681D9B2A23539061E75F3227E61AF10E241EBF9F0A39EA1544B4F184CF77D",
+                      "size":  565248,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_PressureGauge_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_PRV_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "2E2F86694328FAD2E742731297AF50454337908F8C1BA404DEE3750CB6526C53",
+                      "size":  1327104,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_PRV_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_Refnet_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "2885970727D93605398E27902DBD33E090DC5441F36E48DFE801DBCD15F22AF7",
+                      "size":  1142784,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_Refnet_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_Pipe_Tapping Saddle.rfa",
@@ -1432,10 +2762,20 @@
                       "thumbnailSha256":  "81100875C80873E39BA2040F1F40177E875433B000FC7CB33F9D0196E7FDB739"
                   },
                   {
+                      "name":  "RW_Pipe_Thermometer_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "BB5EEE3EF952DF3ED265693EDEB55C5792370C9AF4E99DC030D0F87D50124253",
+                      "size":  561152,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_Thermometer_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
                       "name":  "RW_Pipe_Victaulic-EU-FP-FireLock EZ Rigid Coupling Style 009H.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "919A0D173CB3B13D3518E64B605E071FEB2B3E59E5500A9362712F481BE3521C",
+                      "sha256":  "92DA034D81132199838039583C61E894F0DAC19557A6B001A5EC9ADFF6BFCA37",
                       "size":  557056,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Coupling%20Style%20009H.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Coupling%20Style%20009H.png",
@@ -1462,11 +2802,101 @@
                       "thumbnailSha256":  "9EA15810879A887671FC101E4D759634BDDF942AC49207D5FC810CE269FB1B48"
                   },
                   {
+                      "name":  "RW_Pipe_WaterMeter_KVSMTF56_Hot_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "1426B461649869175607358CE67FC2DD318CA5C665DD96DCC34FEDD3A05D112B",
+                      "size":  1187840,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_WaterMeter_KVSMTF56_Hot_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_WaterMeter_KVSMTM55_Cold_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "57948CB4D7EFBF881DD3CC9AC687980B296691A42ADF03EB43BDD35A49482B84",
+                      "size":  1183744,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_WaterMeter_KVSMTM55_Cold_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_WaterMeter_KVSWTM100_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "B681E62F6EBA2489CB3AD7CDCCF5BCE7010AADF9A49D6479ED53298E7127E8C8",
+                      "size":  1560576,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_WaterMeter_KVSWTM100_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_YStrainer_KITZ10FCY_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "8A2B981416B068F13E0E66DC3E275281CDBF61F102A8B33DE2FB5532ECCA4D91",
+                      "size":  2723840,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_YStrainer_KITZ10FCY_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_YStrainer_KITZ10FDY_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "E941500813DBA2303371BDAD71338922471F41C0268CF15C66147B111255083C",
+                      "size":  6217728,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_YStrainer_KITZ10FDY_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_YStrainer_KITZY_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "13F658BBB2D6978628EF3C8E02676869B1273D68B73116431E01D8675FE7AD84",
+                      "size":  6213632,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_YStrainer_KITZY_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_YStrainer_KVS200F_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "DFB91B7CD63F1504ECCB0FD8EE61443CB28AA136EE3732E77D3EA6A9915F0A13",
+                      "size":  2035712,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_YStrainer_KVS200F_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Pipe_YStrainer_KVS200T_R24.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "E0A1A0ACC58566E6AD6580F35EB5FB3CCC2ED659FBFB3C6F87357B9B89F761C7",
+                      "size":  5967872,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_YStrainer_KVS200T_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Elbow 45_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B0F4A10F8D35EEBC3B51D81B9AF35B91F89CD9DA5514F1F41DFE3098401F5C35",
+                      "size":  937984,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Elbow%2045_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Elbow%2045_Re19.png",
+                      "thumbnailSha256":  "95017867B7C7216ED33ECCEC923F6F01E332EF0A10C2CBDC6FE07D859E6767AF"
+                  },
+                  {
                       "name":  "RW_PipeFitt_HDPE TienPhong_Elbow(Fabicated)_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "F9BAC7679A32AA94FAB6D328DC1EEA1399892BB68FE0520E673AC22A10A74AC6",
-                      "size":  770048,
+                      "sha256":  "FB95859FA347484FADBEBBE283B1766A53351937268F90275EADEA694556B243",
+                      "size":  1474560,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Elbow(Fabicated)_Re19.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Elbow(Fabicated)_Re19.png",
                       "thumbnailSha256":  "FB6A365EC74B1D5A7D64026949BCFBF69119E22A3EE0A7BA93AFF6ECD1F7F1BF"
@@ -1475,28 +2905,68 @@
                       "name":  "RW_PipeFitt_HDPE TienPhong_Elbow_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "7FC097B8490BD6A19E639682520B1D0ADBD9E7DDEB401A6E8D51E010E6177AE1",
-                      "size":  622592,
+                      "sha256":  "7941AE0958E1F70545C968E0F59FCC8BEE5C9A4B8E5B1FA4DE19770989C7F4C8",
+                      "size":  942080,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Elbow_Re19.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Elbow_Re19.png",
-                      "thumbnailSha256":  "DED129A4B1EB009C96B3BB34938AAC02A21C12D2DC2389B16CDF51ABA4084977"
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_PipeFitt_HDPE TienPhong_EndCap_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "69F4C70E7237E5DFBC966D4BF81BE070AAA41BA0BE5C03D92C473D7858E1BCE4",
-                      "size":  598016,
+                      "sha256":  "44F8CA771F41BF392A0250D6CDC5863F4BA7F557A1C0223E557C50CE4C16BBC6",
+                      "size":  847872,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_EndCap_Re19.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_EndCap_Re19.png",
-                      "thumbnailSha256":  "7A4367639E5BFA0EAE4696B1D3876BEB48F073EDDB6893B3D85FAEB3CB8E3AAE"
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Female Adaptor_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "91D91A9E7F875605F51E0AB54707DD6D6CFB8108698B2237E53D5FEB1810D792",
+                      "size":  847872,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Female%20Adaptor_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Female%20Adaptor_Re19.png",
+                      "thumbnailSha256":  "5B74483D69F7E32F964E8996E43FC8426E4EFABF9DCD65EE00A0109246F9A673"
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Flange Adaptor_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "9CD02D14472C780990662AF83F4B6D32E7663EA62F677A38DD99081711400C80",
+                      "size":  831488,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Flange%20Adaptor_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Flange%20Adaptor_Re19.png",
+                      "thumbnailSha256":  "6AEC802ECD34FC3ADF135A4E7C09C2D51FB1CC81E5C4BF22B6FCE206DF9C4085"
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Male Adaptor_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "28C341F34C885FFEEAA7AEA95D4D285CA154BEC28D9C09B9996618EC119D823A",
+                      "size":  856064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Male%20Adaptor_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Male%20Adaptor_Re19.png",
+                      "thumbnailSha256":  "F7AE4FCABA7B7F9932E5F2A7D87DA5880B259810996E3E636594EFB19A222AF7"
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Male Elbow_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "9152E53D0C6F2F4047D917B9CBB2B9DE9352E8E13BFBBD649A23FB172FABD089",
+                      "size":  942080,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Male%20Elbow_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Male%20Elbow_Re19.png",
+                      "thumbnailSha256":  "73C3BDA88FDB10F60FD83FB154D3B097BD02E89D0CA2AEF4E85852E4B3B333FB"
                   },
                   {
                       "name":  "RW_PipeFitt_HDPE TienPhong_Reduced Coupling Fabricated_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "A4F28DA8771C6BD45A0EF40FA7BC8FDFF80DBAFD59AD00CDBC76B31F49A0A5AD",
-                      "size":  770048,
+                      "sha256":  "287B34B6D42888A78DA123450057AE9628B5D6DA34D1D639883A8DCEA6A50146",
+                      "size":  684032,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Reduced%20Coupling%20Fabricated_Re19.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Reduced%20Coupling%20Fabricated_Re19.png",
                       "thumbnailSha256":  "C093D3E1B6E9D6B3D5310F180E950799837F957D82A14B407DBF5AB7D1ED9A68"
@@ -1505,28 +2975,48 @@
                       "name":  "RW_PipeFitt_HDPE TienPhong_Reduced Coupling_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "C11875CF99C4884664980B13744705805F11B080A87021DCD14531217693B4A0",
-                      "size":  610304,
+                      "sha256":  "B0BF42ED12D3327050E137338275812B87B49D7F6609808B571FB7F9CEF46A6A",
+                      "size":  864256,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Reduced%20Coupling_Re19.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Reduced%20Coupling_Re19.png",
-                      "thumbnailSha256":  "1F4958C34CEA9B679D90D612868B2CEDB4EC49BE54DDC87FF526BA4C865AF9BD"
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_PipeFitt_HDPE TienPhong_Socket_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "D6A267CB085354AFA07FFBABD3F9D3D293133441AD5922111524C66FCF8AAF3F",
-                      "size":  1114112,
+                      "sha256":  "32E46746C39CED3FEB9A563D3C443F2ABB102FCA85AC1FA5EE2C87410ABAE403",
+                      "size":  843776,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Socket_Re19.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Socket_Re19.png",
-                      "thumbnailSha256":  "3AC35B691F2FF366F697ADA77B5EBFEF1CDD2C797B32CEF11D7864BFDF5809DA"
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Tapping Saddle Compression_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "DC931354D9A8C2C30E4D198903305CCCF9E5A56930876AEE8205F9731CA7D2A4",
+                      "size":  851968,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Tapping%20Saddle%20Compression_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Tapping%20Saddle%20Compression_Re19.png",
+                      "thumbnailSha256":  "14AE95633E1005C209B9C889A8EC0C2FE7C67C0004C2FB38383161A95F8CEFB8"
+                  },
+                  {
+                      "name":  "RW_PipeFitt_HDPE TienPhong_Tapping Saddle Thread_Re19.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "8271996BF97BFB0EBFCE37730F89E47701F7812825618F752609B6BCB4E1AD01",
+                      "size":  839680,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Tapping%20Saddle%20Thread_Re19.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Tapping%20Saddle%20Thread_Re19.png",
+                      "thumbnailSha256":  "B015F7F654F683C46D139B2CCEE2195AE18674A0EF034F32232689FD0A93A87F"
                   },
                   {
                       "name":  "RW_PipeFitt_HDPE TienPhong_Tee Fabricated_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "E3FCF6DFFF148ACAC7E74CD5F90A03671546FCFBEF852F7E6BB794265ECB80B1",
-                      "size":  491520,
+                      "sha256":  "32B7FDCF1579419CC162451849D6D5A53368812990D4EFD9CDEA2A9221BE9163",
+                      "size":  720896,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Tee%20Fabricated_Re19.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Tee%20Fabricated_Re19.png",
                       "thumbnailSha256":  "1DBEFE5E8A050A4E21C12AB55FB9942CCF4EF66DDB7EC6AEEAF64CA878F9BDA7"
@@ -1535,18 +3025,358 @@
                       "name":  "RW_PipeFitt_HDPE TienPhong_Tee_Re19.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "0A19E2C8C9222E54D7C41E0D0284F3538F614E8D20B7D4C3FC349D038F62EADA",
-                      "size":  1130496,
+                      "sha256":  "1EE2780E0373302E4D1D3D6A752AFEFBD265B2B0FA61CFD952E3EDC32222EBAD",
+                      "size":  946176,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PipeFitt_HDPE%20TienPhong_Tee_Re19.rfa",
-                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFitt_HDPE%20TienPhong_Tee_Re19.png",
-                      "thumbnailSha256":  "91717869669CEA6ABAF9A06CC5B14E2205B67C76AD5171D925580BBB13A3A1D0"
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_BidetSpray_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "2B30811794388C153EDCB9F7F9CA65FCEC6376FF271E8F6B11ABCF2E95D6B29C",
+                      "size":  974848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_BidetSpray_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_Bathtub_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "F5222B5E68009DD6651A113D473E27457E941DD41F1570D0DCC7CE47A9F88789",
+                      "size":  2641920,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_Bathtub_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_Bathtub_R24.png",
+                      "thumbnailSha256":  "339AA49F8982DD0EC86CB0402C29518BF33A986A1FF567BC552E97B8FEFC6C43"
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_Lavabo_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "D03319B577390F35D63C1063DA91DE46FEFD1E17C47D50A70DF2126C7C9F30F4",
+                      "size":  4206592,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_Lavabo_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_Lavabo_R24.png",
+                      "thumbnailSha256":  "E94E1D56B98E6C98F9651BEADDF3288E52B0536BDE746B14DB5C046AB00CFA7D"
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_LavaboCounter_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "238DD679FF1AFFF2B22CDC2DAB8E58F25EE129A5807A23C682157359CFA1A7BE",
+                      "size":  1572864,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_LavaboCounter_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_LavaboCounter_R24.png",
+                      "thumbnailSha256":  "0E0726E81A7E0CC4DB8489A0A62073D99D15E3E1E1A407F203CFEA1A86D0B6BB"
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_Shower_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "EBA913B5F8402E2DB51C4230A2B6E5B5113622E1891924665A14D27773E33948",
+                      "size":  1490944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_Shower_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_Shower_R24.png",
+                      "thumbnailSha256":  "A34095BBFDF55FCA1864E2ECEF8171283BFAC26C715357983015931AD0878AEE"
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_Toilet_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "C29ED749A72B0CCDF7EC4D5E2BEAB42B25CB866AA48247ADEA1E7F94AEE26637",
+                      "size":  4587520,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_Toilet_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_Toilet_R24.png",
+                      "thumbnailSha256":  "C02CFD3994CE7DF530AA32A1DEACEEC52C66F2FAB2D3D18BDAEAEF500C860AD4"
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_ToiletWall_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "A8F70A2C0D632E198ACD2D66F6125D43CD6F415A79BA04CDE0926A65DAD66FB8",
+                      "size":  2289664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_ToiletWall_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_ToiletWall_R24.png",
+                      "thumbnailSha256":  "438822992F5085EF3FC5130A99BA601BBFE03385BBEB18B7C86005E8697CC716"
+                  },
+                  {
+                      "name":  "RW_Plumb_Inax_Urinal_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "A8CF50A88285CC9EA3D2260988F822113B22E627BC61F97E836C7FEAA6791CF8",
+                      "size":  4878336,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Inax_Urinal_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Plumb_Inax_Urinal_R24.png",
+                      "thumbnailSha256":  "FE8452567BA5050E543538A17DD82316B17693301417B2AE0F70AE8FAE16FED9"
+                  },
+                  {
+                      "name":  "RW_Plumb_KitchenSink_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "F5678ED1302DEEA8ECBD458A4D0CDC3A3BD636980034EFEDABE8EBF7D86938D7",
+                      "size":  692224,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_KitchenSink_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CS911PVT_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "A4FE2D670B64C15C6DE9A7F714527F67EC5515E7881E6DB5DDCE22438B5812A1",
+                      "size":  860160,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CS911PVT_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CS911VT_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "2BE9B67A2B1F3942EC75FBACBECD3B5C9B5C1041BC3E3C9D13EC29B98C9BD6E6",
+                      "size":  860160,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CS911VT_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CS921PVT_TCF83410_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "EB71D3E94E78A76312089C760D837C93AA4486D89E1177EF4B4294AB1AB30A2A",
+                      "size":  888832,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CS921PVT_TCF83410_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CS921PVT_TCF85510_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "CDD100C791C2E60A050DE8EDF830A5CEAE1DDC825A6C2A4F523CCC1C2AB3D108",
+                      "size":  712704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CS921PVT_TCF85510_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CS921VT_TCF83410_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "7F32C63C097B46EFC7B28F144EBB018EFD4CF5AF7F89F98F403FB9D3999F4397",
+                      "size":  892928,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CS921VT_TCF83410_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CS921VT_TCF85510_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "A2A2CE085F1490783A0B569EE9B7F24F1532EE19ECF3620963FC4C0E047D3BFA",
+                      "size":  720896,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CS921VT_TCF85510_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW522_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "F5B9BB93036AE6A3A67C64BAB0058DABA5E714CF7F2E9EA34F7374FF6C63CA4A",
+                      "size":  593920,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW522_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW532RA_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "BAEF414E05130BD764BDC184E2A57DBA1F6EB71541A6298BC59EF8A5EB520B53",
+                      "size":  565248,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW532RA_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW542_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "D84B6E2001FA418128491161739021787D89D0061B3860576E68161A79A38F73",
+                      "size":  663552,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW542_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW552RA_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "A4876DCB261F2DD6F561D0FAECC6F5BC2EFB3283A80617FCBB8A5AAAAEA797CF",
+                      "size":  638976,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW552RA_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW553A_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "AB4E3742A9A34C325ADCC991DF3A7EAEB5E8FBEA3CF2BC4907B1B55C53512C2C",
+                      "size":  659456,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW553A_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW822_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "873B7666E2C2F994C016FA582CB17C503EA0615A964F52DB5E110AE39C111B83",
+                      "size":  1351680,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW822_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_CW927_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "E5656A42B0C732545DD17DDE6EDE8F5211F37D0D610176E7371322869F29E285",
+                      "size":  950272,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_CW927_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_L1616C_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "FCB436458FEF343E4BFC973E20D2F293385F2E6FF2D4132DECB6220693AD0F43",
+                      "size":  1056768,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_L1616C_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_L1715_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "6B050002E82B1C588F7C159F3DA907DB6CFC9496C13AC0763B15A1650554D143",
+                      "size":  1396736,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_L1715_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_L1716_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "F90BC3FB7EEF03FE354BFBC118033E0122181C03601AB83AA445B18D6E639052",
+                      "size":  1208320,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_L1716_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_PJS01WE_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "4E6A9D10441EAA9890E380FD662DC477A5008B05CF844E3FE63E21EBE64BAA11",
+                      "size":  614400,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_PJS01WE_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_PJS02WE_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "EA61B329EB093BA050CD7AD4718822E6E073B69472283451E4B4E19D83DD5092",
+                      "size":  913408,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_PJS02WE_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_PJS03WE_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "C6F6CE4E1DF69761ECF5154FBC5286D60B723C3AE12028A43D19F9758BB1400B",
+                      "size":  712704,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_PJS03WE_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_Toto_TBW08407A_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "30306E52FC34CFED5553382AD100C0581C018FC45AC94987C4CEE581E2D05202",
+                      "size":  524288,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_Toto_TBW08407A_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_Plumb_WaterHeater_R24.rfa",
+                      "category":  "08_Plumbing_Fixtures",
+                      "revitVersion":  "2024",
+                      "sha256":  "E28922CF2BD1ADA723CEC3915D816F7A7BEF2B936FDF8CFFBE691483DADA1791",
+                      "size":  1007616,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/08_Plumbing_Fixtures/RW_Plumb_WaterHeater_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Bridge D20_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "7FB86B44028FEB7A535AD2F603D7CF852EC8419D5AF728BE4B444911B81122F5",
+                      "size":  466944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Bridge%20D20_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Bridge D25_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B7AB813CFE98681ED46697B0E748C5D2E77E9E594688754FC2E06AA0E945DFBE",
+                      "size":  466944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Bridge%20D25_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Butt Flange_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "E790C5787A0C81AFD4988E2B13638F5B33DBB3FD7773AE6994A8F0B7AC2BD2A5",
+                      "size":  643072,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Butt%20Flange_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Elbow Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "538A5FE434D3612BC38AB838EAFE17AEA31316C2F4C82F4052DB0798F7310F33",
+                      "size":  1306624,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Elbow%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_PPR_Elbow_TienPhong.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "C9D3E96A06A5602FB2C55CE3D60302030066B0C83544CE62735E92DDB5B884E9",
-                      "size":  475136,
+                      "sha256":  "25827F5455799D526AA8D4F8A43426729D9E4C3E601E6CF9312DA2C170097CC2",
+                      "size":  1560576,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Elbow_TienPhong.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Elbow_TienPhong.png",
                       "thumbnailSha256":  "C6D54B7B4A038A9892E9B740145DDC20A22CE54AE97133BD54DCBB65FC407B27"
@@ -1555,38 +3385,118 @@
                       "name":  "RW_PPR_Endcap_TienPhong.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "0143F4BDF02DF023284784C161625C2B1892CD6858D974A0448C5F15678843A8",
-                      "size":  761856,
+                      "sha256":  "7A8B96B711D613BFB0B974448D050E1D082D509A8DCB7213E7A27CF2C03E41D6",
+                      "size":  774144,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Endcap_TienPhong.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Endcap_TienPhong.png",
                       "thumbnailSha256":  "122E09872A298F1BD152290AF4FC1ABE0774BE8485D072CDF95362A17A1A545D"
                   },
                   {
+                      "name":  "RW_PPR_Female Elbow Double_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "794D8C4DFA768C05C75D84357D5E73EB65CF26A69E400D61C6E81226DA6F5215",
+                      "size":  1449984,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Female%20Elbow%20Double_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
                       "name":  "RW_PPR_Female Elbow_TienPhong.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "04F7D00B59271F9D8BC0134BF1A9DD0469BE314869FF0B676CE3FDC068351700",
-                      "size":  851968,
+                      "sha256":  "FF27FFBDF5C64E02D2581F92589669AA88EBE7616E426A449D65141DD227D2DD",
+                      "size":  1298432,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Female%20Elbow_TienPhong.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Female%20Elbow_TienPhong.png",
                       "thumbnailSha256":  "7DAD262C2EB12D284B8EBB637505913B59E61D46DCB42265C0F5700FD93C0D88"
                   },
                   {
+                      "name":  "RW_PPR_Flange_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "7F92856637FF12E763570C346902C18B9394FA8CA4669CE742343FA1E6CDEC77",
+                      "size":  1064960,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Flange_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Gate Valve_TienPhong.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "D3A5EC3C72C0EAC784C60A816A924503EB2E12530E6BF71F6BEB7A59B9242F18",
+                      "size":  753664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_PPR_Gate%20Valve_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Socket Female Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "FBEDCAF6A30A9C53DF2A97C5AC3871ECBFD0A8B58E022BE4B07A7D7A6A897BA5",
+                      "size":  1236992,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Socket%20Female%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Socket Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "D1B88BF6D6FA824734CEDEBDA9CF6573A66F6191CA7365DD6356479C53C7048C",
+                      "size":  696320,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Socket%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
                       "name":  "RW_PPR_Socket_TienPhong.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "3E48CDA1AD22E6F07C9ED0096B42AA6840291909B94BDD6D09070E8D6ED26272",
-                      "size":  745472,
+                      "sha256":  "FA0D36870F7598A3321A5F255F8BAFF0D7C78194931AD7CBC3ED3F3A34CC3AA0",
+                      "size":  684032,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Socket_TienPhong.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Socket_TienPhong.png",
                       "thumbnailSha256":  "ACD2E22CF7AACEC3F6A942B1DC1F7F15566CD3AA64E00D21B35FE760CE7F025E"
                   },
                   {
+                      "name":  "RW_PPR_Stop Valve_TienPhong.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "0A7F85657C3E32277434985B852EBF1743AA802D7753F2DD307FCF08C3B290C0",
+                      "size":  753664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_PPR_Stop%20Valve_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Tee Female Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "888B8319421180759EAD2E5FDA409ED51A9A4D5FB55A4169BD5AF3BEF9B404BA",
+                      "size":  778240,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Tee%20Female%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Tee Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B4CDA15DE55213329F7ADE7E5A7D659825C3A3299AE0918ACF1229C9FE56A797",
+                      "size":  790528,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Tee%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
                       "name":  "RW_PPR_Tee_TienPhong.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "091771DC8BF46BB95111E1AC199C7BE6980B75C6605C4E2AD41AD3B3EEFEE476",
-                      "size":  471040,
+                      "sha256":  "C1B678C64DF2AA42B6727A83D9FE3A4D6BD27865C56082DFC57D61BC500D99FE",
+                      "size":  684032,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Tee_TienPhong.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Tee_TienPhong.png",
                       "thumbnailSha256":  "025F180B021419951974D3334823E599104D9EE494EA0901585C74A9CB314693"
@@ -1595,11 +3505,271 @@
                       "name":  "RW_PPR_Transition_TienPhong.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "EBEB6CB4F30AC7283D8D6A1A5C3AF5508775151D0CBCA72D69419BFEA3ADCA02",
-                      "size":  475136,
+                      "sha256":  "823E2DAE0134416F05326A55C39D9220A592315924B354EEC51E7078CA31D490",
+                      "size":  774144,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Transition_TienPhong.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Transition_TienPhong.png",
                       "thumbnailSha256":  "6CFF09B964132C45F837BCCAB109E695501EC80760C4AAF20D1763EB80872A07"
+                  },
+                  {
+                      "name":  "RW_PPR_Union Female Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "24B5EDC3BF3472262434F8A1E241544D9D012705AFC7FFFE26ACBB546F0F661C",
+                      "size":  765952,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Union%20Female%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Union Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "33E714EC48965750DC451B2C551525312E0E2502A7223B39E7EFC41D0BB0F1E4",
+                      "size":  765952,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Union%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Union_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "7F139E9501A897FD4E309322C031132AB91F5AE4113EA43F443B2CA2E407D469",
+                      "size":  753664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Union_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR_Welded Elbow_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "AEF1C88577284F1515826D0230E6143749FE534801A8136229EB0C8685C16969",
+                      "size":  1466368,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Welded%20Elbow_TienPhong.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Welded%20Elbow_TienPhong.png",
+                      "thumbnailSha256":  "BF83CE65F2D0CC183FD627155CB2B2D9376F6BFDC667BCFD26370CC87B45C768"
+                  },
+                  {
+                      "name":  "RW_PPR_Welded Reducer_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "D12250321B6A08642A6130DF06BD92FC37D42F0E2D3A255F058ECC14A48BF21C",
+                      "size":  675840,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Welded%20Reducer_TienPhong.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Welded%20Reducer_TienPhong.png",
+                      "thumbnailSha256":  "B283B88D1F99E4D5FF2D657AC549C75110210276F60F4D52F50811503FAF8528"
+                  },
+                  {
+                      "name":  "RW_PPR_Welded Tee_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "DE8AF900A79CAD7D469906153F4663CC39F5D7B6689D20274084C2C3AF105E7C",
+                      "size":  708608,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Welded%20Tee_TienPhong.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Welded%20Tee_TienPhong.png",
+                      "thumbnailSha256":  "6185A67B69AE9F0872DD5DB5829C66776ED2D26C1B23B060B85CD391EB94D30B"
+                  },
+                  {
+                      "name":  "RW_PPR2L_Bridge D20_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "76913472A0B9DB9A007867238462164C56E3E5351AC4292FD9362AC10F11DFDB",
+                      "size":  466944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Bridge%20D20_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Bridge D25_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B2EE35DB17EC09DA8468DAEC1384C3E919ED7F2804CB7AB2DC20AE6412B9F5B3",
+                      "size":  466944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Bridge%20D25_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Elbow Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "7F03FE1A51C88C5300766D35B115AF24BF0D28A8BC738C4640499AA3C7F96C00",
+                      "size":  1531904,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Elbow%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Elbow_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "EFA637D0A481A496E4F2B60BFE2357DC40427F5E9D20D8442373ED8FCEE59178",
+                      "size":  1560576,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Elbow_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Endcap_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "FEB984AA507CF98E1FA9E591C30CC25CD374215B191333554FE1751451669003",
+                      "size":  774144,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Endcap_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Female Elbow Double_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "8EE81FD4A05DCFACED7CCEFDD654D77B94796B12C49C4B85A8C7ACE94FCD4874",
+                      "size":  1441792,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Female%20Elbow%20Double_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Female Elbow_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "869DCCE37C40E43A9FD79FBBBA63306E7D284EAB2DB856F27BAFFC91940BFE70",
+                      "size":  1515520,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Female%20Elbow_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Flange_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "38235726B08A4ED058D1522383AFA72200573391F79DAF07F3C1A1219D3EAD6F",
+                      "size":  1064960,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Flange_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Gate Valve_TienPhong.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "8C33F8CD7394114A5EAF9554EAC9596F697503532237B73093724D1DD58BCAB1",
+                      "size":  741376,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_PPR2L_Gate%20Valve_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Socket Female Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B09D410277FEE081F9F7C8C5B311F6E8D6F1072C375E8D5F60E6833581E9ECC0",
+                      "size":  696320,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Socket%20Female%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Socket Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "020F454C00EE0AE5E6E70C71E221C686B68788192CCB1C209A66D7D0EAC35680",
+                      "size":  696320,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Socket%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Socket_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B8AB0B487567E500DE43DA63A74C351B59AFA6EA652E54E837D2A5036D3AA128",
+                      "size":  684032,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Socket_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Stop Valve_TienPhong.rfa",
+                      "category":  "07_Pipe_Accessories",
+                      "revitVersion":  "2024",
+                      "sha256":  "3D1D30E261577B6FCEAB086B29BA6FDFCA634AC2CD8A6049427BB41C4AC6C439",
+                      "size":  741376,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_PPR2L_Stop%20Valve_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Tee Female Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "A66A9E9FAF0BE56B714284208124BD578EFAC0CD8B40FA048518361AF2319261",
+                      "size":  778240,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Tee%20Female%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Tee Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "B05CBA9EDA493ED327FF827DA2A41C9A3C891F4AB6A1B7A9E61C0E892F4953C5",
+                      "size":  782336,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Tee%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Tee_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "4700EF06B958D86F5241D324DF9C207B2342699655CA522D4822145BDAC144D3",
+                      "size":  684032,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Tee_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Transition_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "A0C87CD1A2F5ABE03D2E387D6AB04956C932D6C3324E3C7FF123469DD8033446",
+                      "size":  774144,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Transition_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Union Female Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "7246071AF47E891F61133206FFF5C4021A268EEEB7BF09ED0CCF55F4CA1C7C8A",
+                      "size":  753664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Union%20Female%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Union Male Thread_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "3CA33E33B38AF016445723FA7D98E0CE4D6515F6E9B39EA8885FE604258151BA",
+                      "size":  753664,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Union%20Male%20Thread_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
+                      "name":  "RW_PPR2L_Union_TienPhong.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "D7C063930F0BE46D64141784B735BDC44C398AA19F554FCC9717AFE256836A15",
+                      "size":  737280,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR2L_Union_TienPhong.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
                   },
                   {
                       "name":  "RW_Siphon.rfa",
@@ -1665,18 +3835,28 @@
                       "name":  "RW_Sprinkler_Pendent_R24.rfa",
                       "category":  "09_Fire_Protection",
                       "revitVersion":  "2024",
-                      "sha256":  "D400AA8B9B5D31351ED4A46AE5DDA34DC0A0351BC043383E5AD93AB93930B985",
-                      "size":  1044480,
+                      "sha256":  "15FC755C2560E6AFF984AE7E916CA2FFD0988842FCC38A6F5DC73555B0CB13B2",
+                      "size":  753664,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Sprinkler_Pendent_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Sprinkler_Pendent_R24.png",
                       "thumbnailSha256":  "88338D76B389E3E17DAB5AEC2189C69AF839E2AC25056B3ABA86196E75E5B8D5"
                   },
                   {
+                      "name":  "RW_Sprinkler_Sidewall_R24.rfa",
+                      "category":  "09_Fire_Protection",
+                      "revitVersion":  "2024",
+                      "sha256":  "C572F6E78BF50BF0F9C85FA79ACBCCB3EE898F18D4E4131E3C6459EC88E8F6B9",
+                      "size":  729088,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Sprinkler_Sidewall_R24.rfa",
+                      "thumbnailUrl":  null,
+                      "thumbnailSha256":  null
+                  },
+                  {
                       "name":  "RW_Sprinkler_Upright_R24.rfa",
                       "category":  "09_Fire_Protection",
                       "revitVersion":  "2024",
-                      "sha256":  "2E67961CCCC5E2AE312EE83A5A982F1D9334DB7EBF045B51766670A70FCB5F47",
-                      "size":  684032,
+                      "sha256":  "03E9108CCAD57A875D50B8D98D972C131DB9BC203A630B1590242A7591BC3D5F",
+                      "size":  774144,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/09_Fire_Protection/RW_Sprinkler_Upright_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Sprinkler_Upright_R24.png",
                       "thumbnailSha256":  "397B8E576303D3A84C2ABF4A8F33DD9D985B04D18BD7F730E527875E14871F31"
@@ -1780,6 +3960,26 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Transition_Welded_HoaPhat.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Transition_Welded_HoaPhat.png",
                       "thumbnailSha256":  "B903ED7FB12ED468DC041F3B924C42A228C7CD4371064C085342361CD3FEBCD8"
+                  },
+                  {
+                      "name":  "RW_TitleBlock_A1 Metric.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "A47167F02953DF0CA8926EB9AAA0205F0CD95AB6339ACB134B3D534A2CCDAD28",
+                      "size":  393216,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_TitleBlock_A1%20Metric.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_TitleBlock_A1%20Metric.png",
+                      "thumbnailSha256":  "591BEED21286FB260F97320F1A5C5BE2C1A43828480E9AC8007E8BC2692BAC40"
+                  },
+                  {
+                      "name":  "RW_TitleBlock_A2 Metric.rfa",
+                      "category":  "10_Annotations_Tags",
+                      "revitVersion":  "2024",
+                      "sha256":  "C079D47448D1BF7B5734C64DD6DCD016BB311F7E3EFB38F376BAD9F8113D975E",
+                      "size":  393216,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/10_Annotations_Tags/RW_TitleBlock_A2%20Metric.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_TitleBlock_A2%20Metric.png",
+                      "thumbnailSha256":  "692197BD4A97DE72CB0FB80813D2873FDFE3EFBB34960E89621B4AB1D91A69AE"
                   },
                   {
                       "name":  "RW_TitleBlock_A3 Metric.rfa",
