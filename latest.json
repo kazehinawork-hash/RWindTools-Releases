@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.31",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.31/RWind-Tools-Installer-V26.12.31.zip",
-    "notes":  "- Moi: biểu tượng RWind trên thanh tiêu đề và nút Infor\n- Sua loi: [online-family] xem 3D đủ hình, giống ảnh thẻ và xoay mượt hơn\n- Moi: xem 3D family trước khi load, bảng thông báo theo theme\n- Moi: [online-family] đóng góp family chờ duyệt, cập nhật family không tải cả kho\n- Sua loi: [online-family] ảnh 3D chỉ vẽ cỡ hiện hành, nhìn ISO, hiện khối import"
+    "version":  "V26.12.32",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.32/RWind-Tools-Installer-V26.12.32.zip",
+    "notes":  "- Moi: [plumbing] 6 lệnh Elbow Up/Down/Left/Right/45° cho ống, ống gió, conduit, máng cáp"
 }
