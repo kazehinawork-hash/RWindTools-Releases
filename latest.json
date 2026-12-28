@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.33",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.33/RWind-Tools-Installer-V26.12.33.zip",
-    "notes":  "- Moi: [ribbon] tooltip ảnh động cho các tool không có giao diện\n- Sua loi: [update] nút \"Khởi động lại Revit\" không thoát được Revit"
+    "version":  "V26.12.34",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.34/RWind-Tools-Installer-V26.12.34.zip",
+    "notes":  "- Moi: [mep] Connect To nối liên tục, nhận ống lệch tâm; Load Family cập nhật sleeve\n- Toi uu: [ribbon] bỏ hai nút Main Pipe 3 (3E1, 3E2)"
 }
