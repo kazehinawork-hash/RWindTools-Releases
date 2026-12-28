@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.32",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.32/RWind-Tools-Installer-V26.12.32.zip",
-    "notes":  "- Moi: [plumbing] 6 lệnh Elbow Up/Down/Left/Right/45° cho ống, ống gió, conduit, máng cáp"
+    "version":  "V26.12.33",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.33/RWind-Tools-Installer-V26.12.33.zip",
+    "notes":  "- Moi: [ribbon] tooltip ảnh động cho các tool không có giao diện\n- Sua loi: [update] nút \"Khởi động lại Revit\" không thoát được Revit"
 }
