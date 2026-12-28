@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.30",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.30/RWind-Tools-Installer-V26.12.30.zip",
-    "notes":  "- Sua loi: [update] bỏ nút \"Bỏ qua bản này\" ở cửa sổ cập nhật\n- Moi: [family-builder] dựng family từ catalogue bằng AI, sắp xếp lại ribbon\n- Sua loi: [update] báo lỗi khi cài bản mới thất bại, bỏ chữ v thừa ở số phiên bản\n- Moi: [ribbon] tách ribbon thành 3 tab RWind_Model, RWind_Shop, RWind_Panel\n- Sua loi: [ribbon] đổi icon theo UI theme của Revit, cập nhật icon MEP BOQ"
+    "version":  "V26.12.31",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.31/RWind-Tools-Installer-V26.12.31.zip",
+    "notes":  "- Moi: biểu tượng RWind trên thanh tiêu đề và nút Infor\n- Sua loi: [online-family] xem 3D đủ hình, giống ảnh thẻ và xoay mượt hơn\n- Moi: xem 3D family trước khi load, bảng thông báo theo theme\n- Moi: [online-family] đóng góp family chờ duyệt, cập nhật family không tải cả kho\n- Sua loi: [online-family] ảnh 3D chỉ vẽ cỡ hiện hành, nhìn ISO, hiện khối import"
 }
