@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-28T04:46:40Z",
+    "updatedAt":  "2026-12-28T07:48:39Z",
     "files":  [
                   {
                       "name":  "RW_Anno_Callout Head.rfa",
@@ -700,6 +700,17 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_DA_U%20Hanger_ELC_R19.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_DA_U%20Hanger_ELC_R19.png",
                       "thumbnailSha256":  "572F72BF4C71113CD1AFE185E8CF8CF221BEF9AB65DBA0F0CEDD51931D186B0E"
+                  },
+                  {
+                      "name":  "RW_Dekko-Coupling-PPR_R20.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2020",
+                      "sha256":  "0A0980D8366C652F5DC79618081114F5AF9C9A9D1D07B7F4DCF01B17F2E5577B",
+                      "size":  368640,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Dekko-Coupling-PPR_R20.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Dekko-Coupling-PPR_R20.png",
+                      "thumbnailSha256":  "76BCFB6A7F78FDBBCBCC83A749358230186928DF33F8EEF5D33C269A8BE3D6A3",
+                      "author":  "Test"
                   },
                   {
                       "name":  "RW_Detail_Brick UK Standard.rfa",
