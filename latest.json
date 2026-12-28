@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.35",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.35/RWind-Tools-Installer-V26.12.35.zip",
-    "notes":  "- Moi: [plumbing] Main Pipe 2 (1Y+2E) và chụp lại GIF tooltip\n- Moi: [plumbing] EQM Pipe Y lật 45°, Y dựng 90° và Y dựng 90° + ngang\n- Sua loi: [ui] bỏ bảng báo thành công ở tool không có cửa sổ, giữ bảng báo lỗi"
+    "version":  "V26.12.36",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.36/RWind-Tools-Installer-V26.12.36.zip",
+    "notes":  "- Moi: [ui] hai theme thương hiệu RWind Signature và RWind Midnight\n- Moi: [ui] logo RW trước tên tool ở khung tiêu đề"
 }
