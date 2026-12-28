@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.29",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.29/RWind-Tools-Installer-V26.12.29.zip",
-    "notes":  "- Moi: thêm tool MEP BOQ, mở rộng Place Family, chừa chỗ khung tên ở đáy\n- Cap nhat 241 file Family moi"
+    "version":  "V26.12.30",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.30/RWind-Tools-Installer-V26.12.30.zip",
+    "notes":  "- Sua loi: [update] bỏ nút \"Bỏ qua bản này\" ở cửa sổ cập nhật\n- Moi: [family-builder] dựng family từ catalogue bằng AI, sắp xếp lại ribbon\n- Sua loi: [update] báo lỗi khi cài bản mới thất bại, bỏ chữ v thừa ở số phiên bản\n- Moi: [ribbon] tách ribbon thành 3 tab RWind_Model, RWind_Shop, RWind_Panel\n- Sua loi: [ribbon] đổi icon theo UI theme của Revit, cập nhật icon MEP BOQ"
 }
