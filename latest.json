@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.34",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.34/RWind-Tools-Installer-V26.12.34.zip",
-    "notes":  "- Moi: [mep] Connect To nối liên tục, nhận ống lệch tâm; Load Family cập nhật sleeve\n- Toi uu: [ribbon] bỏ hai nút Main Pipe 3 (3E1, 3E2)"
+    "version":  "V26.12.35",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.35/RWind-Tools-Installer-V26.12.35.zip",
+    "notes":  "- Moi: [plumbing] Main Pipe 2 (1Y+2E) và chụp lại GIF tooltip\n- Moi: [plumbing] EQM Pipe Y lật 45°, Y dựng 90° và Y dựng 90° + ngang\n- Sua loi: [ui] bỏ bảng báo thành công ở tool không có cửa sổ, giữ bảng báo lỗi"
 }
