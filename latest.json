@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.38",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.38/RWind-Tools-Installer-V26.12.38.zip",
-    "notes":  "- Sua loi: [ui] con trỏ nhập liệu cùng màu chữ, không còn chìm trên nền tối\n- Sua loi: [update] đóng Revit chắc hơn sau khi cập nhật và ghi log"
+    "version":  "V26.12.39",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.39/RWind-Tools-Installer-V26.12.39.zip",
+    "notes":  "- Sua loi: [family] ảnh family luôn chụp trên nền trắng\n- Moi: [SheetManager] Excel 2 chiều, chèn/xoá sheet, bố cục mới\n- Moi: [ModelAuditor] viết lại gọn thành công cụ kiểm tra MEP\n- Sua loi: [ui] bỏ bảng báo thành công ở tool không giao diện, bảng thông báo hết bị kéo dài\n- Cap nhat 32 file Family moi"
 }
