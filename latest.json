@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.37",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.37/RWind-Tools-Installer-V26.12.37.zip",
-    "notes":  "- Sua loi: [family] các thẻ trong Online Family cao bằng nhau\n- Moi: [hanger] giá đặt sàn, giá công xôn bắt tường và lọc đúng family giá đỡ\n- Sua loi: [ui] cửa sổ Cài đặt không còn mất chữ ở thanh bên\n- Sua loi: [family] bản Debug chạy từ thư mục tạm vẫn dùng Family của repo\n- Moi: [family-builder] màn hình ba lối vào, hộp thoại AI web, xoay 3D mượt hơn\n- Cap nhat 4 file Family moi"
+    "version":  "V26.12.38",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.38/RWind-Tools-Installer-V26.12.38.zip",
+    "notes":  "- Sua loi: [ui] con trỏ nhập liệu cùng màu chữ, không còn chìm trên nền tối\n- Sua loi: [update] đóng Revit chắc hơn sau khi cập nhật và ghi log"
 }
