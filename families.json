@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-29T06:04:42Z",
+    "updatedAt":  "2026-12-29T11:59:32Z",
     "files":  [
                   {
                       "name":  "RW_Anno_Callout Head.rfa",
@@ -612,6 +612,18 @@
                       "modelSha256":  "8422940A72D281E641EE0108512EF97BC0B8C8D2F42092BB9340BAA17596E480"
                   },
                   {
+                      "name":  "RW_Conduit_Coupling_EMT.rfa",
+                      "category":  "14_Conduit_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "0CBBEF3AA25E60C20C839B8DB754AC0C920DFE0BF8077D91CB130036206AA0E6",
+                      "size":  466944,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/14_Conduit_Fittings/RW_Conduit_Coupling_EMT.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Conduit_Coupling_EMT.png",
+                      "thumbnailSha256":  "F0297102CDF03BD32E76724CABDBCC6872281C3D048A4EFF415C7B43D8E1B998",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Coupling_EMT.rw3d",
+                      "modelSha256":  "C55263647A0547CA4075D37D2448B37F4B86A7809EF0D1FB33CFCE473F26C2A3"
+                  },
+                  {
                       "name":  "RW_Conduit_Coupling_PVC.rfa",
                       "category":  "14_Conduit_Fittings",
                       "revitVersion":  "2024",
@@ -648,6 +660,18 @@
                       "modelSha256":  "5561FF39B874D14274B6943E37AEFC9601863C6242604021E9368805F3A288FC"
                   },
                   {
+                      "name":  "RW_Conduit_Elbow_EMT.rfa",
+                      "category":  "14_Conduit_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "52A6969898033A0D284FE8C7B654994644AEC0CA098A272E16021E6A701065DB",
+                      "size":  462848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/14_Conduit_Fittings/RW_Conduit_Elbow_EMT.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Conduit_Elbow_EMT.png",
+                      "thumbnailSha256":  "55ED66A723D3971C87EC994286B65BF6A446063C4D6153885A774FB590A3A553",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Elbow_EMT.rw3d",
+                      "modelSha256":  "1D85EA41234F5215B0B08DEA6B56CA743B4B7582FFED756559E32A877D668C07"
+                  },
+                  {
                       "name":  "RW_Conduit_Junction Box Cross_PVC.rfa",
                       "category":  "14_Conduit_Fittings",
                       "revitVersion":  "2024",
@@ -658,6 +682,18 @@
                       "thumbnailSha256":  "22907D20942B11182C55C6C623C4E5EDEB9630B38C2DFA7928730A003B787937",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Junction%20Box%20Cross_PVC.rw3d",
                       "modelSha256":  "D38E0461F81F91398BCE49246A0CBE4D5357E1B5E0AAE342E89BC05BD9EAFEB9"
+                  },
+                  {
+                      "name":  "RW_Conduit_Junction Box Cross_Steel.rfa",
+                      "category":  "14_Conduit_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "F6C9AEDF015B315CD520BC5BE94DE56F976A378009338CA4B89E1B63544652FA",
+                      "size":  450560,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/14_Conduit_Fittings/RW_Conduit_Junction%20Box%20Cross_Steel.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Conduit_Junction%20Box%20Cross_Steel.png",
+                      "thumbnailSha256":  "CE5B842F7F058A631BA759AD59395E04F34E8FBD5426015F2E6F9704A210F8E2",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Junction%20Box%20Cross_Steel.rw3d",
+                      "modelSha256":  "FC1E3F6AAF7115F74F661D1329C418908A596269C64DD0D1D92553DA5D01BB74"
                   },
                   {
                       "name":  "RW_Conduit_Junction Box Tee_PVC.rfa",
@@ -672,6 +708,18 @@
                       "modelSha256":  "D38E0461F81F91398BCE49246A0CBE4D5357E1B5E0AAE342E89BC05BD9EAFEB9"
                   },
                   {
+                      "name":  "RW_Conduit_Junction Box Tee_Steel.rfa",
+                      "category":  "14_Conduit_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "CDAD96069C831E27F7CE5F2B2C1ED4175D338628D95B1D8FFDB69DC17F332D75",
+                      "size":  450560,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/14_Conduit_Fittings/RW_Conduit_Junction%20Box%20Tee_Steel.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Conduit_Junction%20Box%20Tee_Steel.png",
+                      "thumbnailSha256":  "CE5B842F7F058A631BA759AD59395E04F34E8FBD5426015F2E6F9704A210F8E2",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Junction%20Box%20Tee_Steel.rw3d",
+                      "modelSha256":  "FC1E3F6AAF7115F74F661D1329C418908A596269C64DD0D1D92553DA5D01BB74"
+                  },
+                  {
                       "name":  "RW_Conduit_Junction Box Transition_PVC.rfa",
                       "category":  "14_Conduit_Fittings",
                       "revitVersion":  "2024",
@@ -682,6 +730,18 @@
                       "thumbnailSha256":  "22907D20942B11182C55C6C623C4E5EDEB9630B38C2DFA7928730A003B787937",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Junction%20Box%20Transition_PVC.rw3d",
                       "modelSha256":  "2F43FF069BEFA6BF8681F7945B93C1D28A8E7E2AAA121D9391A4E522F6F998C7"
+                  },
+                  {
+                      "name":  "RW_Conduit_Junction Box Transition_Steel.rfa",
+                      "category":  "14_Conduit_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "A867C78D161164476BDC1407BB8B5F770D01E251930BDCE78F6E4090DDFC88E8",
+                      "size":  454656,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/14_Conduit_Fittings/RW_Conduit_Junction%20Box%20Transition_Steel.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Conduit_Junction%20Box%20Transition_Steel.png",
+                      "thumbnailSha256":  "CE5B842F7F058A631BA759AD59395E04F34E8FBD5426015F2E6F9704A210F8E2",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Junction%20Box%20Transition_Steel.rw3d",
+                      "modelSha256":  "F9F52BB88CDBDC56ADAA1888A7344140E909ADFA044CF5A73807FC2D91555661"
                   },
                   {
                       "name":  "RW_Conduit_Junction Box Union_PVC.rfa",
@@ -696,6 +756,30 @@
                       "modelSha256":  "D38E0461F81F91398BCE49246A0CBE4D5357E1B5E0AAE342E89BC05BD9EAFEB9"
                   },
                   {
+                      "name":  "RW_Conduit_Junction Box Union_Steel.rfa",
+                      "category":  "14_Conduit_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "08504277D836FFBBAF652E79F7B451E401D6DA5A51DD553B57A241D53E9B5BD8",
+                      "size":  450560,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/14_Conduit_Fittings/RW_Conduit_Junction%20Box%20Union_Steel.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Conduit_Junction%20Box%20Union_Steel.png",
+                      "thumbnailSha256":  "CE5B842F7F058A631BA759AD59395E04F34E8FBD5426015F2E6F9704A210F8E2",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Conduit_Junction%20Box%20Union_Steel.rw3d",
+                      "modelSha256":  "FC1E3F6AAF7115F74F661D1329C418908A596269C64DD0D1D92553DA5D01BB74"
+                  },
+                  {
+                      "name":  "RW_Copper_Cap_Ruby.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "A4FDA6F84A056FC83B3C04A49D680B9F9AC9A7E17A7F924DEFF6BDC1B97047B1",
+                      "size":  774144,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Copper_Cap_Ruby.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Copper_Cap_Ruby.png",
+                      "thumbnailSha256":  "26CE4220E4CD5635C5192F15908DA491947F111EBBBCA55B65B7CA84BEBB44FC",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Copper_Cap_Ruby.rw3d",
+                      "modelSha256":  "E10646E233ED455A0C952333A5904C2DC48C22E69974BC7A45220D94251C5877"
+                  },
+                  {
                       "name":  "RW_Copper_Elbow_Ruby.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
@@ -703,7 +787,7 @@
                       "size":  794624,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Copper_Elbow_Ruby.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Copper_Elbow_Ruby.png",
-                      "thumbnailSha256":  "9B938F990526A2816A1ACF7CDD258B6BB8E6D6D56462693C1F4894339D491E83",
+                      "thumbnailSha256":  "33295DE0304E1DA4C9CB56FEBBAF4DDEB3C580FBE644A0A9C52878DC2A7C8F4C",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Copper_Elbow_Ruby.rw3d",
                       "modelSha256":  "D4AAFE70D2A9C77E8F9B9B224CD6A78D0F9AA0D7BC6F793E9284566590B4F4BC"
                   },
@@ -834,7 +918,7 @@
                       "size":  1163264,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Cantilever%20Support_V_Duct_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct%20Cantilever%20Support_V_Duct_R24.png",
-                      "thumbnailSha256":  "1BB0CAC9490D60D6B2D9252E82CD1349A9C4206FC917FDD24C585C125A0DEB5D",
+                      "thumbnailSha256":  "51A81FCC27B522E5AA88E65F6B68731482BB7A516AF5BFE5802C7502B8DA767D",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct%20Cantilever%20Support_V_Duct_R24.rw3d",
                       "modelSha256":  "B6D798A7361E54B8F0EB472733FE67600A858A3ED6AC31FE63C34376F0F63C97"
                   },
@@ -870,7 +954,7 @@
                       "size":  733184,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Floor%20Support_Box_Duct_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct%20Floor%20Support_Box_Duct_R24.png",
-                      "thumbnailSha256":  "07A693AA29FE719F74D02BC33C7627F207050D8C3089C3E8B5EB58D2EAA9A7DE",
+                      "thumbnailSha256":  "EAEC662A475FB38B05D553CA0734F3F064543DAC41FE0F3CC0E96B828B5AB021",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct%20Floor%20Support_Box_Duct_R24.rw3d",
                       "modelSha256":  "0629C82E7B1F0E72CC7DA954253538D6BFF76890AD71CD452C70B8610A885BAE"
                   },
@@ -882,7 +966,7 @@
                       "size":  1138688,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Duct%20Floor%20Support_Rod_Duct_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct%20Floor%20Support_Rod_Duct_R24.png",
-                      "thumbnailSha256":  "A1DFC821EAF73CA22533B13C44E05476D0B9E8E46A5D186CBC7FA75B670D1E39",
+                      "thumbnailSha256":  "0B8D632CFEBFA4E5E3E961EC15425027A24756BB883479D7E053409AA7A16C51",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct%20Floor%20Support_Rod_Duct_R24.rw3d",
                       "modelSha256":  "F545D05EB1BA88DDA23463F7EBA7DDB0FEC757A076756AE47A37D8B10DD4F5B7"
                   },
@@ -1031,6 +1115,18 @@
                       "modelSha256":  "08040F2446E79EFCEFDF98B226AB9BA2F71F4A4F8A866EBA4CE5A3A4768AC588"
                   },
                   {
+                      "name":  "RW_Duct_REC_Cross.rfa",
+                      "category":  "12_Duct_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "DAD5AF72E8CB40E548C4956BAF3F58A32D16198D8A7956B19121443306D4C232",
+                      "size":  761856,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/12_Duct_Fittings/RW_Duct_REC_Cross.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_REC_Cross.png",
+                      "thumbnailSha256":  "36D25F46EDA9B9CC78D27BE220D453EE4B7C156D64347AD1EEA2809FA4E86EB6",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_REC_Cross.rw3d",
+                      "modelSha256":  "4B8E1967B15E0CEE02DFB73DA8298DE78F7753B4DE0A21862C8D1145BC5BB2D0"
+                  },
+                  {
                       "name":  "RW_Duct_REC_Elbow Square.rfa",
                       "category":  "12_Duct_Fittings",
                       "revitVersion":  "2024",
@@ -1173,6 +1269,42 @@
                       "thumbnailSha256":  "F7F66498A04661F9741C885753EB8B9F4AC6A0B6CAFD20129BC429DE3AF8B224",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_REC_Tap%20-REC(V%20Flanged).rw3d",
                       "modelSha256":  "1AFFD9241C981537DEBFB352A64457C6A93BFEC56035BDE0376BDC04ED0AE624"
+                  },
+                  {
+                      "name":  "RW_Duct_REC_Tee(C Flanged).rfa",
+                      "category":  "12_Duct_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "F4139775BC4468CF2E981715D5E3020BD62FC7017021321FFF647C3E6B38155A",
+                      "size":  602112,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/12_Duct_Fittings/RW_Duct_REC_Tee(C%20Flanged).rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_REC_Tee(C%20Flanged).png",
+                      "thumbnailSha256":  "419E6D19DE8D845FB9231AC09610F62507ABAF3D6BFCD3CF8D6C1769DC30222D",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_REC_Tee(C%20Flanged).rw3d",
+                      "modelSha256":  "5F29D8972EA2468A91697E0FDF5DB3B82FC5524DBE4BB76611F3ADB934C58CEC"
+                  },
+                  {
+                      "name":  "RW_Duct_REC_Tee(TDC Flanged).rfa",
+                      "category":  "12_Duct_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "FB9B2EA35AAC8A992E756BC1A0072E87D723BF8E636E86E100FA6359606C1442",
+                      "size":  610304,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/12_Duct_Fittings/RW_Duct_REC_Tee(TDC%20Flanged).rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_REC_Tee(TDC%20Flanged).png",
+                      "thumbnailSha256":  "7D96289B1576D6428AE9E6927C014BAC4FB199C6F379A465FDE2B7F86120DFEC",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_REC_Tee(TDC%20Flanged).rw3d",
+                      "modelSha256":  "F151D349587F1ED96042FB45750F05143337094FB7942A084A27290D01BE5306"
+                  },
+                  {
+                      "name":  "RW_Duct_REC_Tee(V Flanged).rfa",
+                      "category":  "12_Duct_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "95F22187162755F2FAA7C499A4AC1DFE07E7B285D31F87894444D2D914685FD0",
+                      "size":  614400,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/12_Duct_Fittings/RW_Duct_REC_Tee(V%20Flanged).rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_REC_Tee(V%20Flanged).png",
+                      "thumbnailSha256":  "22C1FDF1B9EFCE3CC76DE950FC2B5063FA342F147D6E97D9AAA5BC881828767A",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_REC_Tee(V%20Flanged).rw3d",
+                      "modelSha256":  "D7907C1AC567801CCF03B836F4DD82DEED9B3C751E9A17566C59B3F288D4C4FF"
                   },
                   {
                       "name":  "RW_Duct_REC_Tee.rfa",
@@ -1329,6 +1461,30 @@
                       "thumbnailSha256":  "9C32EA53045355738DAE7977B471251F52110B09FAA66FDDC84C719D5116D793",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_REC_Union.rw3d",
                       "modelSha256":  "96BE307FC4D12107D24A4C2BD1156D5558CF515237608648F3416A4B79F4BA39"
+                  },
+                  {
+                      "name":  "RW_Duct_ROD_Coupling.rfa",
+                      "category":  "12_Duct_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "826B479BE13E2FC1D71B37BB2C13DC4E0E95B0DBFFCD13E5EC486ABE2D8E7BDC",
+                      "size":  446464,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/12_Duct_Fittings/RW_Duct_ROD_Coupling.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_ROD_Coupling.png",
+                      "thumbnailSha256":  "C1E5636871A5CB8DFA3B2E3FC9945FECBBB74460F091FBD6C816B3E64789B12B",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_ROD_Coupling.rw3d",
+                      "modelSha256":  "2125288F95ED9E2F9452F406D37F6957B4F5FA7EE34977E6EBE1D1016FB64FF5"
+                  },
+                  {
+                      "name":  "RW_Duct_ROD_Cross.rfa",
+                      "category":  "12_Duct_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "F4101E12B8586B47053A1D9D85A7C5A5BF0F3FA6139C14217B54697A55A7457C",
+                      "size":  458752,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/12_Duct_Fittings/RW_Duct_ROD_Cross.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Duct_ROD_Cross.png",
+                      "thumbnailSha256":  "5E573A59DA1087DB7D0D45764AD0E58A272BE6D11A089A8BE39D5A29090271D3",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Duct_ROD_Cross.rw3d",
+                      "modelSha256":  "83C3F9286DE58B9CFD4A0552DA8E6AB331FFBFAC180BF647CE989353A68CEB78"
                   },
                   {
                       "name":  "RW_Duct_ROD_Elbow 4D.rfa",
@@ -2147,6 +2303,90 @@
                       "modelSha256":  "71882AE8E0FF22DA84508EBC05DCABB04E7A4953A2755D9AEF0F2EAA9DD95AD2"
                   },
                   {
+                      "name":  "RW_Inox_Cap_Press.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "E9F83EE9D5ED2FB57D753B86DDE3F19838E47C927411BDD71CB35861B3C1020C",
+                      "size":  774144,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Cap_Press.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Cap_Press.png",
+                      "thumbnailSha256":  "73B371E7B4225BB2424CCCD5BD25BE07282B1D6CD6E884CD0F15580AD11867DD",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Cap_Press.rw3d",
+                      "modelSha256":  "914A9F5CE6F84AD3A15680638AA6C6CBED66F8E78DC28206A8D3ABC901CDD93E"
+                  },
+                  {
+                      "name":  "RW_Inox_Elbow_Press.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "45EA7A218BE27B28AC17058DD78AC6C8E3CBD44D9D6694E60BA860F6738F070B",
+                      "size":  864256,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Elbow_Press.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Elbow_Press.png",
+                      "thumbnailSha256":  "90E66B95C1BC0286707B93067789C1D922AFC27E75824818F7AF44BB6A988780",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Elbow_Press.rw3d",
+                      "modelSha256":  "7A09982DB77BE40EA4D72A1009709796F4E52AFB78765440F0471406A29BA244"
+                  },
+                  {
+                      "name":  "RW_Inox_Elbow_Welded.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "8F68B2F89361BC2D1B305A3DAA22774F0FA7843A8A8C6123D3E6B8E09ADD85C9",
+                      "size":  458752,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Elbow_Welded.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Elbow_Welded.png",
+                      "thumbnailSha256":  "DBC8B2A369DA8F667097FA6327DA357A702104F4542F74ECDA30C9E087141C91",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Elbow_Welded.rw3d",
+                      "modelSha256":  "561CA9FCAF749148B5AB37C0AE3A51DD045086DC67D00D0340143C525FC06C7E"
+                  },
+                  {
+                      "name":  "RW_Inox_Reducer_Press.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "4C050AE47E9C57206B3A695218C8A58D92A02EC882B4F245A37F521F91DC4D28",
+                      "size":  778240,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Reducer_Press.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Reducer_Press.png",
+                      "thumbnailSha256":  "8959A65AB292B4D71F346AFE2F935A9D0F4C855788FE0331FA8A2684060686EF",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Reducer_Press.rw3d",
+                      "modelSha256":  "562F216FA8F463386AEF225E7372219466C45C2B9733AF526D8AAD5F083C8EFC"
+                  },
+                  {
+                      "name":  "RW_Inox_Socket_Press.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "FEEDE3AF80FA2A05D00F1E7F44711EB3110503D29B547E36C228D1A7ECD81CA9",
+                      "size":  688128,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Socket_Press.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Socket_Press.png",
+                      "thumbnailSha256":  "31D97C54034C3DF279134451BF7AFC91ED67BD6062AA875101E86B5D7FE4C9E6",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Socket_Press.rw3d",
+                      "modelSha256":  "1FD5E7D2396E735F0B199DD0B254486D936919540A5B7CAE507D50E473BC2082"
+                  },
+                  {
+                      "name":  "RW_Inox_Tee_Press.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "CABF20619C28917628B08C5839029BB9B5D26D92649E657AEC4B3289597BC697",
+                      "size":  688128,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Tee_Press.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Tee_Press.png",
+                      "thumbnailSha256":  "E8C4F5890418CFAFFB1E63BC3F94C087F2BAC7AD13A3C50FCC3379B80F956F59",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Tee_Press.rw3d",
+                      "modelSha256":  "8E660DCF4C4C461E4F5D9F018D2FD3013962723249A4BFDBBE542D278184BBF4"
+                  },
+                  {
+                      "name":  "RW_Inox_Tee_Welded.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "22FA1BDC587FFA34A7704CA5E61F929961A2E35C80C2758E920D5329E12E9F0F",
+                      "size":  458752,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Inox_Tee_Welded.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Inox_Tee_Welded.png",
+                      "thumbnailSha256":  "1E16EDE285B41859AE6F85BC37FC7422D858844BAD3C36CEA2C298EA0C2FD5DB",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Inox_Tee_Welded.rw3d",
+                      "modelSha256":  "ACE8CB11C5D0B3F41B065CD3AE2BE3FD750BDE5559262D94A0F26350D2CFEDA2"
+                  },
+                  {
                       "name":  "RW_Mech_AHU_R24.rfa",
                       "category":  "04_Mechanical_Equipment",
                       "revitVersion":  "2024",
@@ -2423,6 +2663,18 @@
                       "modelSha256":  "598A31D219886C963A7FAD9422EBC48C4004D9FF4B935AA8A7EF5901FA3BFF36"
                   },
                   {
+                      "name":  "RW_Multi Pipe_Trapeze_U_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
+                      "revitVersion":  "2024",
+                      "sha256":  "AEAB0B81A8CA404763C59DC0ADD9E53D7CC2488006A12D879168B83A5CCD25AB",
+                      "size":  1298432,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Multi%20Pipe_Trapeze_U_Pipe_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Multi%20Pipe_Trapeze_U_Pipe_R24.png",
+                      "thumbnailSha256":  "A2F5B1FEBF6E0172AE46A803AEE2DFD424109344184883119BAEEA83323747F5",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Multi%20Pipe_Trapeze_U_Pipe_R24.rw3d",
+                      "modelSha256":  "00BDDEEAD516DC6D8ED3395345D94D2E527E7A2065491421FC37C4C1CA354225"
+                  },
+                  {
                       "name":  "RW_PA_SUP Cantilever Support_V_Pipe_R24.rfa",
                       "category":  "01_Hanger_Support",
                       "revitVersion":  "2024",
@@ -2430,7 +2682,7 @@
                       "size":  1150976,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_PA_SUP%20Cantilever%20Support_V_Pipe_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PA_SUP%20Cantilever%20Support_V_Pipe_R24.png",
-                      "thumbnailSha256":  "423123D0EC8B924FD75B0B6011B481E29D2A6103D48E24E58C8AB4E9B988A3EB",
+                      "thumbnailSha256":  "175E14AD91E489CB2A71D0E6528CF241BFDB26C3C860A16F3520860B72F84C43",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PA_SUP%20Cantilever%20Support_V_Pipe_R24.rw3d",
                       "modelSha256":  "AC6A373D81BC2D47E96BDA79036500894E9B3D5179E99096B49C8C7BCABDB566"
                   },
@@ -3408,11 +3660,11 @@
                       "name":  "RW_Pipe_Tapping Saddle.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
-                      "sha256":  "3503126048D9AD97E6B2F60C169BE4CDCB4E286665162A9BA4F316F200830505",
-                      "size":  602112,
+                      "sha256":  "5EDD1EE7F51143F45C71E572148C64D76B68CAAA7877F46EF22AD6F22DF2C0B7",
+                      "size":  610304,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Pipe_Tapping%20Saddle.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_Tapping%20Saddle.png",
-                      "thumbnailSha256":  "16252C545B0E3546C043BA106BAFEB40735E99B490E8CF12AE5394126D9AF8E8",
+                      "thumbnailSha256":  "81100875C80873E39BA2040F1F40177E875433B000FC7CB33F9D0196E7FDB739",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_Tapping%20Saddle.rw3d",
                       "modelSha256":  "18226110A5D2C41DCBA24D8595C59E455401F2B9DDC5983F124961A183A4BABC"
                   },
@@ -3436,7 +3688,7 @@
                       "size":  557056,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Coupling%20Style%20009H.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Coupling%20Style%20009H.png",
-                      "thumbnailSha256":  "F8BB0058EE6F46F9C5494E78D6FD71831DC36C10C69919FEF58F2066A5B9B481",
+                      "thumbnailSha256":  "2BD96FB1FBF3E8798020259C92A558251AE49F597DB699DFBBC5D60ABED6D941",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Coupling%20Style%20009H.rw3d",
                       "modelSha256":  "BC8860999F12F9CA2847652D8600849B3BD67C7421DE0111A6E36012FE405B9B"
                   },
@@ -3448,7 +3700,7 @@
                       "size":  557056,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Union%20Style%20009H.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Union%20Style%20009H.png",
-                      "thumbnailSha256":  "12D84592D25CCC4A6F3B344D49134FA9F13E381CE1981C7B991BC63C6027EF77",
+                      "thumbnailSha256":  "EC8C3439E32DF1F40177F2D7089BDB4706D44BFFA2211904DBDDA679BD5F2277",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_Victaulic-EU-FP-FireLock%20EZ%20Rigid%20Union%20Style%20009H.rw3d",
                       "modelSha256":  "70F1DFF04FE942CF9A72B0A9141E47429C63ECEE466110C04B2A479A38A151E7"
                   },
@@ -3460,7 +3712,7 @@
                       "size":  966656,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Pipe_Victaulic-EU-FP-Outlet%20Coupling%20Style%2072.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_Victaulic-EU-FP-Outlet%20Coupling%20Style%2072.png",
-                      "thumbnailSha256":  "88653B434C624BDF8F23CC071BD7CAD983D8844CFF0E67ABA66D254E275927EE",
+                      "thumbnailSha256":  "9EA15810879A887671FC101E4D759634BDDF942AC49207D5FC810CE269FB1B48",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_Victaulic-EU-FP-Outlet%20Coupling%20Style%2072.rw3d",
                       "modelSha256":  "C1530C0BD4392C133027AA01D6AF97159D39F249EE6261207061B50C079A2FCE"
                   },
@@ -4629,6 +4881,54 @@
                       "modelSha256":  "01AA6C86E939AC678F197E994C85A58BACC6D58CE04EB88088066CA0DF7C46A6"
                   },
                   {
+                      "name":  "RW_Riser Clamp_Floor_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
+                      "revitVersion":  "2024",
+                      "sha256":  "6B2F6217FBF1E7DD1AAE47D897248C7B26C6723C5B8E8B43AC31B9C0E9E416E9",
+                      "size":  983040,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Riser%20Clamp_Floor_Pipe_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Riser%20Clamp_Floor_Pipe_R24.png",
+                      "thumbnailSha256":  "343B760D1880EC67ECE88CECA7A2B411493D052FE3820F01EF1E6F24205ACA83",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Riser%20Clamp_Floor_Pipe_R24.rw3d",
+                      "modelSha256":  "CBD35ACB69CEEE4861C12D62CE203B5773507D2735455E4BCE625C3E29AA2502"
+                  },
+                  {
+                      "name":  "RW_Riser Clamp_Wall_Pipe_R24.rfa",
+                      "category":  "01_Hanger_Support",
+                      "revitVersion":  "2024",
+                      "sha256":  "57396695014868DD136CA3F7B70B26FC3BDB12F43F4305CD20B08A8D16E8E071",
+                      "size":  1179648,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Riser%20Clamp_Wall_Pipe_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Riser%20Clamp_Wall_Pipe_R24.png",
+                      "thumbnailSha256":  "A724914A4EC33B318743F0764246D047A4367B3DD7A4B6664B122E22CBC42DE0",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Riser%20Clamp_Wall_Pipe_R24.rw3d",
+                      "modelSha256":  "CE14A889808F4998C6C9A96A2D73C199239778C82F36CECAF4A25791B309AE1D"
+                  },
+                  {
+                      "name":  "RW_Riser Support_Floor_Duct_R24.rfa",
+                      "category":  "01_Hanger_Support",
+                      "revitVersion":  "2024",
+                      "sha256":  "EB80CB3FAADEB516185E19B25D74B29B634C16DE21F73D1A436CBAE6D8358860",
+                      "size":  569344,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Riser%20Support_Floor_Duct_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Riser%20Support_Floor_Duct_R24.png",
+                      "thumbnailSha256":  "34628D59695907A7FDC0FE657CFA541E57F84FF0A47BDC2B67ED3A00FB1F31CD",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Riser%20Support_Floor_Duct_R24.rw3d",
+                      "modelSha256":  "CE81F55898E3DCF28DE0695977BD77A9D4A2E7B52478130D04050E7A98DE9BA1"
+                  },
+                  {
+                      "name":  "RW_Riser Support_Wall_Tray_R24.rfa",
+                      "category":  "01_Hanger_Support",
+                      "revitVersion":  "2024",
+                      "sha256":  "04F6D17656BD3D90932666AE4AE4AE0152E3B48F386400D84BDBCFED2BEA78E8",
+                      "size":  585728,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Riser%20Support_Wall_Tray_R24.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Riser%20Support_Wall_Tray_R24.png",
+                      "thumbnailSha256":  "B0F62D3509B5CD79D367127F6E441B1A4D4FDE976DC9465508B38D3651643CFD",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Riser%20Support_Wall_Tray_R24.rw3d",
+                      "modelSha256":  "0E7022DB8BA903B64D683B5DF048377EE31E1EAA2B114C43D6C131757AC4B258"
+                  },
+                  {
                       "name":  "RW_Siphon.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
@@ -4749,6 +5049,18 @@
                       "modelSha256":  "527E09A563CD8A5D003DAB046BCDB491B9AA537131AAEF2AB23DFC2727EF602E"
                   },
                   {
+                      "name":  "RW_Steel_Cap_Grooved.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "195DA367A29E1A652F3747E283C2E43BA267216E062FF13E3D870BF22E00220B",
+                      "size":  778240,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Cap_Grooved.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Cap_Grooved.png",
+                      "thumbnailSha256":  "A2FD81B7DC1910E148DCFE4B7BD4EC7CCA20C854A2F6F29F28F3ABBC8BF3DA3A",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Cap_Grooved.rw3d",
+                      "modelSha256":  "80785B510C3970BA2CB51CF625BA0B4A5A51E2A3B0174B9F34B62DA032D6F4BC"
+                  },
+                  {
                       "name":  "RW_Steel_Cap_Threaded_HoaPhat.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
@@ -4756,7 +5068,7 @@
                       "size":  471040,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Cap_Threaded_HoaPhat.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Cap_Threaded_HoaPhat.png",
-                      "thumbnailSha256":  "4776E0FCB9EFF1B472CBA885A7C66DD877097074FEA357D9B82A977253ADBE56",
+                      "thumbnailSha256":  "53C8EAD80D2C6CF45D60A77BB014923A525449094C1D3F24F225977E23E58AE8",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Cap_Threaded_HoaPhat.rw3d",
                       "modelSha256":  "BF34E28F587DD31047B730123145698FD70C726825B0E6C671CF8F4D52F3D5E4"
                   },
@@ -4773,6 +5085,18 @@
                       "modelSha256":  "A0F12300DB6EC2C1B79AA5551DF021D3A2E816CA8CE057504EF0EC9CB8F17270"
                   },
                   {
+                      "name":  "RW_Steel_Elbow_Grooved.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "72E2F16159EB68FBC1E13DA31955DFC17B91BD293797C064791BD6520A4B96A5",
+                      "size":  864256,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Elbow_Grooved.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Elbow_Grooved.png",
+                      "thumbnailSha256":  "A3BBB75E1DEF4B5BE745B3D2D2DACBBC8182D16913972C54DF8A538D62A962C2",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Elbow_Grooved.rw3d",
+                      "modelSha256":  "044927BA74FA2FD414F68C0D9B7642EA014E5DFCD003B783100A15A0A2DDCAEC"
+                  },
+                  {
                       "name":  "RW_Steel_Elbow_Threaded_HoaPhat.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
@@ -4780,7 +5104,7 @@
                       "size":  819200,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Elbow_Threaded_HoaPhat.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Elbow_Threaded_HoaPhat.png",
-                      "thumbnailSha256":  "29EC8CB1A0A9FA0349EDF63FF96882BBBA19901844026E978421628F6266CAEA",
+                      "thumbnailSha256":  "0BC2863D9B5B95492536AD092CD5AC0AC8BC5A9D70ADC6689838BC28FCAA1827",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Elbow_Threaded_HoaPhat.rw3d",
                       "modelSha256":  "1F9B6C824F31AF73246414DCD06D0ECE1657747A7A29587C2BFB593956265B89"
                   },
@@ -4797,6 +5121,42 @@
                       "modelSha256":  "4C50052848FE5FCC42390EE353A55E880E5B3AB25AE4FF004AE60A823886D919"
                   },
                   {
+                      "name":  "RW_Steel_Flange_Welded.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "38426821E418CF18891A46D61E1FEDD1F873DC0F02611663807330AECFF61EE9",
+                      "size":  856064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Flange_Welded.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Flange_Welded.png",
+                      "thumbnailSha256":  "943FBE09A0894D32F96EF48982E62B75C325C11CDD886270EF4696E652EF18B9",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Flange_Welded.rw3d",
+                      "modelSha256":  "141FDF9BBBC667166E28737567038B1C95F4C3E659299D19C1EFE24FDA4B35EA"
+                  },
+                  {
+                      "name":  "RW_Steel_FlangeAdaptor_Grooved.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "16615136A34F6FAB4F7018124F291573766ED938098862F1FE68F868BCD2459A",
+                      "size":  856064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_FlangeAdaptor_Grooved.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_FlangeAdaptor_Grooved.png",
+                      "thumbnailSha256":  "93BEF3BD063B224741AF63E01BD1273D3C6BC586C20D1A2C796406F023498701",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_FlangeAdaptor_Grooved.rw3d",
+                      "modelSha256":  "CE1D8149BCE5CEF16750F1A7C5E734277FB42D2AF68B8496F61651507C7A7991"
+                  },
+                  {
+                      "name":  "RW_Steel_Reducer_Grooved.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "BAD8C0D0F73AFDC000189D897E3B6545829CF84536594FAD0F2B6B1D6C9FED87",
+                      "size":  782336,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Reducer_Grooved.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Reducer_Grooved.png",
+                      "thumbnailSha256":  "CEDA9A41718EF475AC98E09FF6159AC0EB7ED5AFCCE66D4260FA6D66929B8F5B",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Reducer_Grooved.rw3d",
+                      "modelSha256":  "02CE795F7A5E01727C962FD2FADD2880AB81F2105444EBD0E2E59C18DDC0F77B"
+                  },
+                  {
                       "name":  "RW_Steel_Spud_Welded_HoaPhat.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
@@ -4809,6 +5169,18 @@
                       "modelSha256":  "DFCAC51613DAD85EBF3DE26FD2C3E17935543717420271F3F11B4C0A80F50C76"
                   },
                   {
+                      "name":  "RW_Steel_Tee_Grooved.rfa",
+                      "category":  "11_Pipe_Fittings",
+                      "revitVersion":  "2024",
+                      "sha256":  "F6246D002A8C12725C24842E4EB911A42152E79FCAE3DD102E16726BFDE66B9C",
+                      "size":  684032,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Tee_Grooved.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Tee_Grooved.png",
+                      "thumbnailSha256":  "A2B40E22C3AA60302AFF8E562678EBE3903D1BB91504B2E27F96F62FF23BE1C1",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Tee_Grooved.rw3d",
+                      "modelSha256":  "E2AA6A61A0DA6C3452ED50099DE93E496B1B63DCC6CEDAC23D8198AD5B14B47B"
+                  },
+                  {
                       "name":  "RW_Steel_Tee_Threaded_HoaPhat.rfa",
                       "category":  "11_Pipe_Fittings",
                       "revitVersion":  "2024",
@@ -4816,7 +5188,7 @@
                       "size":  516096,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Tee_Threaded_HoaPhat.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Tee_Threaded_HoaPhat.png",
-                      "thumbnailSha256":  "462442989686BF7805FA3761A1EBDAAC09D5EB35144F05C673D28CE6EAD9DA92",
+                      "thumbnailSha256":  "6ABDCE9DCDD5B2022A3CDDC6E79D9B6BE9F57B9226B86AE8345C4ECE4FCEE742",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Tee_Threaded_HoaPhat.rw3d",
                       "modelSha256":  "67C40A719A3FD77D17A8419406E6FD661A9646F882FDA75CEF1A754FEF69ADD9"
                   },
@@ -4828,7 +5200,7 @@
                       "size":  761856,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Tee_Welded_HoaPhat.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Tee_Welded_HoaPhat.png",
-                      "thumbnailSha256":  "F14FEAADE895769B543C767E105C7A200E6F07DF7FD0D88CE863A29E15696AB1",
+                      "thumbnailSha256":  "11F53ED7E3C47F4720F979CEE757F31CE7CBC4F6887259D681779CF5D59A4AEE",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Tee_Welded_HoaPhat.rw3d",
                       "modelSha256":  "715403801EE4ADD8A942D5A785855C936A8F1AA6263B7B7D55C1F99B97035BCB"
                   },
@@ -4840,7 +5212,7 @@
                       "size":  466944,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Transition_Threaded_HoaPhat.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Transition_Threaded_HoaPhat.png",
-                      "thumbnailSha256":  "2186AC5EA0AF84BD77B578042D15F83A207DF4E37D22B94E2F01F25F09686131",
+                      "thumbnailSha256":  "BA1C837FE434791D0C6022F5C61513062E98834B2134EA71DE1E5CEFA1EF150A",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Transition_Threaded_HoaPhat.rw3d",
                       "modelSha256":  "6EDDC72B81138CE79ED99E93C35157D97A2A70E31AA90B0F05F18408C2FACA6F"
                   },
@@ -4894,7 +5266,7 @@
                       "size":  1155072,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Tray%20Cantilever%20Support_V_ELC_R24.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Tray%20Cantilever%20Support_V_ELC_R24.png",
-                      "thumbnailSha256":  "A855F3CF98D6FF0A2F06D774BAFA45F12E1D50C9ED7994E678A052E002D3D3A5",
+                      "thumbnailSha256":  "6E72D7F15CBB99648DFAE90473F52C91A805C3E93EDDC4C8D1F91C390415D37A",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Tray%20Cantilever%20Support_V_ELC_R24.rw3d",
                       "modelSha256":  "6EEE65CF36C6F7ED0F401A2D0F25574A4E50A8CCF60F759D292C46DF8B259BBA"
                   },
