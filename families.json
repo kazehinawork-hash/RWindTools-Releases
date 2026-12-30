@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-30T13:07:08Z",
+    "updatedAt":  "2026-12-30T13:35:11Z",
     "files":  [
                   {
                       "name":  "RW_Anno_Callout Head.rfa",
@@ -198,8 +198,10 @@
                       "sha256":  "EADF527A0AF00C8B0D6CB55A065EFDC6BC5B652C6D325933417CD9C35E017E76",
                       "size":  487424,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_BW_ElbowEdge.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_BW_ElbowEdge.png",
+                      "thumbnailSha256":  "B9843E3676BB6260CC734AE486BF63F47FC89D65EE0C05535069D7C978099630",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_BW_ElbowEdge.rw3d",
+                      "modelSha256":  "6BD4C83654486146C1FA1B5CE666CA39906D43AC455905AB8B9A4BC516853899"
                   },
                   {
                       "name":  "RW_BW_ElbowFlat.rfa",
@@ -208,8 +210,10 @@
                       "sha256":  "0A19D6F89A8C7842F8A8F75C7A4E3E5F0EEBFAE5B65267D730B67F0DBBC2F465",
                       "size":  479232,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_BW_ElbowFlat.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_BW_ElbowFlat.png",
+                      "thumbnailSha256":  "D6516A3001A3273A851C56B948EC2CD407FB9E7565AFFAE64E9317C2567056FC",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_BW_ElbowFlat.rw3d",
+                      "modelSha256":  "F9EB4E5F6BB3779819D850636AFA0AC853F671EBCDC8559CC8F49FE3A915AA1B"
                   },
                   {
                       "name":  "RW_BW_EndCap.rfa",
@@ -218,8 +222,10 @@
                       "sha256":  "C4C9C8699EBD4092A2FA8997E7FEB52C647AA5AC76E7B87FE3CE0B10C7B008E3",
                       "size":  466944,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_BW_EndCap.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_BW_EndCap.png",
+                      "thumbnailSha256":  "D8E3B63DC94B821862C891C40B37F322D742A9C5723D95E6EFF46592EAA95557",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_BW_EndCap.rw3d",
+                      "modelSha256":  "A1F48E4051D880216529A005B09DD455682BFA406D6A252F7D22026287DA3CD5"
                   },
                   {
                       "name":  "RW_BW_Joint.rfa",
@@ -228,8 +234,10 @@
                       "sha256":  "9E34B2506CFC158FED585D0D30389599746F1EE937096680FBEFE984438F6D81",
                       "size":  778240,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_BW_Joint.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_BW_Joint.png",
+                      "thumbnailSha256":  "EBA276FF039C1EE3FC5E2A79D919A8C21B719A305A3F04AF14F64B6C37E20111",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_BW_Joint.rw3d",
+                      "modelSha256":  "D58A1F735BA7AE17134ABBF23372A4FCA15F928ED126976923EC72BA2681156F"
                   },
                   {
                       "name":  "RW_BW_Straight.rfa",
@@ -238,8 +246,10 @@
                       "sha256":  "3286C95911443BCCEB2F266736237EADC0A4C7C2DD1CEAB471D03CE3EA73C292",
                       "size":  475136,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/13_Cable_Tray_Fittings/RW_BW_Straight.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_BW_Straight.png",
+                      "thumbnailSha256":  "E46C2E16B8A479C868ADA3D24127F55F47D778D0883DC2DE9AB9BD107C4BD95F",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_BW_Straight.rw3d",
+                      "modelSha256":  "58183B38A1729802A283AE07E12D8527B074459DDDA58E939FD2915828B4EF5F"
                   },
                   {
                       "name":  "RW_CableTray_Connector 45 Degree.rfa",
@@ -2359,8 +2369,10 @@
                       "sha256":  "1D6AC6D7CCCD7FB3AF4367D4EF8C9C5A57F8A430F75762D27A225A9EEC0D5E39",
                       "size":  999424,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_HDPE_Flange_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_HDPE_Flange_Valve.png",
+                      "thumbnailSha256":  "C39DA85BD16675DBDAA26A32375B883F848E34B2625E7194F0CB189CBA5BAC45",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_HDPE_Flange_Valve.rw3d",
+                      "modelSha256":  "78B0FBD58F8EB768422629E27C21B46F7C562BBEFAA3107458C6886BAA75AA3E"
                   },
                   {
                       "name":  "RW_HDPE_MaleThread_Valve.rfa",
@@ -2369,8 +2381,10 @@
                       "sha256":  "C9AF93E0D9D4358AFA5276F6F1248C7FFE6F15F63FAA6CB0E91BEEBF013D30F5",
                       "size":  847872,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_HDPE_MaleThread_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_HDPE_MaleThread_Valve.png",
+                      "thumbnailSha256":  "C166B7C099B13F69F3342DA4840B401800BEFA740F33EB174297B5844FC85063",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_HDPE_MaleThread_Valve.rw3d",
+                      "modelSha256":  "BFC01A2FF638C0C031B1B7A572EDD5311D07B0DB9D9B8E84F444F8C71FEC975A"
                   },
                   {
                       "name":  "RW_Inox_Cap_Press.rfa",
@@ -2715,8 +2729,10 @@
                       "sha256":  "D2B1D8DA8269A1E86CAC330A243E2FD9E4823C55D4137A11D503ADD6B28ACB67",
                       "size":  1703936,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Pump_Submersible_R24.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Pump_Submersible_R24.png",
+                      "thumbnailSha256":  "F209ADC58BBED4E0ABDC76A1211EFBD91E028BC42F20553A10BBF5B369081DF8",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Mech_Pump_Submersible_R24.rw3d",
+                      "modelSha256":  "BC8FE336D2BAC2F00A7F477D3261151485607A48A86FFEDC62F6AA2D5BAE4BC2"
                   },
                   {
                       "name":  "RW_Mech_Pump_VerticalTurbine_R24.rfa",
@@ -2725,8 +2741,10 @@
                       "sha256":  "E2B6942E84D2494A747BA0D9F6FC5CE7D4D374C5FFABF00FA3DAE2BE712BCEAE",
                       "size":  1724416,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/04_Mechanical_Equipment/RW_Mech_Pump_VerticalTurbine_R24.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Mech_Pump_VerticalTurbine_R24.png",
+                      "thumbnailSha256":  "428D69C9A88A30C856717CB5C166999B6F1AEDC1978668F3A2ECC9D985EB38A9",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Mech_Pump_VerticalTurbine_R24.rw3d",
+                      "modelSha256":  "E81758A4F25B4308A1832DF04B78E815345C23FC1506014AF44439A4232CDF40"
                   },
                   {
                       "name":  "RW_Mech_WaterTank_Horizontal_R24.rfa",
@@ -3717,8 +3735,10 @@
                       "sha256":  "A6ED28BDB8BE5406B4A9522DC74A4FBBEF7FDC08516EC4B89DE1B974B5F4C214",
                       "size":  745472,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_PPR_GateValve_Tool.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_PPR_GateValve_Tool.png",
+                      "thumbnailSha256":  "C335238B556AAC8A7073E632462F5FC455BE52E16A6719DF6E69EBDB001ECCDB",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_PPR_GateValve_Tool.rw3d",
+                      "modelSha256":  "0D8CE49C9FEE5ABD20377F7CFD192E69C7CE08A55D968B10A2C4B76442199EE4"
                   },
                   {
                       "name":  "RW_Pipe_PPR_StopValve_Tool.rfa",
@@ -3727,8 +3747,10 @@
                       "sha256":  "40212F11B26194D26A88C7D5CC63DB228C194410721BEE7CC12DC42C51F28905",
                       "size":  745472,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_PPR_StopValve_Tool.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_PPR_StopValve_Tool.png",
+                      "thumbnailSha256":  "418A67955FDFE85D231DEE6570289C70CB86E274E57C4E8AD9B8701926E984E3",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_PPR_StopValve_Tool.rw3d",
+                      "modelSha256":  "41CE353E57765A8210487A4A4C6EB00088468D7F932D2D19D50CD8344664DA31"
                   },
                   {
                       "name":  "RW_Pipe_PressureGauge_R24.rfa",
@@ -3797,8 +3819,10 @@
                       "sha256":  "AD20B478157CA0C930BDD0BFC2C8AFFDD75A2FA98F91FC448C60D2378577C57F",
                       "size":  864256,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/07_Pipe_Accessories/RW_Pipe_uPVC_BallValve_Tool.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Pipe_uPVC_BallValve_Tool.png",
+                      "thumbnailSha256":  "602DD1B12C8139B5997B4EE78DE5522790B033CACA8DEBD5C6C9DD1F3018EE39",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Pipe_uPVC_BallValve_Tool.rw3d",
+                      "modelSha256":  "B4212451620A6148CB757A9EFC5FEB68B88AFD9176495293AA6823377473B8B6"
                   },
                   {
                       "name":  "RW_Pipe_Victaulic-EU-FP-FireLock EZ Rigid Coupling Style 009H.rfa",
@@ -4587,8 +4611,10 @@
                       "sha256":  "B5AC573B83261C1E9C519E2EAA988EDC5314F1A8F91BC55B0E25ACBE8E45B1F6",
                       "size":  1064960,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_Flange_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_Flange_Valve.png",
+                      "thumbnailSha256":  "447B54B82DC3F3D9806BA4D86B2231A29A5A531D48D89483AF7A102AE349F6AD",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PPR_Flange_Valve.rw3d",
+                      "modelSha256":  "A7F17E336EC8BBC6CF4361F19CE425913FFB2396BDF287CD2E9788468E0C53D2"
                   },
                   {
                       "name":  "RW_PPR_Gate Valve_TienPhong.rfa",
@@ -4609,8 +4635,10 @@
                       "sha256":  "3AD99C40BA5236E9550DA38A3CDB3E4B8055A03212E6B79826F5D8613C617E1A",
                       "size":  696320,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_PPR_MaleThread_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PPR_MaleThread_Valve.png",
+                      "thumbnailSha256":  "002013C68F093EF088482E7DEC62782D3A79041A64D22E1B52DD558A806CBDFA",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PPR_MaleThread_Valve.rw3d",
+                      "modelSha256":  "173ECDB4392B7F4170773579B0BBCCCD33AEA4BE228C7E78C6C2B1CA6E0F8658"
                   },
                   {
                       "name":  "RW_PPR_Socket Female Thread_TienPhong.rfa",
@@ -5267,8 +5295,10 @@
                       "sha256":  "410BCCC7BF5F21E934009EAF55CFD0141ED17EC1650570444B4AA644F132EAE9",
                       "size":  856064,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_Steel_Flange_PN16_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Steel_Flange_PN16_Valve.png",
+                      "thumbnailSha256":  "943FBE09A0894D32F96EF48982E62B75C325C11CDD886270EF4696E652EF18B9",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Steel_Flange_PN16_Valve.rw3d",
+                      "modelSha256":  "141FDF9BBBC667166E28737567038B1C95F4C3E659299D19C1EFE24FDA4B35EA"
                   },
                   {
                       "name":  "RW_Steel_Flange_Welded.rfa",
@@ -5703,8 +5733,10 @@
                       "sha256":  "EE950C083FD11EB27DFDECA2AD38C826AB71BDA4ABA0C6AF91B24CE8E04BB10B",
                       "size":  1437696,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_uPVC_Flange_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_uPVC_Flange_Valve.png",
+                      "thumbnailSha256":  "D4278F3E92DDC51D5A157F2BFF69264188B7E51F3C23C739B9045FE332A9BE72",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_uPVC_Flange_Valve.rw3d",
+                      "modelSha256":  "79325DC1A7C1F79D13284F0E790B3513912C238F4AA9AAF2F60C7BB2F1215E56"
                   },
                   {
                       "name":  "RW_uPVC_Floor Access Cover_TienPhong_ISO.rfa",
@@ -5761,8 +5793,10 @@
                       "sha256":  "EC0191480323E5FFDC7155D6A927BDD64100860110B24A429CF6609F84880E1C",
                       "size":  692224,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/11_Pipe_Fittings/RW_uPVC_MaleThread_Valve.rfa",
-                      "thumbnailUrl":  null,
-                      "thumbnailSha256":  null
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_uPVC_MaleThread_Valve.png",
+                      "thumbnailSha256":  "317265EB94DFAA4AE55840A78E4EBC5058A8D42B44FB5A0AB4236807D77D7E94",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_uPVC_MaleThread_Valve.rw3d",
+                      "modelSha256":  "132DCE9CF7F86B982928F16887D07F1F805EFD298805773682B2CC7FCEF7F337"
                   },
                   {
                       "name":  "RW_uPVC_Reducing Bush BS-ISO_TienPhong_ISO.rfa",
