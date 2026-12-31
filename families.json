@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-30T17:54:18Z",
+    "updatedAt":  "2026-12-31T01:30:15Z",
     "files":  [
                   {
                       "name":  "RW_Anno_CalloutHead.rfa",
@@ -1070,6 +1070,66 @@
                       "modelSha256":  "103688304A5F51C584D78227B71BABDBEABD230A85ECFB92A963A866B2E9328C"
                   },
                   {
+                      "name":  "RW_Elec_BackupBattery.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "98B07F0277763BEAB0B92C928CB007675AC870F1497AE023B82043AB62F50EB2",
+                      "size":  589824,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_BackupBattery.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_BackupBattery.png",
+                      "thumbnailSha256":  "FF05B61860FBA262E21BDB23442E8249D93FAFE69F38C4A528A659EEF3F94020",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_BackupBattery.rw3d",
+                      "modelSha256":  "25B4D278083566E28D4511A276055DBE797860EF8CA04C57D85095CC3ACC332E"
+                  },
+                  {
+                      "name":  "RW_Elec_Batten_Ceiling.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "96CE01B47564E02EE15A67CE051C8443FB51F82C4084441AFEE302E81A18D8B7",
+                      "size":  1798144,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Batten_Ceiling.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Batten_Ceiling.png",
+                      "thumbnailSha256":  "BB227C67F9F46CB1A48645BDBA0906C9C5719F15FA3608DE5F02168474034A5E",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Batten_Ceiling.rw3d",
+                      "modelSha256":  "EDB9CADA0D40138B2E86727DBBC19298C962FB8C0C838BDAC4A43EF19F79A2E8"
+                  },
+                  {
+                      "name":  "RW_Elec_Batten_Wall.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "DE5A90B7C35F1408577ACFFC4FD0979E5C049C2040D074B6FED7DA86FAFC2269",
+                      "size":  1515520,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Batten_Wall.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Batten_Wall.png",
+                      "thumbnailSha256":  "4C5D993D72CD26C1FA46FD25666C95B1B47D53B33AD01E2817DC4F3EB8AE7705",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Batten_Wall.rw3d",
+                      "modelSha256":  "732E2E2B40C3C64D34B0124E9535395E27661356436FAB39041871D9B4965373"
+                  },
+                  {
+                      "name":  "RW_Elec_Batten_WP_Ceiling.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "B486AFD4AFFA63676ED24A57BAFAD5C68922E90C0B28F0594B16AAC3A8913C52",
+                      "size":  1044480,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Batten_WP_Ceiling.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Batten_WP_Ceiling.png",
+                      "thumbnailSha256":  "7B3C98E59DCCDA3B1F7F642997BA88899A001AB923F0E438BD2B6739C0E40C8F",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Batten_WP_Ceiling.rw3d",
+                      "modelSha256":  "1DC8F2A4681319177BD86E5057F0D5445EAC48AD201020188C792CB54B2787F4"
+                  },
+                  {
+                      "name":  "RW_Elec_Batten_WP_Wall.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "F439352EED872CEAB308BFC33108EE47106918532931C03A9481CFFDEE68EE3C",
+                      "size":  974848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Batten_WP_Wall.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Batten_WP_Wall.png",
+                      "thumbnailSha256":  "259A76C5FCF85FA9EDDC995FD5D26F76EA9E94EC4C9685A6E281BF69DB4B7C47",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Batten_WP_Wall.rw3d",
+                      "modelSha256":  "545138A9122F57854BB320550A9D8DDAA9D94C2ACDEFEDBC4904964911391845"
+                  },
+                  {
                       "name":  "RW_Elec_Cabinet.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
@@ -1082,40 +1142,124 @@
                       "modelSha256":  "418F4DC2CD70207C56C8E029D17D8BDAC4D14A4590F15BD1D5A7DB0A3C5F9395"
                   },
                   {
+                      "name":  "RW_Elec_CeilingLight_Round.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "C251F103F62E0F58D143F5AE5044BABF48BCC3D0A861BFAA00D15BB8F5D0105F",
+                      "size":  974848,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_CeilingLight_Round.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_CeilingLight_Round.png",
+                      "thumbnailSha256":  "FE1EE936D255CFFE84BE815D4A5602D0CEE7F94575CEABC83DF82E2029F34FFF",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_CeilingLight_Round.rw3d",
+                      "modelSha256":  "B2695F5F2E5BD11F7CF73BC734192B3DECEE762C20C3DEE39562CA3B1F9385CF"
+                  },
+                  {
+                      "name":  "RW_Elec_Dimmer.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "A6D561AEAAE574A2096C45DC12EA8A62B85174BA7CE1D43526C0102A4297814E",
+                      "size":  1249280,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Dimmer.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Dimmer.png",
+                      "thumbnailSha256":  "6C759734AE0D8B4EDB4D75B8F530E810FE47077227570CC4863EDC7F8DE532DA",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Dimmer.rw3d",
+                      "modelSha256":  "AA2289F562A5BC8CF84B0B72B7298E7A9B6BDD54B1766829BF885C466808136D"
+                  },
+                  {
                       "name":  "RW_Elec_Downlight.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
-                      "sha256":  "A83F23EC4D34361840479AC0C50C70B99A5FD686958EFCD29E91D9BF3BB1ABCA",
-                      "size":  598016,
+                      "sha256":  "87A4D96C6F1844F94EE6A9E04942F908A644239AD27815A0B7699EE739F1C389",
+                      "size":  1720320,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Downlight.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Downlight.png",
-                      "thumbnailSha256":  "84BC7717AA082E51E93B8572CEA6A3CD854B25C3E0F645F8F4598174DB2A3D91",
+                      "thumbnailSha256":  "8D1BF4B181A1D8CBC486A33225209AF99AD280638E29CC20968D2C942A8F1EC7",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Downlight.rw3d",
-                      "modelSha256":  "4AFA4EF12A5BA48D7FE5E9961BF56191C923CA372ADE4CAD2486605058ADE200"
+                      "modelSha256":  "34EEDD3B9186C85BB789409B4312F974E554587B380C22AE2C3F2601FA1AAF1C"
+                  },
+                  {
+                      "name":  "RW_Elec_Downlight_Surface.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "70935092C008559B6E90AE47347F4A46EC1B128B19E9EBA07CD59B81B05B9BC6",
+                      "size":  1114112,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Downlight_Surface.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Downlight_Surface.png",
+                      "thumbnailSha256":  "3916B126C4A2D38A6A0FA4C6A51D61AB05E34C79406895011D63A137F4488C30",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Downlight_Surface.rw3d",
+                      "modelSha256":  "A50B386E3DA34A5CAD4314A861BA68D15DA3C896D67C27FFFBCE41A7C1C222A4"
                   },
                   {
                       "name":  "RW_Elec_EmergencyLight.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
-                      "sha256":  "77633CDB8E0F5048E35ABA0EA35C257751823F4F86DF4C4AE29EB237298B880A",
-                      "size":  958464,
+                      "sha256":  "E19AABB9545CF7C55A2627C80B9102D8707B8AABE8A6D4EB676A3C1B2298327B",
+                      "size":  954368,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_EmergencyLight.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_EmergencyLight.png",
-                      "thumbnailSha256":  "70E82A7B45B04ACC84582F75D5DDC12E912D1D693661C3B73C2A40E0A8F735D8",
+                      "thumbnailSha256":  "78F2F90BA4E2DEA8227B7994B4C60C8807395E4E6F8649576D04514FAE3C2F44",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_EmergencyLight.rw3d",
-                      "modelSha256":  "C31F7E5C85CE15D7F1A12126429121C0BB128B9FAD8063F7BCC5070600C52789"
+                      "modelSha256":  "8DACB6DC9328EDB93D80E9AD7F3EEBE8EE33DE566D07C2F60A85CA042C07CC0E"
+                  },
+                  {
+                      "name":  "RW_Elec_EmergencyLight_Ceiling.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "3E77A0192C1FE19ED1F9E83E2A1FC320867F197CDE16B2585E14931F6CA67A97",
+                      "size":  696320,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_EmergencyLight_Ceiling.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_EmergencyLight_Ceiling.png",
+                      "thumbnailSha256":  "70379F93685BD558463C5EF781675372322A42BF7C2973BF29A9C3F1A62581D9",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_EmergencyLight_Ceiling.rw3d",
+                      "modelSha256":  "BBDB8E47B3B4740AEFD1F4992EDA2436D6C9A349B5F7E3174CF0FE5985DE0A14"
                   },
                   {
                       "name":  "RW_Elec_ExitSign.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
-                      "sha256":  "36EF147ACA582FE2F4E071B1329BBBC854983C15864E2DBB871A18D63E51B9E1",
-                      "size":  962560,
+                      "sha256":  "82076A498CB3EE8809DD5B044B41281E74C3F0B516066A0E21482A70A61B273A",
+                      "size":  1388544,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_ExitSign.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_ExitSign.png",
-                      "thumbnailSha256":  "8A826576E974862E64DB997B83A9F24780C4A4DBF1AD8572BB5297C8E807504A",
+                      "thumbnailSha256":  "8C18090F9ACF2A9789D354B02AE3B11542F5D00B525A73029F684F807A7FA5DE",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_ExitSign.rw3d",
-                      "modelSha256":  "EFB409C9DD82EE57823E01E004086E12215EEBE5B9B67F74740215B97ACB43A4"
+                      "modelSha256":  "F041931101343010A0879816A90A8A5002DF7E7CA63A241E3AAAD08E97CF27F6"
+                  },
+                  {
+                      "name":  "RW_Elec_ExitSign_Ceiling.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "157E2C43A9BE940C3BFE70AFBA434D301078CFB6244B1C24217BCDFD0BEDF843",
+                      "size":  1617920,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_ExitSign_Ceiling.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_ExitSign_Ceiling.png",
+                      "thumbnailSha256":  "DB640CF54A7E57B1AE72D9330B8FEC47E633C7BA97795242BF2BF322DF41BB9F",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_ExitSign_Ceiling.rw3d",
+                      "modelSha256":  "8FE7B77E7B3EFBE216EFCA999BAF18D3B4217B3DFF9C181881064C8E73C0C8D3"
+                  },
+                  {
+                      "name":  "RW_Elec_Explosionproof.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "E1149C496B95D9B6F01B668FD28681187812D2330EC4D101DE17A3DD3178B428",
+                      "size":  1581056,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Explosionproof.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Explosionproof.png",
+                      "thumbnailSha256":  "F5344A8745A96236078886D696C6CF913E1F2779F71F5E363739F744E2D218A8",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Explosionproof.rw3d",
+                      "modelSha256":  "1DFE2D7EE312615441B4A75511EA291B04CD968BE2B5EE82F84F716851E89572"
+                  },
+                  {
+                      "name":  "RW_Elec_Floodlight.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "FD3002B57BB0F1AAB199EDB9D2B6EE42823BF0A14EA84BC56590FFD35A039743",
+                      "size":  1015808,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Floodlight.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Floodlight.png",
+                      "thumbnailSha256":  "B962743298C438E6020014740611AEE488D2CBBD318ACD886361D4F251988A67",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Floodlight.rw3d",
+                      "modelSha256":  "06823A305DCB1CD7C5A88A014419497E9C890BDA509B93DE19B5474D2842F21A"
                   },
                   {
                       "name":  "RW_Elec_FloorSocket.rfa",
@@ -1169,13 +1313,37 @@
                       "name":  "RW_Elec_LedPanel.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
-                      "sha256":  "100373347D3CE465B00E4F59F94E81F8B0E09972C90F79F6ADBAE3DB831121AD",
-                      "size":  786432,
+                      "sha256":  "71E468354F03143AD2891F9F63E79C00525D1F7323AF1E6B3AE68E10C7BE4811",
+                      "size":  1519616,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_LedPanel.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_LedPanel.png",
-                      "thumbnailSha256":  "31D64DD19A1FB4C60E852FDB90AA6F6462D371106A1E342331C2ECF63A0A7ED5",
+                      "thumbnailSha256":  "40E99E2424F61B2C07614034FFF9DD5F72599A0EA2D606B18BDFD1CC23DEC7B9",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_LedPanel.rw3d",
-                      "modelSha256":  "A5AC43BEE957542B244918DC6D57D659719BF095AAE96308C6DA11C9C1E84FA5"
+                      "modelSha256":  "DB568ED04D5AA40D790CB4B058AE9B718EC7ADDE42FB6DEF30283271C5B274C9"
+                  },
+                  {
+                      "name":  "RW_Elec_LedPanel_Surface.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "41AD58DFD0A7327FCCDD58DA95E61E2E1F9B21454ADBC82025985DEC1D5B858E",
+                      "size":  1368064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_LedPanel_Surface.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_LedPanel_Surface.png",
+                      "thumbnailSha256":  "99AC0B30BE5B6361129EDD3D8419221807D011BC298404262A570D2AA4D1709F",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_LedPanel_Surface.rw3d",
+                      "modelSha256":  "D1B2A6B7A91041688887F7EFF28503822A072BDD1BE08527CA65365BB92AE492"
+                  },
+                  {
+                      "name":  "RW_Elec_MotionSensor.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "6E9AFD6829264DA04EDBD9F6A6B7908910A75A01244066D279C001F7D6A0BB1E",
+                      "size":  1097728,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_MotionSensor.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_MotionSensor.png",
+                      "thumbnailSha256":  "DF994BC429F980DFCD94EBCA00AFAE2963691033E4B08C24210F104AD3E544C8",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_MotionSensor.rw3d",
+                      "modelSha256":  "20A62D07A4929683497D51371ADD4333C9BA55CC2C0CCCDDE09992580E2A8A14"
                   },
                   {
                       "name":  "RW_Elec_MSB.rfa",
@@ -1188,6 +1356,30 @@
                       "thumbnailSha256":  "073B7CF00312E4BC67CDE08A3FCC07571D978C36795A6415EBD0C0C17DA39851",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_MSB.rw3d",
                       "modelSha256":  "98662269485BEDEF92F00F2888C4CB865F93296CEC604907D261B1629279B906"
+                  },
+                  {
+                      "name":  "RW_Elec_PendantLight.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "3353035BB45712E734DE738E0E9D116C68284047581D9DD0606B8B7BAB0C4C1B",
+                      "size":  745472,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_PendantLight.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_PendantLight.png",
+                      "thumbnailSha256":  "F1403AB0F6F45F081AF230CB99E6B32EDEC34C4F3D2542F7FBECFC45E2AFBE48",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_PendantLight.rw3d",
+                      "modelSha256":  "E972B111C5D1BBC0180F077944276DC5D2A3846A1ABE7FDAC7C7C87304CB6513"
+                  },
+                  {
+                      "name":  "RW_Elec_PoleLight.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "18BD626A7F3603B1FF61D313712D883B6E52536A47CA70D7F9CEE214B4BDCF94",
+                      "size":  622592,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_PoleLight.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_PoleLight.png",
+                      "thumbnailSha256":  "7ED1AD37AFC0235C776F5D21708B987F5DB2657DE2D229EA104FDA96791577D7",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_PoleLight.rw3d",
+                      "modelSha256":  "D5E595C730D7848B5D354C37BAD588B8924B911C928FE546ED3CCBFAACCA5A6F"
                   },
                   {
                       "name":  "RW_Elec_ShaverSocket.rfa",
@@ -1238,16 +1430,88 @@
                       "modelSha256":  "566497EEA97B17B0170BC4084D15D5FD3AA5A33F12203F69FC074610BF9EB24F"
                   },
                   {
+                      "name":  "RW_Elec_Spotlight_Ceiling.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "1656EC78255CB7C3CAC866C1002910EB34DAA7F8A231DF488C430BFDD805D4F3",
+                      "size":  995328,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Spotlight_Ceiling.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Spotlight_Ceiling.png",
+                      "thumbnailSha256":  "BEB2E805167962B52C4CC8DBE656F25CF716C9DB2D9DEE35874B82FAB4F686FF",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Spotlight_Ceiling.rw3d",
+                      "modelSha256":  "CF29F3F3DC1B7BA799898FCF29227C81DFE463AB82A0582070FE07B00916C721"
+                  },
+                  {
+                      "name":  "RW_Elec_Spotlight_Ground.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "ED39A7C86DBA563A1E37289F9D6943B9757CCDDDD6E496B7BBEE5D6CFED955FD",
+                      "size":  700416,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Spotlight_Ground.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Spotlight_Ground.png",
+                      "thumbnailSha256":  "28E0D9DDE7353606BFD6444C84631B0B2A712774DDC330AE7E15C4A052D544A6",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Spotlight_Ground.rw3d",
+                      "modelSha256":  "823282CA331E51239E5D4B4A4603A43CB4287109A3E23A0010F2E10A677051A1"
+                  },
+                  {
+                      "name":  "RW_Elec_Spotlight_Wall.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "33BD87F167E7F08DC6C6BF360F25BF1F665F3A634B0907B13D76BE0B2E94A36E",
+                      "size":  905216,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Spotlight_Wall.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Spotlight_Wall.png",
+                      "thumbnailSha256":  "2ED0D03360C27A7F750D807D3E422E1BDBD8B1E888D6B441002D6F0B5324CCDF",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Spotlight_Wall.rw3d",
+                      "modelSha256":  "58B8A115DCD8E392B45DF6D0550A50CA474EA09AC70BD8B381CDD50612212E88"
+                  },
+                  {
+                      "name":  "RW_Elec_StripLight.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "7E73F3E2B98064C2D370FB3949FAC773D0ACB65052B978824B3906C30A67AC2D",
+                      "size":  860160,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_StripLight.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_StripLight.png",
+                      "thumbnailSha256":  "8B7F6B1F68EE5461DB897E4566DD780FC6D8C23A457A3118650AE0AE38B94231",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_StripLight.rw3d",
+                      "modelSha256":  "884C2E9205AE8CA9322C820B81F3C7B9C8128B44BC1C4D54DBC99F21D70C2BE4"
+                  },
+                  {
                       "name":  "RW_Elec_Switch.rfa",
                       "category":  "05_Electrical_Equipment",
                       "revitVersion":  "2024",
-                      "sha256":  "4773C134B3F7D2CB552BF3A901948BF1DE33652FE6E5276B578CEDD189C49588",
-                      "size":  1146880,
+                      "sha256":  "2079F7C24972C51608ABFE4A3695535697346EF973371B0EF407C52DE2B44796",
+                      "size":  3248128,
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_Switch.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_Switch.png",
-                      "thumbnailSha256":  "442EA0B4782F69EDDFEAC69419FE479335150B625C9D72BF11D2A062CA37E37A",
+                      "thumbnailSha256":  "93BC3A610681E2821CDE0F53E652A279EE503668233BDBA57FD092535DEF8DB0",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Switch.rw3d",
-                      "modelSha256":  "12B460F2CC2F1F3039CB97444A57AD203F1541C479402AC230521950F6BA2ACC"
+                      "modelSha256":  "17A6C085307C43B73494FF0A0060FE7E00E38E20C5B2C805589B55F5CAB571D4"
+                  },
+                  {
+                      "name":  "RW_Elec_SwitchSquare.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "5674CF498C062268462AAABE894E1970CEA393CC102B72B3D5D0ADC15AA11B97",
+                      "size":  2416640,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_SwitchSquare.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_SwitchSquare.png",
+                      "thumbnailSha256":  "CB3302771A79727280BDD462A51883B0F5048C27AA68977258FBF9BFD1F72599",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_SwitchSquare.rw3d",
+                      "modelSha256":  "517B4E31443E570E7E8DAADAED26B082A0F0E7F1504A911CBDB67FD1649C7E1F"
+                  },
+                  {
+                      "name":  "RW_Elec_SwitchWP.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "1E9ACCB4156DAECE142485366CA2893E829A77F3B9659990FBEFD5381800B0D3",
+                      "size":  1368064,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_SwitchWP.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_SwitchWP.png",
+                      "thumbnailSha256":  "52EDAF29F47133C3EB59DA1910D0F054FC4878F1A2D9DA62EEE24B57626FF95F",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_SwitchWP.rw3d",
+                      "modelSha256":  "7B8CAB5195A1F5F00BA6E2CE8B8187BE7999C98CA2EF18FDF26778F27B5D0679"
                   },
                   {
                       "name":  "RW_Elec_Transformer.rfa",
@@ -1260,6 +1524,18 @@
                       "thumbnailSha256":  "E1382ECF137441E4FCD973C977169555D9B530AA1A927BCE31425E185DC42C53",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_Transformer.rw3d",
                       "modelSha256":  "4E72EDA25BB22024B0BA99335CC9E56C809F730551777325FABE51498F5D1E3A"
+                  },
+                  {
+                      "name":  "RW_Elec_WallLight.rfa",
+                      "category":  "05_Electrical_Equipment",
+                      "revitVersion":  "2024",
+                      "sha256":  "F4D621DD5B14422C8582B128737AB9C3674277E18C2A84B85AF14B861A1BC63E",
+                      "size":  1036288,
+                      "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/05_Electrical_Equipment/RW_Elec_WallLight.rfa",
+                      "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Elec_WallLight.png",
+                      "thumbnailSha256":  "F0C22234EDFEAB0D44B5D5DF5E4F7C98874A3E6428A58978D6A489DC663FA284",
+                      "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Elec_WallLight.rw3d",
+                      "modelSha256":  "CAF0C01CF25A96A7C00982B44F3A06E26A78BEA8B1DB9A08BBE7626AB45E8125"
                   },
                   {
                       "name":  "RW_ELV_Camera_Bullet.rfa",
@@ -3839,7 +4115,7 @@
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFit_Copper_Socket_Ruby.png",
                       "thumbnailSha256":  "1A903B69971578390C6C1B805CECA3EE84D9C85759C7B4CACFE3227DE679BDF4",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PipeFit_Copper_Socket_Ruby.rw3d",
-                      "modelSha256":  "E6B04E3D3BA27C309BF643EB5492A31AA4FA15D963D7D4A60380CECEEAA13429"
+                      "modelSha256":  "93ED8DDBF19625D94DB346521CB1DA4648F982022A86C23D4F735973A74F86D3"
                   },
                   {
                       "name":  "RW_PipeFit_Copper_Tee_Ruby.rfa",
@@ -3851,7 +4127,7 @@
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFit_Copper_Tee_Ruby.png",
                       "thumbnailSha256":  "718F26A603C054AAFEFF644F06D52870D03428A8DB0955F39C070BA087F448E6",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PipeFit_Copper_Tee_Ruby.rw3d",
-                      "modelSha256":  "9A6245A2FB0EB7B8B1115AEC55147B8F52FCA3CB86B60AE49095CD70992AA1BE"
+                      "modelSha256":  "E3C43EA2E366BDFEFE5C9FD519580919C66ADE8196BE93EC73B47EAAF6B24A0A"
                   },
                   {
                       "name":  "RW_PipeFit_Copper_Transition_Ruby.rfa",
@@ -4091,7 +4367,7 @@
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFit_HDPE_Tee_Fabricated_TienPhong.png",
                       "thumbnailSha256":  "A3AC53DF72BA05166677F12E23DADD710FA729FCD30E3DC29DE3A6F23EA8E8EF",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PipeFit_HDPE_Tee_Fabricated_TienPhong.rw3d",
-                      "modelSha256":  "91671C3DD75DAAFCC7300AAC141D3362167D1ABACD712850BDD405E70743D5D9"
+                      "modelSha256":  "C7BA02F0523AFE98D8FAEE2EFD2EA41E4AD9CC81A52C93E124C4BB7C1927D7F5"
                   },
                   {
                       "name":  "RW_PipeFit_HDPE_Tee_TienPhong.rfa",
@@ -4224,7 +4500,7 @@
                       "thumbnailSha256":  "0353781B64087466A987988D65D0973AFD401D50B99205649F403769ADD0BCF7",
                       "author":  "Test",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PipeFit_PPR_Coupling_Dekko.rw3d",
-                      "modelSha256":  "7CAB4AF9371E7F68E38B69B796755592CCF852C4634427D4D6C44193F5C309AC"
+                      "modelSha256":  "CE2AEBC28BCEBD80AB79D3343ACD222509E58B9454AA617367D6C181D4BC565B"
                   },
                   {
                       "name":  "RW_PipeFit_PPR_Elbow_FemaleThread_TienPhong.rfa",
@@ -4440,7 +4716,7 @@
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFit_PPR_Tee_Welded_TienPhong.png",
                       "thumbnailSha256":  "E54F38FDE5B632D2D19AB1FB84A273978D770BB0FC16A07D03D3E9F681B1BDC3",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PipeFit_PPR_Tee_Welded_TienPhong.rw3d",
-                      "modelSha256":  "91671C3DD75DAAFCC7300AAC141D3362167D1ABACD712850BDD405E70743D5D9"
+                      "modelSha256":  "E0E5BB201F0603C829212708F3271E8F6213BD3B6AD20ECAB92633B8DE065908"
                   },
                   {
                       "name":  "RW_PipeFit_PPR_Transition_TienPhong.rfa",
@@ -4716,7 +4992,7 @@
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_PipeFit_Siphon.png",
                       "thumbnailSha256":  "F29269097AEE45030480E2C2DAB1144B1ABE070714DA9EE5CAB5AE44EB20F065",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_PipeFit_Siphon.rw3d",
-                      "modelSha256":  "C6B3F4701363862F347F9E6966E6D3CCC5C136B95FEA27038E2A2BFB147173FA"
+                      "modelSha256":  "08A7CFA300670D38DC63C3ABDA851A14EDB9E706D2DF1442E2F345D462228B93"
                   },
                   {
                       "name":  "RW_PipeFit_Steel_Cap_Flanged_HoaPhat.rfa",
