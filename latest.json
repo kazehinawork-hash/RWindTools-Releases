@@ -1,5 +1,5 @@
 {
-    "version":  "V26.12.41",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V26.12.41/RWind-Tools-Installer-V26.12.41.zip",
-    "notes":  "- Moi: tool nhận tên family theo quy ước mới (RW_\u003cNhóm\u003e_\u003cHệ\u003e_\u003cĐối tượng\u003e)\n- Cap nhat 1006 file Family moi"
+    "version":  "V27.1.1",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V27.1.1/RWind-Tools-Installer-V27.1.1.zip",
+    "notes":  "- Sua loi: [hanger] nạp family ngoài transaction, gối PU theo bảo ôn, thêm giá Unistrut\n- Moi: [hanger] gọn bảng chọn giá, thêm tạo hình hàng loạt và dọn ảnh thừa\n- Moi: [mep] tool Flange Connect nối hai ống bằng cặp mặt bích\n- Moi: [hanger] chọn giá đỡ bằng hình, gộp Type và giá theo cỡ vào bảng chọn\n- Cap nhat 78 file Family moi"
 }
