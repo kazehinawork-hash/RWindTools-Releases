@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2027-01-01T12:13:21Z",
+    "updatedAt":  "2027-01-01T14:15:07Z",
     "files":  [
                   {
                       "name":  "RW_Anno_CalloutHead.rfa",
@@ -2206,6 +2206,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Double_PU-U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Double_PU-U.png",
                       "thumbnailSha256":  "326F2D66A56D407B4873983B7196F87E9F2181BBBEB6CA6921F9F7BDF767E225",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Double_PU-U.png",
                       "previewSha256":  "BD2BB8624C3CA01FE326123291D29260670B432D0C06EABCABA7F380DF750D1E",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Double_PU-U.rw3d",
@@ -2220,6 +2228,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Double_PU-V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Double_PU-V.png",
                       "thumbnailSha256":  "D6DC45251DAD85840936C23E3C64A8355F34AE2F55D1CA1BFC72AB8EFD2AB498",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Double_PU-V.png",
                       "previewSha256":  "1D82F2E103629AD2D9E101597EAEB1EFEC2B9A7EA96AEECA2429E5C2995ACBF7",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Double_PU-V.rw3d",
@@ -2234,6 +2251,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Double_UBolt-U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Double_UBolt-U.png",
                       "thumbnailSha256":  "06A1E101BAF3705F82313E279CBB509E91667E8736467F7136E22643245A1727",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Double_UBolt-U.png",
                       "previewSha256":  "7264855A488843EB2302532E094DC0E25491469AA6437E9DFE9211D286839AE7",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Double_UBolt-U.rw3d",
@@ -2248,6 +2273,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Double_UBolt-V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Double_UBolt-V.png",
                       "thumbnailSha256":  "DA0896214055A64048CE8FB39516E84F7AAFDA7A17327BDB68E9EF2A50061B5D",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Double_UBolt-V.png",
                       "previewSha256":  "E7CEBD0A5A96207C5814E1A0CF78701426A5F0E92DF9BC8ECB52BE50426358AB",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Double_UBolt-V.rw3d",
@@ -2262,6 +2296,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Single_PU-U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Single_PU-U.png",
                       "thumbnailSha256":  "6B72DE3E0B320E4B993B85B26B7A03D91B936E9696255B21BBF2158F36D6A6B7",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Single_PU-U.png",
                       "previewSha256":  "03746EDE502F4C23C9645B1E86E92C2BF6576F610593C3E939211278C51AE82D",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Single_PU-U.rw3d",
@@ -2276,6 +2318,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Single_PU-V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Single_PU-V.png",
                       "thumbnailSha256":  "46956DD5D05302A393D6C35BD2CF1707AD9E88BE5B183483AADF8429F5881F3C",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Single_PU-V.png",
                       "previewSha256":  "EA7491F01A9EE3CB1041B85F461541739DD3BAE95BDCB0951BFAB7D33AD21E40",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Single_PU-V.rw3d",
@@ -2290,6 +2341,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Single_UBolt-U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Single_UBolt-U.png",
                       "thumbnailSha256":  "10D218C45DB9A48DA4D74066E0EFCBE6698C624998B0472A09AE1E6967D3F196",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Single_UBolt-U.png",
                       "previewSha256":  "62AA24C2AB2F9ADEE4790C040F4186028EDE77D2679BDF96F38E5DAB3CB6286F",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Single_UBolt-U.rw3d",
@@ -2304,6 +2363,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Single_UBolt-V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Single_UBolt-V.png",
                       "thumbnailSha256":  "5F9426902B99F5FE12E8320EABE482EFC57FF1CDFF08D3F272009DE3D6D8DD13",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Single_UBolt-V.png",
                       "previewSha256":  "49C98346E9933C7C78107DCC9D02A489E9FEB39367E3B32CA14E9E6A3249B449",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Single_UBolt-V.rw3d",
@@ -2318,6 +2386,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Stacked_PU-U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Stacked_PU-U.png",
                       "thumbnailSha256":  "93DEE3BE92E51CBF02A74486305D139BE95653925F0FA4D6602E328E56178E1E",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Stacked_PU-U.png",
                       "previewSha256":  "4B077E726B7066322E5BAA252C5439B8919B7F42948A4490714A15FDEE918F50",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Stacked_PU-U.rw3d",
@@ -2332,6 +2408,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Stacked_PU-V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Stacked_PU-V.png",
                       "thumbnailSha256":  "01F9758B43C50E614A5C97D7C67C3B3E6D0771A03730EF7E2A56AF6E2071417F",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Stacked_PU-V.png",
                       "previewSha256":  "922B797346FE595CF60414F8531CD6345573626B14CBD5D268D9E5BFA5861724",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Stacked_PU-V.rw3d",
@@ -2346,6 +2431,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Stacked_UBolt-U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Stacked_UBolt-U.png",
                       "thumbnailSha256":  "3617EE56BB0E36724606DA3EF84223EA666F51B10C6F3FEECDD8B0B1C6649898",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Stacked_UBolt-U.png",
                       "previewSha256":  "0E5F1EEA47FD543FEF2289E699EC154642FD5B7F06C7F42D1428F22DBFB7D10C",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Stacked_UBolt-U.rw3d",
@@ -2360,6 +2453,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Chiller_Stacked_UBolt-V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Chiller_Stacked_UBolt-V.png",
                       "thumbnailSha256":  "7D159346F70CD2CADFE732D514E44E54629F8DB3E067993FE19E63C4AD7903E8",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Chiller_Stacked_UBolt-V.png",
                       "previewSha256":  "DCA09C08860665FADBFDB633FDA957D59594D6A1EF149E1FB86668FA8237CB4F",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Chiller_Stacked_UBolt-V.rw3d",
@@ -2374,6 +2476,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Cantilever_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Cantilever_Strut.png",
                       "thumbnailSha256":  "E919F4E9E60E5861D9CCFDB8F541492FCBB26004D9AE7F5A6FE468F3CC7CBDC0",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Cantilever_Strut.png",
                       "previewSha256":  "57AE643B4CD5D15DE906D8C96D51E2B80E544B270D54AC042E1641C993CF19FC",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Cantilever_Strut.rw3d",
@@ -2388,6 +2493,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Cantilever_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Cantilever_V.png",
                       "thumbnailSha256":  "51A81FCC27B522E5AA88E65F6B68731482BB7A516AF5BFE5802C7502B8DA767D",
+                      "types":  [
+                                    "V50x50x5"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Cantilever_V.png",
                       "previewSha256":  "6067ED39B56BCA308618ABB61F6A4F004533959EFD8578A3D28ABAB52407E9D8",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Cantilever_V.rw3d",
@@ -2402,6 +2510,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Double_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Double_U.png",
                       "thumbnailSha256":  "EE58A8DD31071DBC618FE873D6D9FB3F0BC1C692962CBD554C2B11E7D7E0C2B3",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Double_U.png",
                       "previewSha256":  "9710E98D6BAAA96AB151930CF0ED2D1991F3492024DB4ED547B9BB9643A5B1C0",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Double_U.rw3d",
@@ -2416,6 +2532,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Double_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Double_V.png",
                       "thumbnailSha256":  "1851788E56503FCCEFE54BC6BE0B73823DFC376C611C663CB6042888ED16D834",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Double_V.png",
                       "previewSha256":  "B64FFB2BA59C1BAB702179A57C53AC95F9EB883EA0E8B27AFD783AE5ADDB1B0A",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Double_V.rw3d",
@@ -2430,6 +2555,18 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Floor_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Floor_U.png",
                       "thumbnailSha256":  "E3937634258991F2E3B4AA4211841BFAFE990D0321AE107FC9216A2B48E6A487",
+                      "types":  [
+                                    "U100",
+                                    "U100 móng",
+                                    "U125",
+                                    "U125 móng",
+                                    "U150",
+                                    "U150 móng",
+                                    "U65",
+                                    "U65 móng",
+                                    "U80",
+                                    "U80 móng"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Floor_U.png",
                       "previewSha256":  "9A0D9E113FAADDC4953BBA2D8ED896EA462F0579CEFC65E2C102D3A103F65B83",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Floor_U.rw3d",
@@ -2444,6 +2581,18 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Floor_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Floor_V.png",
                       "thumbnailSha256":  "22DD17A73007C35AF7005085AF83D1861FEA706183F42744A8628F2992BFFB97",
+                      "types":  [
+                                    "V100",
+                                    "V100 móng",
+                                    "V40",
+                                    "V40 móng",
+                                    "V50",
+                                    "V50 móng",
+                                    "V63",
+                                    "V63 móng",
+                                    "V75",
+                                    "V75 móng"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Floor_V.png",
                       "previewSha256":  "C05BAB8CB9D1CE7050007A15BB00A0B02925F976584C52244F28AAA95DED8F2F",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Floor_V.rw3d",
@@ -2458,6 +2607,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Frame_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Frame_Strut.png",
                       "thumbnailSha256":  "F204BEF612401FE9DA02EBDED88080C40CB78058654CA014CCBA71BE86E09CBC",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Frame_Strut.png",
                       "previewSha256":  "50283003F2EAB436112F7465CDF9346DB7EC67013CA5B360FE95C5F41718B148",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Frame_Strut.rw3d",
@@ -2472,6 +2624,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Frame_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Frame_U.png",
                       "thumbnailSha256":  "7967C4E714573D77D10200A6EB28BCAFBDDE2D5D91220B30DB7DCAA8160215EE",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Frame_U.png",
                       "previewSha256":  "B71D0A2D9D65FE4E175BA0EE7C2DB6FC98E61478F33E5D9725CB824AA34E3989",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Frame_U.rw3d",
@@ -2486,6 +2646,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Frame_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Frame_V.png",
                       "thumbnailSha256":  "9021C6773526C7451125D0CCA75EFB943208A4E18A18E463733336132EFB5C45",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Frame_V.png",
                       "previewSha256":  "ED068EE40458F8D2E9660CB88218D36616A5D32519FC79FB495D427D5ADFE3C5",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Frame_V.rw3d",
@@ -2500,6 +2669,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_RiserSupport_Floor.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_RiserSupport_Floor.png",
                       "thumbnailSha256":  "34628D59695907A7FDC0FE657CFA541E57F84FF0A47BDC2B67ED3A00FB1F31CD",
+                      "types":  [
+                                    "V50x50x5"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_RiserSupport_Floor.rw3d",
                       "modelSha256":  "CE81F55898E3DCF28DE0695977BD77A9D4A2E7B52478130D04050E7A98DE9BA1"
                   },
@@ -2512,6 +2684,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Rod_DA.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Rod_DA.png",
                       "thumbnailSha256":  "D7BEC3621BFFBEA4C2645D762F893E3BF0C89417E492481C3B61D4DE29BB7C02",
+                      "types":  [
+                                    "Standard"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Rod_DA.png",
                       "previewSha256":  "BBA9F752C79F0B5097271C8C89B0D2D21228B0DB40A2D234B09F90116FB9B22C",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Rod_DA.rw3d",
@@ -2526,6 +2701,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Single_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Single_Strut.png",
                       "thumbnailSha256":  "6F81A1ED5FE1C7923E7889FC17F9830F10B9CE6D9991E376638832A7CF20F33B",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Single_Strut.png",
                       "previewSha256":  "A41877434D3F5093ADA1995C041CACDF7D44882AA3A56C9A506B12816FB0C61A",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Single_Strut.rw3d",
@@ -2540,6 +2718,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Single_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Single_U.png",
                       "thumbnailSha256":  "EE58A8DD31071DBC618FE873D6D9FB3F0BC1C692962CBD554C2B11E7D7E0C2B3",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Single_U.png",
                       "previewSha256":  "7F5CE3BB711F5EDA25016C950B93C231FB853C4DD0CBD9953CE6D2F80D91BC14",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Single_U.rw3d",
@@ -2554,6 +2740,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Single_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Single_V.png",
                       "thumbnailSha256":  "1851788E56503FCCEFE54BC6BE0B73823DFC376C611C663CB6042888ED16D834",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Single_V.png",
                       "previewSha256":  "DD4D7DDFA76F8983552395AC72518CC53EEB83D5FB15F186ACBDCC6A61D20FCE",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Single_V.rw3d",
@@ -2568,6 +2763,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Span_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Span_U.png",
                       "thumbnailSha256":  "4307A74525B17897E8CF1D0B29F41C2A8230DD349A724C87C20F29E43887D9C4",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Span_U.png",
                       "previewSha256":  "416B96DAF68F6998133517AA4EA994C561E14CA0647B4E7438E5E5DCD2D97019",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Span_U.rw3d",
@@ -2582,6 +2785,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Span_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Span_V.png",
                       "thumbnailSha256":  "973D58EF372BFA68040CD99E3BE775E55E4B4D918A75C64E8B430C774FD0D9C5",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Span_V.png",
                       "previewSha256":  "FCE623E524081F50F940EFB8E307CC9ABB238F0C47FAFCFFD8DDF3C9F959B655",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Span_V.rw3d",
@@ -2596,6 +2808,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Stacked_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Stacked_U.png",
                       "thumbnailSha256":  "4E165F6FA311D7E8DB17CB302DA223A2A188504F49B4825F9E5E0E2DFAA1B0EB",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Stacked_U.png",
                       "previewSha256":  "0C58ABA12F89952DA346E0DB5C427E70763ADDA8732F6DF585AFA2318DB045A9",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Stacked_U.rw3d",
@@ -2610,6 +2830,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_Stacked_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_Stacked_V.png",
                       "thumbnailSha256":  "0C8469807473E7DEC6FEBDA4969DAA709ACC7E7AA400C6AE86AF6EF888426FB2",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_Stacked_V.png",
                       "previewSha256":  "EA5CBC3EDE82514554A6D52C365625602975496F914FC870466AC2D6D95AA1E2",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_Stacked_V.rw3d",
@@ -2624,6 +2853,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_U_DA.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_U_DA.png",
                       "thumbnailSha256":  "572F72BF4C71113CD1AFE185E8CF8CF221BEF9AB65DBA0F0CEDD51931D186B0E",
+                      "types":  [
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_U_DA.png",
                       "previewSha256":  "4BA4E908DF48ED8A8E7C5466D3D27F13B10D6276CF0A9100F27F1E76774D49DD",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_U_DA.rw3d",
@@ -2638,6 +2870,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Duct_V-ThreadRod_DA.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Duct_V-ThreadRod_DA.png",
                       "thumbnailSha256":  "4B41331FF54780ABE92BC5244038F2CD40A2E1D9F77EB3F694EABD5668AD0B94",
+                      "types":  [
+                                    "V30x30, Ty8"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Duct_V-ThreadRod_DA.png",
                       "previewSha256":  "8B4B18F9B9B34FA80B6E27EF03D25CC711D207BCCF6805EFB60F03BED0AFC477",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Duct_V-ThreadRod_DA.rw3d",
@@ -2652,6 +2887,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Cantilever_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Cantilever_Strut.png",
                       "thumbnailSha256":  "2966EEE667EBE3712941E114393065A78B8ED7A40B661B4EBC0E5A69196CEA6E",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Cantilever_Strut.png",
                       "previewSha256":  "66ABAA52FB9F7C741F538FBBED99A339933F2571597D444132C331150455F379",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Cantilever_Strut.rw3d",
@@ -2666,6 +2904,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Cantilever_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Cantilever_V.png",
                       "thumbnailSha256":  "175E14AD91E489CB2A71D0E6528CF241BFDB26C3C860A16F3520860B72F84C43",
+                      "types":  [
+                                    "V50x50x5"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Cantilever_V.png",
                       "previewSha256":  "8CBFD32D4834D1456B0297E0B3DB666C9290CFF914532CAC3441ED3F8E5BA6F5",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Cantilever_V.rw3d",
@@ -2680,6 +2921,18 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Floor_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Floor_U.png",
                       "thumbnailSha256":  "8D2AD7A6703486698A322D83BDA5E06CFFF9A1DA77562FFB7A240B398214D27F",
+                      "types":  [
+                                    "U100",
+                                    "U100 móng",
+                                    "U125",
+                                    "U125 móng",
+                                    "U150",
+                                    "U150 móng",
+                                    "U65",
+                                    "U65 móng",
+                                    "U80",
+                                    "U80 móng"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Floor_U.png",
                       "previewSha256":  "A76555E5C5610B19CE637FD0E4CC916786136B998F4CF3B8B498C2F7E38AF116",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Floor_U.rw3d",
@@ -2694,6 +2947,18 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Floor_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Floor_V.png",
                       "thumbnailSha256":  "55EBED143E2A9374D85B9C8FFF6DFD3F6AB4DFCFA2323725B68646B4C00176E9",
+                      "types":  [
+                                    "V100",
+                                    "V100 móng",
+                                    "V40",
+                                    "V40 móng",
+                                    "V50",
+                                    "V50 móng",
+                                    "V63",
+                                    "V63 móng",
+                                    "V75",
+                                    "V75 móng"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Floor_V.png",
                       "previewSha256":  "9978960EFD9BA04EBA6B6A270168ED54872CC3606D061A002494E2AC40CD839B",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Floor_V.rw3d",
@@ -2708,6 +2973,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Frame_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Frame_Strut.png",
                       "thumbnailSha256":  "00D3EA60A8245108424B2AC6335B0F6EA1D5B72C2D8AFCF69572DEDDC66D974A",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Frame_Strut.png",
                       "previewSha256":  "CBE55001908D70A2B3F7513D2B6E73423577B66619B3A8BE46B9C27A7896E860",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Frame_Strut.rw3d",
@@ -2722,6 +2990,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Frame_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Frame_U.png",
                       "thumbnailSha256":  "809238CBA2FE480C50D3157DE4B2BB9FBDB8DF9A93560188D0550BBF0A5A4422",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Frame_U.png",
                       "previewSha256":  "44A4BAB6AB67364275FE5F25AC1FC5789811D9DFC131D0144F107CA18A1A938A",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Frame_U.rw3d",
@@ -2736,6 +3012,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Frame_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Frame_V.png",
                       "thumbnailSha256":  "A6F0B7970986635A9C7D9A04794DAFF26CE2C5AC0564696D4C1A35910B36B895",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Frame_V.png",
                       "previewSha256":  "D057AF1A2E10B415C465D4A140749A1666B26362BFECA2EA56EC1DDDE63539A2",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Frame_V.rw3d",
@@ -2750,6 +3035,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Intermediate_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Intermediate_U.png",
                       "thumbnailSha256":  "EE58A8DD31071DBC618FE873D6D9FB3F0BC1C692962CBD554C2B11E7D7E0C2B3",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Intermediate_U.rw3d",
                       "modelSha256":  "C9F9FAC0B16DD061D8E1C23BFDCE40298B942FE7F7CE4B5E7AD9F552C630F7D2"
                   },
@@ -2762,6 +3055,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Intermediate_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Intermediate_V.png",
                       "thumbnailSha256":  "1851788E56503FCCEFE54BC6BE0B73823DFC376C611C663CB6042888ED16D834",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Intermediate_V.rw3d",
                       "modelSha256":  "F4D56EA095D4EC4EE6D35EC594A6EFB18990059F9B012E0F8397DBF587C98BDA"
                   },
@@ -2774,6 +3076,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_RiserClamp_Floor.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_RiserClamp_Floor.png",
                       "thumbnailSha256":  "343B760D1880EC67ECE88CECA7A2B411493D052FE3820F01EF1E6F24205ACA83",
+                      "types":  [
+                                    "Thep ban 40x5"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_RiserClamp_Floor.rw3d",
                       "modelSha256":  "CBD35ACB69CEEE4861C12D62CE203B5773507D2735455E4BCE625C3E29AA2502"
                   },
@@ -2786,6 +3091,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_RiserClamp_Wall.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_RiserClamp_Wall.png",
                       "thumbnailSha256":  "A724914A4EC33B318743F0764246D047A4367B3DD7A4B6664B122E22CBC42DE0",
+                      "types":  [
+                                    "Thep ban 40x5"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_RiserClamp_Wall.rw3d",
                       "modelSha256":  "CE14A889808F4998C6C9A96A2D73C199239778C82F36CECAF4A25791B309AE1D"
                   },
@@ -2798,6 +3106,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Rod.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Rod.png",
                       "thumbnailSha256":  "F98D434AE003926397D1B9246DBAC29A0B014726705D54A8C077BFF519E38BE7",
+                      "types":  [
+                                    "Standard"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Rod.png",
                       "previewSha256":  "9390F250F339FA6A451FF7C9C8E74ED40738B80D0DEEBD5BE3ADCC32471E9BCE",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Rod.rw3d",
@@ -2812,6 +3123,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Single_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Single_Strut.png",
                       "thumbnailSha256":  "BD1C2AC584E3043D54514563ED363A3430DD963301E8A5AEDCBE7173F701E485",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Single_Strut.png",
                       "previewSha256":  "FB4B7AEB7C5FD6993A466C90C500FF0419E9B6CF996FD60612850A2F9A6311F0",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Single_Strut.rw3d",
@@ -2826,6 +3140,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Span_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Span_U.png",
                       "thumbnailSha256":  "88DED1B6375CAE430DBD90AF8C6B708B3ED13D5175DC63FF4077629AD50753FA",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Span_U.png",
                       "previewSha256":  "CD60827F54543131D0493368E35357960984DEBEB0C8F853A51E26E9B9D56B26",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Span_U.rw3d",
@@ -2840,6 +3162,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Span_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Span_V.png",
                       "thumbnailSha256":  "834B4F90139FBFF46EA8264A1B776D3A7566A5C6D1FF2F0247264E9AA93FBA80",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Span_V.png",
                       "previewSha256":  "DD4AD874E3EADD65D2BBC80E7C22FBD6EBE0519DB51C2DB2A3E1876AF2D00E5F",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Span_V.rw3d",
@@ -2854,6 +3185,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Trapeze_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Trapeze_U.png",
                       "thumbnailSha256":  "A2F5B1FEBF6E0172AE46A803AEE2DFD424109344184883119BAEEA83323747F5",
+                      "types":  [
+                                    "U50x50x5"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Trapeze_U.rw3d",
                       "modelSha256":  "00BDDEEAD516DC6D8ED3395345D94D2E527E7A2065491421FC37C4C1CA354225"
                   },
@@ -2866,6 +3200,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Pipe_Trapeze_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Pipe_Trapeze_V.png",
                       "thumbnailSha256":  "3F89330C7CBA9871913E7F53E1CEB5481A0AABACA90746C2E5970B885B7B584A",
+                      "types":  [
+                                    "V50x50x5"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Pipe_Trapeze_V.png",
                       "previewSha256":  "D5B75A6CA4053D0D69DFC8419EE5CD695183302E96B52FEC3C1FBC4386960E2C",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Pipe_Trapeze_V.rw3d",
@@ -2880,6 +3217,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Cantilever_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Cantilever_Strut.png",
                       "thumbnailSha256":  "374CB85023FE36845067904F1FA8AE7439147773871EF9D81E79383868FFE9EA",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Cantilever_Strut.png",
                       "previewSha256":  "226C64CA5BC2B7BCCB5EB7089812406F9F65C2F0F2BF9A1AB6AD45A716A908E9",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Cantilever_Strut.rw3d",
@@ -2894,6 +3234,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Cantilever_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Cantilever_V.png",
                       "thumbnailSha256":  "6E72D7F15CBB99648DFAE90473F52C91A805C3E93EDDC4C8D1F91C390415D37A",
+                      "types":  [
+                                    "V40x40x4"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Cantilever_V.png",
                       "previewSha256":  "FA84C0A7F4BEA51D0A04109C2DA2E9223735BA1DE9101EFD3550D9D7E71E2373",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Cantilever_V.rw3d",
@@ -2908,6 +3251,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Double_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Double_U.png",
                       "thumbnailSha256":  "36A0C78B8AC9679D11F8FD96390FC56AD67A5618B31CCD36F1F1A15B06F1273D",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Double_U.png",
                       "previewSha256":  "BF8D50E9D34DFCA9DCCCF2192B589644C87E15EFAC2E6EEA6C3CC3DD4C9C85FB",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Double_U.rw3d",
@@ -2922,6 +3273,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Double_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Double_V.png",
                       "thumbnailSha256":  "A0CAC6EEC48AF8E860E6FEB105811CD44D6E47145AD4714B790228063EBABEB8",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Double_V.png",
                       "previewSha256":  "9A9D4E6BB367B93F36E7E792517722B565686F1BDBDB30B3BDF4A4EE9E5CBC26",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Double_V.rw3d",
@@ -2936,6 +3296,18 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Floor_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Floor_U.png",
                       "thumbnailSha256":  "8CEEADB281F6C4F02DBFE71CB7D6D5E88DF6CDA1EB7071B9FA3684CA04E00C4D",
+                      "types":  [
+                                    "U100",
+                                    "U100 móng",
+                                    "U125",
+                                    "U125 móng",
+                                    "U150",
+                                    "U150 móng",
+                                    "U65",
+                                    "U65 móng",
+                                    "U80",
+                                    "U80 móng"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Floor_U.png",
                       "previewSha256":  "77A6C033997D9CE138F30F89B8BD99365FFEAE4B151B8D0C8B845D4FDD2B9C0E",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Floor_U.rw3d",
@@ -2950,6 +3322,18 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Floor_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Floor_V.png",
                       "thumbnailSha256":  "337D64128C210B17320B5B7133F705660BC6BC53F331F4DED3FC100C8D176E0F",
+                      "types":  [
+                                    "V100",
+                                    "V100 móng",
+                                    "V40",
+                                    "V40 móng",
+                                    "V50",
+                                    "V50 móng",
+                                    "V63",
+                                    "V63 móng",
+                                    "V75",
+                                    "V75 móng"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Floor_V.png",
                       "previewSha256":  "61BBF5591CB9B27C3C9FE460CBFB5B23CFFAEE4D474D1FE7F0A09272E6BE5945",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Floor_V.rw3d",
@@ -2964,6 +3348,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Frame_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Frame_Strut.png",
                       "thumbnailSha256":  "F204BEF612401FE9DA02EBDED88080C40CB78058654CA014CCBA71BE86E09CBC",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Frame_Strut.png",
                       "previewSha256":  "338B5D5FC8CF897C59804BEADFAD7A55A6AE83ABCFC3AAEBA54993EC5F3E0098",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Frame_Strut.rw3d",
@@ -2978,6 +3365,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Frame_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Frame_U.png",
                       "thumbnailSha256":  "7967C4E714573D77D10200A6EB28BCAFBDDE2D5D91220B30DB7DCAA8160215EE",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Frame_U.png",
                       "previewSha256":  "39C50B9FE0E6F4001661A460A7A7EBD77DBB3B8250B964BFD4657367F097A0FE",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Frame_U.rw3d",
@@ -2992,6 +3387,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Frame_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Frame_V.png",
                       "thumbnailSha256":  "9021C6773526C7451125D0CCA75EFB943208A4E18A18E463733336132EFB5C45",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Frame_V.png",
                       "previewSha256":  "AD08E27F198AD84644287A98A784E726F9631E6309AC4D936ECDC6199E30A83E",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Frame_V.rw3d",
@@ -3006,6 +3410,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_RiserSupport_Wall.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_RiserSupport_Wall.png",
                       "thumbnailSha256":  "B0F62D3509B5CD79D367127F6E441B1A4D4FDE976DC9465508B38D3651643CFD",
+                      "types":  [
+                                    "V40x40x4"
+                                ],
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_RiserSupport_Wall.rw3d",
                       "modelSha256":  "0E7022DB8BA903B64D683B5DF048377EE31E1EAA2B114C43D6C131757AC4B258"
                   },
@@ -3018,6 +3425,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Single_Strut.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Single_Strut.png",
                       "thumbnailSha256":  "1FCBF35B6190FD4C6EAC486DE66193F76D5E7E33A85E3243B7E823C8AF2D79F6",
+                      "types":  [
+                                    "41x41x2"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Single_Strut.png",
                       "previewSha256":  "7C5696C97E4879D32B96D6CDF019FDCAC7D8828E50CD938D2FB1AB7832D333F8",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Single_Strut.rw3d",
@@ -3032,6 +3442,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Single_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Single_U.png",
                       "thumbnailSha256":  "36A0C78B8AC9679D11F8FD96390FC56AD67A5618B31CCD36F1F1A15B06F1273D",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Single_U.png",
                       "previewSha256":  "C096926E763066D31E95898D1C89A4C93338317814913DFC567C6B411BDEAD5C",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Single_U.rw3d",
@@ -3046,6 +3464,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Single_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Single_V.png",
                       "thumbnailSha256":  "A0CAC6EEC48AF8E860E6FEB105811CD44D6E47145AD4714B790228063EBABEB8",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Single_V.png",
                       "previewSha256":  "D6ACEC1DFC75F64869E8414EE0CCCF7434C45F766103DDD535814F1DE6249565",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Single_V.rw3d",
@@ -3060,6 +3487,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Span_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Span_U.png",
                       "thumbnailSha256":  "4307A74525B17897E8CF1D0B29F41C2A8230DD349A724C87C20F29E43887D9C4",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Span_U.png",
                       "previewSha256":  "FC94163F3B09599B7DB0C75B4A1AA9D7AB1D298B090BBDE0CBFCE8E2D8EDBB6D",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Span_U.rw3d",
@@ -3074,6 +3509,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Span_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Span_V.png",
                       "thumbnailSha256":  "973D58EF372BFA68040CD99E3BE775E55E4B4D918A75C64E8B430C774FD0D9C5",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Span_V.png",
                       "previewSha256":  "769B277F0767EBB34B4DAA2404C853471CE41B6EA227F0689676892FEE2A94CB",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Span_V.rw3d",
@@ -3088,6 +3532,14 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Stacked_U.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Stacked_U.png",
                       "thumbnailSha256":  "E22D863F269A508503A333B0945E7614036FD973354AE3059DBA9691EA89B919",
+                      "types":  [
+                                    "U100",
+                                    "U125",
+                                    "U150",
+                                    "U200",
+                                    "U65",
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Stacked_U.png",
                       "previewSha256":  "B21F7AC8228A66F44E42D5F13BE490103372C27C656643C927C301AA8F81CBDC",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Stacked_U.rw3d",
@@ -3102,6 +3554,15 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_Stacked_V.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_Stacked_V.png",
                       "thumbnailSha256":  "B3E9011630E36C4723C47BA5568D9FD95174435B3D10276B0CFEE5024AD80C6C",
+                      "types":  [
+                                    "V100",
+                                    "V25",
+                                    "V30",
+                                    "V40",
+                                    "V50",
+                                    "V63",
+                                    "V75"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_Stacked_V.png",
                       "previewSha256":  "24AEB1157DCBD26545B0ABF972917BB6958775982E80D017699B70D06661EACE",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_Stacked_V.rw3d",
@@ -3116,6 +3577,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_U_DA.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_U_DA.png",
                       "thumbnailSha256":  "572F72BF4C71113CD1AFE185E8CF8CF221BEF9AB65DBA0F0CEDD51931D186B0E",
+                      "types":  [
+                                    "U80"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_U_DA.png",
                       "previewSha256":  "6EA999CB77B344AB035440E1935D1A940E07B8CB25B56531D1194ACBBD650CA2",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_U_DA.rw3d",
@@ -3130,6 +3594,9 @@
                       "url":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/01_Hanger_Support/RW_Hanger_Tray_V-ThreadRod_DA.rfa",
                       "thumbnailUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/RW_Hanger_Tray_V-ThreadRod_DA.png",
                       "thumbnailSha256":  "4B41331FF54780ABE92BC5244038F2CD40A2E1D9F77EB3F694EABD5668AD0B94",
+                      "types":  [
+                                    "V30x30, Ty8"
+                                ],
                       "previewUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Thumbs/Hanger/RW_Hanger_Tray_V-ThreadRod_DA.png",
                       "previewSha256":  "697A69B2CD1271C7FB46597E55EE49D90803B8CECC9FA36E9B90B1FB13CC0362",
                       "modelUrl":  "https://raw.githubusercontent.com/kazehinawork-hash/RWindTools-Releases/main/Families/Models/RW_Hanger_Tray_V-ThreadRod_DA.rw3d",
