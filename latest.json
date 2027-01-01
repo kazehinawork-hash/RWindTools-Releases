@@ -1,5 +1,5 @@
 {
-    "version":  "V27.1.1",
-    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V27.1.1/RWind-Tools-Installer-V27.1.1.zip",
-    "notes":  "- Sua loi: [hanger] nạp family ngoài transaction, gối PU theo bảo ôn, thêm giá Unistrut\n- Moi: [hanger] gọn bảng chọn giá, thêm tạo hình hàng loạt và dọn ảnh thừa\n- Moi: [mep] tool Flange Connect nối hai ống bằng cặp mặt bích\n- Moi: [hanger] chọn giá đỡ bằng hình, gộp Type và giá theo cỡ vào bảng chọn\n- Cap nhat 78 file Family moi"
+    "version":  "V27.1.2",
+    "url":  "https://github.com/kazehinawork-hash/RWindTools-Releases/releases/download/V27.1.2/RWind-Tools-Installer-V27.1.2.zip",
+    "notes":  "- Moi: [hanger] chỉ tải family khi Đặt, chọn sẵn cỡ Type và ty ren\n- Sua loi: [publish] dùng gói tham chiếu net48 trong NuGet khi máy không có Developer Pack"
 }
